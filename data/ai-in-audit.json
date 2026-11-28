@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-11-27T23:06:12.147667+00:00",
+  "updated": "2026-11-28T21:58:03.609877+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -10,32 +10,92 @@
   ],
   "recap": {
     "written_by": "ai",
-    "quick_take": "Firms keep pushing AI, but today's stories stress its limits: a Deloitte AI error, human judgment getting harder to build, and debate over whether AI replaces auditors.",
+    "quick_take": "Today's stories point to a gap between AI hype and practice: firms stumble on AI errors, most aren't tech-forward, and accountability questions remain open.",
     "standouts": [
       {
-        "id": "bc7f3d76947e",
-        "title": "AI makes human judgement more valuable, but harder to learn",
-        "publisher": "PwC",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTGtYOWpSY3pSN2RhRHl4NDdNSjR1T2pfRk9HRkQzeVFobGJ0aTNXWEZtQm5oX2RGbEZvUG9mOUhPX1BteV9EM0pqU2VNbEJQcmdOY3pWc0JsSUxFaU9jLTBTTHVodUhCX3dvaEtDUXFCbkQ2V3h4NzVIdWcxRU5oVU0tWC1qWTFM?oc=5",
-        "why": "PwC says AI raises the value of human judgment but makes it harder to learn, which bears directly on how you'll develop as a junior auditor."
+        "id": "1df5d64f4c0f",
+        "title": "Major accounting firm apologises over AI mistakes",
+        "publisher": "The Nightly",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNXpBN3RLZ2Q5MUFOM2NtN1dfTTVkZlhRdi1WakpUcmM0dzBndl82Y1h0ZUJIMVNtWXozWXY4cmh4RTU5TlRCZTRrc3NKM05fM2Jxc1c0ZWtTMnBYVGF2M2V5ZTlDX051UnRYWnkzeVlzblZsRlJrV2lKMVNZdWo2ejJSdnpBNlZKOHp4TkFCZXJOc0RJMHlJbmdNRkprblpPblBwYmpLTFdiUXhVaHUyNTNaR0pkMGdQd0RtQ2xUV1RBUmJJMTdUYUhTSmR1VjFvcTl2RWRhUHRWV2RMNGtUYXln?oc=5",
+        "why": "A major accounting firm apologised for AI mistakes, a real example of the quality and review risks you'll be expected to catch and discuss."
       },
       {
-        "id": "21b56631f8e8",
-        "title": "Deloitte Apologises for AI-Caused Errors in Merger Report",
-        "publisher": "Wisevoter",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWMxRVE0dmpaeFlHVTlsZ3JvdDlMMk1GaFhJTm04dzhRTVFVaklwNWRBUDJlMVN2cFFuRE0xb1R2YVRZVWRSbTRhWUg4Y25wTzB5dGZOSE53cHNneGhBYkIxYWF3MmFQQ0NSWndoUnBhTlExdFBGbC1yTFF5VW91R2FQaHFHYTJma1RDbXJJWE16WmJwam5zMWJweFJlNWNUSDVpNQ?oc=5",
-        "why": "Deloitte apologised for AI-caused errors in a report, a real example of the quality and review risks you should be able to discuss in interviews."
+        "id": "29dd29947906",
+        "title": "Friday Footnotes: 'Tech-Forward' Doesn't Describe Most Accounting Firms; Brother Can You Spare Some AI Tokens? | 11.27.26",
+        "publisher": "Going Concern",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUlJEUXQzaTY2UlpxeUp2VUt4eU9VZl9mYVVWcXY1SmtCdGdOTDFGeWxzRW9aUG9OQWdwQldrNzJ2T2Yzakhtd0JhV3FWYldueEJqUDdVc1VtbWhLNGd2ZUQ3ay1DS2pKdWxxZ2I4STBweDRHUDFHWXA2MndJZzNKNno2VDI5dzRIRUZYMlI0TzdaNjBJVUN6ejRMRl93RzVDbm9RMmNyZk1WTWNxdHVQc0Nidi11UDRLdmVWRGVPamlpVHJCcWpfMS1hMHRKNDYtVVM3dkJtRmFsa0k?oc=5",
+        "why": "Suggests most accounting firms aren't truly tech-forward, so expect uneven AI tools and use that to temper interview claims."
       },
       {
-        "id": "8642b2a8e487",
-        "title": "Op-Ed: Is AI replacing auditors?",
-        "publisher": "ITWeb Africa",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYmh5ekI3QjJUT3VOUU16cGZPZFNLXzgyNWFycW1sWkNNSWs5cGlXUVB6MXpmV1NCNDVGTm5lYkcxa3pUb3ZKTnRYSjVPMHhjemk3elNfbVF3eXpqeE84NEN2ZTNPVFZBY1FPV3JpRkw0Zk0taTBqdVI1QXZHYi1TRUdB?oc=5",
-        "why": "This op-ed asks whether AI is replacing auditors, a question interviewers may raise and one that helps you decide which skills to build."
+        "id": "6198e2b26e94",
+        "title": "Banke jo\u0161 tra\u017ee ko \u0107e biti odgovoran za AI",
+        "publisher": "kpmg.com",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY1dxMmRIMVYyY0hLVjBzMTVxbmI0cDlWSzZGMFVqWkUxcHZOLU1vOWI1a3BOVDNiUTZKNXFRck1IcHVtSW5fcVRSX3VQaEFfV2dKSmxCVkpfOHVxOGRvVGxmOWNvaWxrQjVOeTN2czRudGxvWTJIYW9GbFV1WGV1MHlJd2ZDX21aLXNXQkpMZzAxTUZ0YS1nNGpaYUNzTFByaWtJRF9tSWEwOGlK?oc=5",
+        "why": "KPMG piece says banks are still working out who is accountable for AI, a governance and controls issue relevant to audit clients."
       }
     ]
   },
   "stories": [
+    {
+      "id": "e43d41a65148",
+      "title": "The Human Limitation of Artificial Intelligence",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRUZHX1B3UXJDeWxaVXNjQnE3T1ZUbl9aOG9YWXVvdzg4M1J3aGw4bUxiTzkzRkhOUUwybGphM0NKRGE0czdBcWFxZ24wMURnaldkQWdRZTVwQnNsajVLN3hYZGc4TGdrN21WX3dURVFxVzNzTDBMcm52S1RKWkZMUVhnejh3em01bjVaYXdaTmktUlVzZU05V1VUZGNmRHl5N3Mw?oc=5",
+      "snippet": "The Human Limitation of Artificial Intelligence CPA Practice Advisor",
+      "published": "2026-11-28T20:48:45+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-11-28T21:58:03.609877+00:00"
+    },
+    {
+      "id": "19a859f1d50b",
+      "title": "Rethinking the AI Revolution in Accounting Part 1 - AI Is Revolutionary: The Fundamentals of Business Are Not.",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOR25URXlsMWplTWxwSE9fVEJQVUJka3BvT1Z6SEt0LThRSXQxSnZtWlJiUVBGRVpfQTNLLWdhVkJkVXl1YXJVSXh1MUd2LVY3cEpaRHVyak1tdndTX0o1MXhfejhmOW9qeGRRdllITmJPbDdmQktDTE54MHZQUDJWWkh1ZUxRZVpyRnI1WUNkLTcwUXluTFdUOUxEVUVDWDJmMkJWZ3NhcFk2OE9PNWVrck02enk3ZFlJQWJaZ2lObTFjT0IySU5SeDFONzE5WUJUUE9wOVV1Q3BlUkR4b0g2bEhZWUlSZmMtdWo4NFlxZjZsZw?oc=5",
+      "snippet": "Rethinking the AI Revolution in Accounting Part 1 - AI Is Revolutionary: The Fundamentals of Business Are Not. CPA Practice Advisor",
+      "published": "2026-11-28T20:22:43+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-11-28T21:58:03.609877+00:00"
+    },
+    {
+      "id": "6198e2b26e94",
+      "title": "Banke jo\u0161 tra\u017ee ko \u0107e biti odgovoran za AI",
+      "publisher": "kpmg.com",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY1dxMmRIMVYyY0hLVjBzMTVxbmI0cDlWSzZGMFVqWkUxcHZOLU1vOWI1a3BOVDNiUTZKNXFRck1IcHVtSW5fcVRSX3VQaEFfV2dKSmxCVkpfOHVxOGRvVGxmOWNvaWxrQjVOeTN2czRudGxvWTJIYW9GbFV1WGV1MHlJd2ZDX21aLXNXQkpMZzAxTUZ0YS1nNGpaYUNzTFByaWtJRF9tSWEwOGlK?oc=5",
+      "snippet": "Banke jo\u0161 tra\u017ee ko \u0107e biti odgovoran za AI kpmg.com",
+      "published": "2026-11-28T00:50:52+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-11-28T21:58:03.609877+00:00"
+    },
+    {
+      "id": "29dd29947906",
+      "title": "Friday Footnotes: 'Tech-Forward' Doesn't Describe Most Accounting Firms; Brother Can You Spare Some AI Tokens? | 11.27.26",
+      "publisher": "Going Concern",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUlJEUXQzaTY2UlpxeUp2VUt4eU9VZl9mYVVWcXY1SmtCdGdOTDFGeWxzRW9aUG9OQWdwQldrNzJ2T2Yzakhtd0JhV3FWYldueEJqUDdVc1VtbWhLNGd2ZUQ3ay1DS2pKdWxxZ2I4STBweDRHUDFHWXA2MndJZzNKNno2VDI5dzRIRUZYMlI0TzdaNjBJVUN6ejRMRl93RzVDbm9RMmNyZk1WTWNxdHVQc0Nidi11UDRLdmVWRGVPamlpVHJCcWpfMS1hMHRKNDYtVVM3dkJtRmFsa0k?oc=5",
+      "snippet": "Friday Footnotes: 'Tech-Forward' Doesn't Describe Most Accounting Firms; Brother Can You Spare Some AI Tokens? | 11.27.26 Going Concern",
+      "published": "2026-11-27T22:00:00+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-11-28T21:58:03.609877+00:00"
+    },
     {
       "id": "9fad98bbe55c",
       "title": "KPMG rolls out three new AI cybersecurity offerings",
@@ -58,7 +118,8 @@
       "publisher": "https://www.big4news.com/",
       "seen_in": [
         "PwC",
-        "EY"
+        "EY",
+        "Deloitte"
       ],
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Xc3FsYUswUEFnSDF3bC1lb3hlNkwxYmRVU3hyZ1RDMmRJcFAxQTVUNTFuNnhyODMxV2F6S0RUekdQdkl4bWVRZFBHQWNuTC1aY0dzUXo2dDBSMjc4SWxHTm1WMDlxcGZDdkhxYkRKNDRzWGs?oc=5",
       "snippet": "EY Launches AI Academy for Clients in the Middle East and North Africa https://www.big4news.com/",
@@ -114,6 +175,21 @@
       "first_seen": "2026-11-27T23:06:12.147667+00:00"
     },
     {
+      "id": "1df5d64f4c0f",
+      "title": "Major accounting firm apologises over AI mistakes",
+      "publisher": "The Nightly",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNXpBN3RLZ2Q5MUFOM2NtN1dfTTVkZlhRdi1WakpUcmM0dzBndl82Y1h0ZUJIMVNtWXozWXY4cmh4RTU5TlRCZTRrc3NKM05fM2Jxc1c0ZWtTMnBYVGF2M2V5ZTlDX051UnRYWnkzeVlzblZsRlJrV2lKMVNZdWo2ejJSdnpBNlZKOHp4TkFCZXJOc0RJMHlJbmdNRkprblpPblBwYmpLTFdiUXhVaHUyNTNaR0pkMGdQd0RtQ2xUV1RBUmJJMTdUYUhTSmR1VjFvcTl2RWRhUHRWV2RMNGtUYXln?oc=5",
+      "snippet": "Major accounting firm apologises over AI mistakes The Nightly",
+      "published": "2026-11-27T05:55:42+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-11-28T21:58:03.609877+00:00"
+    },
+    {
       "id": "a8f2a6337702",
       "title": "AI New Models, Tokens, and Orchestration \u2013 Technology Lab Podcast \u2013 Nov. 2026",
       "publisher": "CPA Practice Advisor",
@@ -142,6 +218,21 @@
         "Firm tools"
       ],
       "first_seen": "2026-11-26T23:25:08.473299+00:00"
+    },
+    {
+      "id": "eac0ca579f2b",
+      "title": "State of AI in the Enterprise in 2026",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdUc4aTdMcjJ1bXMyWkVNRWlleWdpS1FwNzNjQnptSmZ0SVk5ZkE2WVJfYTVNMjBaYV9Udk1EYXFYTVJMRjRKMmZiV1ZmSlFxWFNvQ1gtX21tYVNFS01jcVRQVUdzTGNBSjBkLWRrdFFfZlJQUkZtUXFmRkxVMjZ3aVVoejNTRlhRdVVQeXN4dThRYmI3VWx4QWJnTU1YN2IzNnBzb3paRHRGQQ?oc=5",
+      "snippet": "State of AI in the Enterprise in 2026 Deloitte",
+      "published": "2026-11-26T14:30:18+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-11-28T21:58:03.609877+00:00"
     },
     {
       "id": "58957dfe5af2",
@@ -313,7 +404,8 @@
       "title": "AI can buy things for you, but most aren\u2019t ready to let it",
       "publisher": "Accounting Today",
       "seen_in": [
-        "Accounting Today"
+        "Accounting Today",
+        "Deloitte"
       ],
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPajNuazdueW1HamxNZFR5RXRtVzVfVVpjT3ZMMTBBWFV3Q1JELXd3RXlEN3FpUThDYi1sVFduRWZFdmhTTFF2NUlGbzhDa1cxR2cxN0ZHTW52VXktT0dFM0tkOWQ4NGh5S0hvazJIM0ZWeDJmTi1BZkczSHVYRjNJSjN4aURBRHE1dGhwLUlGQVNBdkpjVk9weTZ3?oc=5",
       "snippet": "AI can buy things for you, but most aren\u2019t ready to let it Accounting Today",
@@ -744,7 +836,8 @@
       "title": "Monday Morning Accounting News Brief: Grant Thornton Has Some Concerns About AI in Auditing; A Beancounter Battle | 11.23.26",
       "publisher": "Going Concern",
       "seen_in": [
-        "General"
+        "General",
+        "Deloitte"
       ],
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSUdEclR1TXB6cEl6VTBrRTdoNThYdGUwbGlmcGlCVWFUQktKMXlYUm5aLWwzc19oYUFZSUFGN0pYNHVrTG9fQXBEdENqeVNKXzVBaWZ0dlRfUzdWWlQ1aXlGU2pXeUpnZnZidjU0Ynh5WmcwRjVUcXlJQVRLb3BsZXZBdmRaamZFX3VId3p0NFplZm84VG5KN21MWW1HeWgwUjNEYThfNUNabjdLQnlYRUpxOWFWeXIweDdRZ2IyaTlMbldTUkE3ZHhhcUtvNlBQMVBUbWN5M0hQdmRtb3ZoLWlTQVE?oc=5",
       "snippet": "Monday Morning Accounting News Brief: Grant Thornton Has Some Concerns About AI in Auditing; A Beancounter Battle | 11.23.26 Going Concern",
@@ -867,7 +960,8 @@
       "publisher": "Traders Union",
       "seen_in": [
         "KPMG",
-        "General"
+        "General",
+        "Deloitte"
       ],
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeEJKX0IyOG4wdEZkVDVmeHBXdE9vYnljRjYtbXF5ZllWTkRSTDBRVmt4RzVaY0lJZER6TThodW9YTVlXblZjWEZvbDhaRmxZemdXWklkWFVXODBrWWZZUmw5Qkd4N3ZPV21UMEZjR0VCTG1ZTFlWbF9UVzIxYUoyd0NJWVFfUWtLd3piQ0F4WQ?oc=5",
       "snippet": "Grant Thornton warns AI use in UK audits risks quality erosion Traders Union",
@@ -6002,239 +6096,6 @@
         "Firm tools"
       ],
       "first_seen": "2026-10-30T14:48:49.018471+00:00"
-    },
-    {
-      "id": "53a32acd9d1b",
-      "title": "AI changes how accountants work, not what they do",
-      "publisher": "Journal of Accountancy",
-      "seen_in": [
-        "Journal of Accountancy"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUklWTE9obmc4M2FVYmNJUGVkZ2p4ZjZ5SUM1Njk1MEk1Z0lFSnZZd092ZWdON05ROXM3R1J4M1p5MFQ1bXk2OFRrSFpmZHRQSnlfc1lXcFRQY0d4UFBuSXRxVDJPT3dTbC03ZDRscFEzd1JIbWFUV1JFQUZTX2ozTkdrSGdxQ2RjZ2psVUpQZ0pBTUtNVU1nN19MYTBQRGFYMHc?oc=5",
-      "snippet": "AI changes how accountants work, not what they do Journal of Accountancy",
-      "published": "2026-10-29T20:28:38+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-10-30T14:48:49.018471+00:00"
-    },
-    {
-      "id": "7a83b5a9dfe8",
-      "title": "Every AI use case wants more money. Which ones deserve it?",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXNuNW94bDllSUN3UXBCVFRaUjV6bjVPWFIyVDZrdU1ac2FhZGh1UlMtcnR3YTVhQlZUUWZ0SkMzZ3pUVmlHaVhuUXF3NE43bWtNVHZ4Nk5RZl9FbWlacjAxZTNKRTBRUzVoaWlIdE5QeXFIUm5KOWs2b3VJR0dsd25RRGdTb1g5R0lFRlNiRTNwYW5MSzNtY1NNTTkxRmhzNThWQ2w2UXk4TUZPSWdUMmo4eVpYbkZYZjJUZ2JYcmFJc2c?oc=5",
-      "snippet": "Every AI use case wants more money. Which ones deserve it? Deloitte",
-      "published": "2026-10-29T20:17:07+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-10-31T14:29:28.214746+00:00"
-    },
-    {
-      "id": "bb387faffcd4",
-      "title": "Accounting\u2019s AI Boom Is Widening the Experience Gap",
-      "publisher": "The Daily Upside",
-      "seen_in": [
-        "KPMG",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQampUbUk2Y2xJd3I3M1loQlRBVFNlekkzdWM0bkg3MGt2Q3JGTWpvNy1tUk5GZHBiQUVCazA2UmV3TDRZTWFfNXIxZ0tzY014T2c3WFpRcUJaZkhkYWh5MjRNZHE5WGp3NG5yRzdINm1GcUt1czRsUzF5Rzk3aEViRlR3Xy0yU21ESnAyekk2Rk9hcUp5UlJWZkRjV0RtckJjdmpETlFvY0ZnUERJQ1hRT2tMakdVNDFLc2ZQVnhGNkI2Z0ZlbG4tQUswVFVBRERUeXNsMGZJQWFoTm9LQllEbUxCcnRqRkU?oc=5",
-      "snippet": "Accounting\u2019s AI Boom Is Widening the Experience Gap The Daily Upside",
-      "published": "2026-10-29T19:33:59+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-10-30T14:48:49.018471+00:00"
-    },
-    {
-      "id": "261dfe355bcb",
-      "title": "AI risk management & controls: Internal Audit\u2019s role",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcndERkJJRWNLQU0wOG5ENDI2WXg5bmhpX3RLeV9YR0JJWTVFWERPa2dFX3ZhS0FjcF9VVjZpUEtKZ0NlTUlNcTZHRmZOcHRIS1plbFk5cFdhWERGazBjV2VZSGt5ZHB4bm9uODB4TDhjTnhXZmQ5Tko2WF92TnE1cGdIeWEyQmtFVjU2cnJjd2lGY05KRy1DMXB5Nk11Zng2WXpkTWEtQ0w3TnFnX0diZ3BURkdYNkw5T0syaHVQSGo2M2pmX01fTnV6NA?oc=5",
-      "snippet": "AI risk management & controls: Internal Audit\u2019s role Deloitte",
-      "published": "2026-10-29T18:51:38+00:00",
-      "themes": [
-        "Firm tools",
-        "Risk & controls"
-      ],
-      "first_seen": "2026-10-30T14:48:49.018471+00:00"
-    },
-    {
-      "id": "40245dcf6723",
-      "title": "Microsoft increases Copilot capacities for audit, tax, compliance, more",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWlJRZ0plSnp4WHZaUGprdzUwbU1rUUJKeXBBYUFldjcyZVlWN3ZUbG5xanV3T1lPZkxFT1FmcTJZajhRQ05uU2VCNlNxUTlzcXB0OXBTMW5QdlJETmtWQVdSckJ3bUEwQ0lxdkxtSVlTUExRcjR2dXVTUVQ1UTR4b2pOR0k5RlFtYjFBSXVnVl8wWTZjeDVrT0xyeE5uVm9NWGZJQ2VTN2E?oc=5",
-      "snippet": "Microsoft increases Copilot capacities for audit, tax, compliance, more Accounting Today",
-      "published": "2026-10-29T17:38:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-10-30T14:48:49.018471+00:00"
-    },
-    {
-      "id": "72b576e364a4",
-      "title": "AuditPro.ai Expands Platform Access to College Accounting Departments",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "AICPA",
-        "CPA Practice Advisor",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmFkRUpTak1obnE5b1dqT1paRW5qc3ZTSEZjSmtTUkRPU2lrczd2ZFN6VU5XMm1adUdmTDhmV0FqdVJuQ1FZZWp5dWlaRExsRDVTNkJxUFJoSGVyeW5tVGVNY2MwclZjeEttYWJVVm5KOVM0aVVkZ2d2ME1XVTM2ajE0WHBmb0lmcDZyZzRqRklubHZLQ09lQTZXZ3IyZXhXOUZnUy05d3MtYklNXzRsMElZRXZ0Q1M3YmNxZ2pET2M?oc=5",
-      "snippet": "AuditPro.ai Expands Platform Access to College Accounting Departments CPA Practice Advisor",
-      "published": "2026-10-29T16:23:09+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-10-30T14:48:49.018471+00:00"
-    },
-    {
-      "id": "de2cef449fa1",
-      "title": "AI Agents for Accounting Firms: Top Companies Building Custom Automation (2027)",
-      "publisher": "Nerdbot",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZkxBeVBoR2l3NFczdjVJUmhLa21MQ3FlWDMwdXVmSlBValVyYm9sNkpVdktHZGhUQUh6M3dvYmNvSTliRzRhWkh1THNyRlVUcFBiUXI1Y2hvaTlZR2lmSHExRWZzNTJ5NU15U015MFRINHVRSkxlLU45OEFqOE1LcDlEc3BBSEpxOWhrblgtU3lFN3RNbWpaN0dTN3JyLVVaS3Q3UmZCR1M3cDBk?oc=5",
-      "snippet": "AI Agents for Accounting Firms: Top Companies Building Custom Automation (2027) Nerdbot",
-      "published": "2026-10-29T16:12:05+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-02T15:45:55.754325+00:00"
-    },
-    {
-      "id": "cd3036ea8bc7",
-      "title": "Collective raises $100M in new funding for AI finops system",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSkpfWDBhVU55d2dlZEVNYXR6VVlrMWVzTTV3Yzc4UlpkZmUxTFJXTWhmdHJQM1dPRlpORlF6SDQ4OUZReEhTZ3VEeDA5UkMwTm9sYmJMZ01GU3Z1OUhBZlBmcThGZmhidHZJXzZxZzNIMHlxRmlWY21rZ3FCUGx1R2xGTGowLU12R0RaWWVEdklDVDlKeUJYSFdYd2ZCTkZwTHM5Yw?oc=5",
-      "snippet": "Collective raises $100M in new funding for AI finops system Accounting Today",
-      "published": "2026-10-29T15:21:00+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-10-30T14:48:49.018471+00:00"
-    },
-    {
-      "id": "62397a3c6440",
-      "title": "Ravical Raises $17M Seed to Scale Accounting Expertise With AI",
-      "publisher": "Unite.AI",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FTlJnWC1SU2pYMmdQSnBxdzQ0cUNEYlZmSEpFaTFZWXVFZXRhOWNscnNTOFVhSElfUFFIdlFCMGsyY1IyV3BNOVlRMm41NkVHclBhejhaLU9rVDcxczRzZjdYMjdhZ1JaTW9KWk5fMFR5NFVRbWFj?oc=5",
-      "snippet": "Ravical Raises $17M Seed to Scale Accounting Expertise With AI Unite.AI",
-      "published": "2026-10-29T15:01:03+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-02T15:45:55.754325+00:00"
-    },
-    {
-      "id": "fd45b722779b",
-      "title": "Internal Audit Budgets Rise, but Cyber & AI Risks Outpace Function\u2019s Capacity",
-      "publisher": "Corporate Compliance Insights",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0Vm9BbFM4cTFkU0FROEFzTEpyd3lBNmtxRWk4Uml6N1hSckZhNGpBNDNZLW9pTjVoN3FyVXhNX09Od0hRSVVFWjkxQ2lxYnZ0c0s1b2lwYmhhUGxOaUtXeW1kZnpPbjhONDZTcnBQV01EU1MxWUp0cFkxWnRDdw?oc=5",
-      "snippet": "Internal Audit Budgets Rise, but Cyber & AI Risks Outpace Function\u2019s Capacity Corporate Compliance Insights",
-      "published": "2026-10-29T14:14:11+00:00",
-      "themes": [
-        "Risk & controls"
-      ],
-      "first_seen": "2026-11-04T15:43:29.484728+00:00"
-    },
-    {
-      "id": "efb414a57632",
-      "title": "AI use cases by industry, function and type",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Md1NXWENicW9pNWx3a0g3WEVfb0pYSUptT0J6QTV3ZElBMlVYcThvakt6YlV5NFRUaFRQNUNEeDlMM0Z4cml5X2E3VWlCVkRxREZ6QjhPMWU3b0ZhQzM0SmdzNVZzZWZKc2x2eTl1dG9TX1VUUmJWMQ?oc=5",
-      "snippet": "AI use cases by industry, function and type Deloitte",
-      "published": "2026-10-29T12:26:36+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-10-30T14:48:49.018471+00:00"
-    },
-    {
-      "id": "f45a9f249c4f",
-      "title": "160 Health Seeks Auditor Switch Amid AI-Driven Expansion",
-      "publisher": "TipRanks",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWW82SzNGN2N5VXl4bGlqc0QzeUlFdUp6bmJ5d0FzTzVJZmowVzloQkk3RFBtVDUtZWkzcWxCaWJQWVpZRmJHLUxVS055N0ZRX29FSGxUNFV6UElyYXVGSmZJd3lnQWQyN3hERE5uNnVEcVBDMnc0dHN1dDZrZlVHSnBfXzVDd3J6a0dUZ283U1lBZ1d5ZkN5NHpqWElLQ3JXU3pTUE1XYTdzNjkxUnVQMU1NRG5aM3pzOTVSVENoUjA5MWZE?oc=5",
-      "snippet": "160 Health Seeks Auditor Switch Amid AI-Driven Expansion TipRanks",
-      "published": "2026-10-29T11:19:02+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-10-31T14:29:28.214746+00:00"
-    },
-    {
-      "id": "59866a377929",
-      "title": "Enterprise AI Enters an ROI Reckoning: More Use, Uneven Value, Reveals Deloitte Survey",
-      "publisher": "PR Newswire",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcGN3MzRSeXJGdGJPc3F0ZzEwQ0YyaEFELWkwWkNYcWs0Vlg3T1Q5MTVDZVRBeGQ4TGxmUkJlV3ZmMjJGRlZKSzZieXlVaVU2SGFNWk9DdVVEV0JSRXY1VlhsU1lQR216OXNoVnFaMFRjZnRwbTg4YXZlWDAyeUtfMi1uQ1poNXNwY1ZXY3hNSXBxbzd2UkdUVU12dEVyOXhqWFNEMXVPazl6VDRobTJlNjZOeE01S09OTGJ5YTVDTkhONkR5X19PNjRtTXhsZWNLeXdqN1Nn?oc=5",
-      "snippet": "Enterprise AI Enters an ROI Reckoning: More Use, Uneven Value, Reveals Deloitte Survey PR Newswire",
-      "published": "2026-10-29T10:07:20+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-10-29T14:48:30.296897+00:00"
-    },
-    {
-      "id": "48a6abb1846b",
-      "title": "Leapfrogging to the future: Securing an AI-native Middle East",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTy11RkU1VzZKcG5TaUNnd3JNSWxaWTM0RVo3ZmMxRmpUcGlmNnJUYU83T1dXREhqV3gzTm5lc3hhMllDRkFpZGoxYUJlWkh4WVNJWWlQT2VsMGJyYTZXODhDeXpLSDBRTUdNQmpsNmd5N0dEX2lZOXFhVHJKMWxlZ1dmLXl0SUREMkRhSXhMMnp0eDdvYTJuT2JwcXA2eGpKMTk0RE8wVlAwalJjZzdLTWZGU3Z4dGQ0M2JGWQ?oc=5",
-      "snippet": "Leapfrogging to the future: Securing an AI-native Middle East Deloitte",
-      "published": "2026-10-29T09:45:59+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-10-30T14:48:49.018471+00:00"
-    },
-    {
-      "id": "f5e4f107ea78",
-      "title": "Swiss CFOs are more optimistic than they have been for a long time, while AI is putting pressure on entry-level jobs",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSTVDSzNJcHNrOElKWTlRcWdwRW95WWxoN3FrS3BENW1JdGlxX1B4OTlXS1NzeGh5X0VFRDNPaURfQTVoZE14Z2hyc3Z0ZDZkUzhSZ09JdFBMdkVIbFZtYVl0Sl9LRHZFejJDd2QyS3VoSVlrdWxRNjF6U19mUmVGZkRfR1FrNmQtcW5qNVFQdjVSU00yMzVuSWhKQ0s1OERaWFFTUWxjSzBUMXh6VFlmcG1KeEx6STBPUURWajhXZjF0OV93cVVkb2hoaVJnNVFxVmlmTEQ2eWFjU3pZemxNdWN6VktaN1B4VFUxNVhOSEtLRW8yT3FPWXN4WEw?oc=5",
-      "snippet": "Swiss CFOs are more optimistic than they have been for a long time, while AI is putting pressure on entry-level jobs Deloitte",
-      "published": "2026-10-29T06:47:42+00:00",
-      "themes": [
-        "Firm tools",
-        "Skills & careers"
-      ],
-      "first_seen": "2026-10-29T14:48:30.296897+00:00"
     }
   ]
 }
