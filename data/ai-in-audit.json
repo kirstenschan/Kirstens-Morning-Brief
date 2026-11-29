@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-11-28T21:58:03.609877+00:00",
+  "updated": "2026-11-29T21:58:44.365290+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -9,33 +9,63 @@
     "Other"
   ],
   "recap": {
-    "written_by": "ai",
-    "quick_take": "Today's stories point to a gap between AI hype and practice: firms stumble on AI errors, most aren't tech-forward, and accountability questions remain open.",
+    "written_by": "rules",
+    "quick_take": "5 new AI in Audit stories since yesterday.",
     "standouts": [
       {
-        "id": "1df5d64f4c0f",
-        "title": "Major accounting firm apologises over AI mistakes",
-        "publisher": "The Nightly",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNXpBN3RLZ2Q5MUFOM2NtN1dfTTVkZlhRdi1WakpUcmM0dzBndl82Y1h0ZUJIMVNtWXozWXY4cmh4RTU5TlRCZTRrc3NKM05fM2Jxc1c0ZWtTMnBYVGF2M2V5ZTlDX051UnRYWnkzeVlzblZsRlJrV2lKMVNZdWo2ejJSdnpBNlZKOHp4TkFCZXJOc0RJMHlJbmdNRkprblpPblBwYmpLTFdiUXhVaHUyNTNaR0pkMGdQd0RtQ2xUV1RBUmJJMTdUYUhTSmR1VjFvcTl2RWRhUHRWV2RMNGtUYXln?oc=5",
-        "why": "A major accounting firm apologised for AI mistakes, a real example of the quality and review risks you'll be expected to catch and discuss."
+        "id": "3334c85ea2e6",
+        "title": "AI-led analytics, risk-based screening to shape future of employee verification: KPMG",
+        "publisher": "ANI News",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaDlaMXVnNXpfRHVpOEdfUDBrRTNGZUUyVkk0UGRpQzJGMURKWS1rYnFDUUtlSG1zc3lWcTF3cEZmV3J3bExYa2tSQndfSEl4NDdWcWlWNVpCZF8tQzlXMTJPWi03cFhrazV4eTZYOXhfTHFoUDJReDFQSTRTYnNqV3VpQkszekVNN2hueVZVYUFLWHo2bUw3VlQtYWY4VDZpeFFmbG9IZjZYeElzcnp5em1TYl8tdHN2UXFLblN3NzdKaDZNVGtwdjQzVHJ6N1U?oc=5",
+        "why": "Themes: Firm tools, Risk & controls"
       },
       {
-        "id": "29dd29947906",
-        "title": "Friday Footnotes: 'Tech-Forward' Doesn't Describe Most Accounting Firms; Brother Can You Spare Some AI Tokens? | 11.27.26",
-        "publisher": "Going Concern",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUlJEUXQzaTY2UlpxeUp2VUt4eU9VZl9mYVVWcXY1SmtCdGdOTDFGeWxzRW9aUG9OQWdwQldrNzJ2T2Yzakhtd0JhV3FWYldueEJqUDdVc1VtbWhLNGd2ZUQ3ay1DS2pKdWxxZ2I4STBweDRHUDFHWXA2MndJZzNKNno2VDI5dzRIRUZYMlI0TzdaNjBJVUN6ejRMRl93RzVDbm9RMmNyZk1WTWNxdHVQc0Nidi11UDRLdmVWRGVPamlpVHJCcWpfMS1hMHRKNDYtVVM3dkJtRmFsa0k?oc=5",
-        "why": "Suggests most accounting firms aren't truly tech-forward, so expect uneven AI tools and use that to temper interview claims."
-      },
-      {
-        "id": "6198e2b26e94",
-        "title": "Banke jo\u0161 tra\u017ee ko \u0107e biti odgovoran za AI",
+        "id": "98fc84238069",
+        "title": "Managing the AI impact on organizational resilience",
         "publisher": "kpmg.com",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY1dxMmRIMVYyY0hLVjBzMTVxbmI0cDlWSzZGMFVqWkUxcHZOLU1vOWI1a3BOVDNiUTZKNXFRck1IcHVtSW5fcVRSX3VQaEFfV2dKSmxCVkpfOHVxOGRvVGxmOWNvaWxrQjVOeTN2czRudGxvWTJIYW9GbFV1WGV1MHlJd2ZDX21aLXNXQkpMZzAxTUZ0YS1nNGpaYUNzTFByaWtJRF9tSWEwOGlK?oc=5",
-        "why": "KPMG piece says banks are still working out who is accountable for AI, a governance and controls issue relevant to audit clients."
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTHp6ZDB3NFJXNmV6V0ZmdFRCcjM4ektPMEVRRWpMd0xYLUZ6ZnZoVVk3WlhkVWhLUEx4b2xQcEtvSmJhbEctVVVYb1R1MDR4ZmNBSVh3VlFpenlkcTkzZy1LR2QyQ3ZKclptQWRRLUF1Z1A2aTVXd2dranVRUm5ERkhCd1Z3N0YwSk1zYVpBMzltLXEzN2tnRVVjdHk?oc=5",
+        "why": "Themes: Firm tools"
+      },
+      {
+        "id": "7ad100487d4d",
+        "title": "Cortea's Valentin Neumann: AI is the price of entry in audit, experience is how you win",
+        "publisher": "Dealroom",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdnBIdk9sWkNQX1drU1FNYmFsWDNxRTVpZHZubDluZlNvdnFaWVVOcG5UQWpsVWJhUGZBOS1wOU5OaEczN2xLZ1ctdXR3d3Fnb1UzdWpveVBXTUM2bjEyWmJXRVdubjdZYTdOVFR6dWRsU2JHclUycUg2UnY2cHhHd2MtX3A1MDQ0VjlvdXNmMi0zdlg0Y2NNMG5saU1kdWphQm40ZzZlclFQMWtVdUFkTjRPVXhJV0pod3Zr?oc=5",
+        "why": "Themes: Other"
       }
     ]
   },
   "stories": [
+    {
+      "id": "7ad100487d4d",
+      "title": "Cortea's Valentin Neumann: AI is the price of entry in audit, experience is how you win",
+      "publisher": "Dealroom",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdnBIdk9sWkNQX1drU1FNYmFsWDNxRTVpZHZubDluZlNvdnFaWVVOcG5UQWpsVWJhUGZBOS1wOU5OaEczN2xLZ1ctdXR3d3Fnb1UzdWpveVBXTUM2bjEyWmJXRVdubjdZYTdOVFR6dWRsU2JHclUycUg2UnY2cHhHd2MtX3A1MDQ0VjlvdXNmMi0zdlg0Y2NNMG5saU1kdWphQm40ZzZlclFQMWtVdUFkTjRPVXhJV0pod3Zr?oc=5",
+      "snippet": "Cortea's Valentin Neumann: AI is the price of entry in audit, experience is how you win Dealroom",
+      "published": "2026-11-29T15:15:19+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-11-29T21:58:44.365290+00:00"
+    },
+    {
+      "id": "98fc84238069",
+      "title": "Managing the AI impact on organizational resilience",
+      "publisher": "kpmg.com",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTHp6ZDB3NFJXNmV6V0ZmdFRCcjM4ektPMEVRRWpMd0xYLUZ6ZnZoVVk3WlhkVWhLUEx4b2xQcEtvSmJhbEctVVVYb1R1MDR4ZmNBSVh3VlFpenlkcTkzZy1LR2QyQ3ZKclptQWRRLUF1Z1A2aTVXd2dranVRUm5ERkhCd1Z3N0YwSk1zYVpBMzltLXEzN2tnRVVjdHk?oc=5",
+      "snippet": "Managing the AI impact on organizational resilience kpmg.com",
+      "published": "2026-11-28T23:53:05+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-11-29T21:58:44.365290+00:00"
+    },
     {
       "id": "e43d41a65148",
       "title": "The Human Limitation of Artificial Intelligence",
@@ -65,6 +95,22 @@
         "Other"
       ],
       "first_seen": "2026-11-28T21:58:03.609877+00:00"
+    },
+    {
+      "id": "3334c85ea2e6",
+      "title": "AI-led analytics, risk-based screening to shape future of employee verification: KPMG",
+      "publisher": "ANI News",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaDlaMXVnNXpfRHVpOEdfUDBrRTNGZUUyVkk0UGRpQzJGMURKWS1rYnFDUUtlSG1zc3lWcTF3cEZmV3J3bExYa2tSQndfSEl4NDdWcWlWNVpCZF8tQzlXMTJPWi03cFhrazV4eTZYOXhfTHFoUDJReDFQSTRTYnNqV3VpQkszekVNN2hueVZVYUFLWHo2bUw3VlQtYWY4VDZpeFFmbG9IZjZYeElzcnp5em1TYl8tdHN2UXFLblN3NzdKaDZNVGtwdjQzVHJ6N1U?oc=5",
+      "snippet": "AI-led analytics, risk-based screening to shape future of employee verification: KPMG ANI News",
+      "published": "2026-11-28T06:37:00+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-11-29T21:58:44.365290+00:00"
     },
     {
       "id": "6198e2b26e94",
@@ -134,7 +180,8 @@
       "title": "Op-Ed: Is AI replacing auditors?",
       "publisher": "ITWeb Africa",
       "seen_in": [
-        "KPMG"
+        "KPMG",
+        "General"
       ],
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYmh5ekI3QjJUT3VOUU16cGZPZFNLXzgyNWFycW1sWkNNSWs5cGlXUVB6MXpmV1NCNDVGTm5lYkcxa3pUb3ZKTnRYSjVPMHhjemk3elNfbVF3eXpqeE84NEN2ZTNPVFZBY1FPV3JpRkw0Zk0taTBqdVI1QXZHYi1TRUdB?oc=5",
       "snippet": "Op-Ed: Is AI replacing auditors? ITWeb Africa",
@@ -158,6 +205,21 @@
         "Firm tools"
       ],
       "first_seen": "2026-11-27T23:06:12.147667+00:00"
+    },
+    {
+      "id": "dd45ddaa63fb",
+      "title": "Miles Masterclass Launches the World's First AI Labs for Accountants at the World Congress of Accountants in Seoul",
+      "publisher": "Yahoo Finance",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODNFUnFwUlpHZnNwZDRzR2xIOWxSZW5VOTFxc29TZjVQbWx6REM2eVdmZG5iS3lzT01lTkFnZjNiQ2E3OXFsT005Y3VqTXdNbFhWd2ZCeTM4QXR4ejJlT0lyQ29mc0J1WGo1cWVkb0o3WlFjb1Rmai1kelVSRUJiZVl3QkxMU1hlV2Rsb3FVYTRKUzVaR1YtRkVOWkNFM0FPME0tUDVR?oc=5",
+      "snippet": "Miles Masterclass Launches the World's First AI Labs for Accountants at the World Congress of Accountants in Seoul Yahoo Finance",
+      "published": "2026-11-27T06:34:00+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-11-29T21:58:44.365290+00:00"
     },
     {
       "id": "21b56631f8e8",
@@ -405,7 +467,8 @@
       "publisher": "Accounting Today",
       "seen_in": [
         "Accounting Today",
-        "Deloitte"
+        "Deloitte",
+        "General"
       ],
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPajNuazdueW1HamxNZFR5RXRtVzVfVVpjT3ZMMTBBWFV3Q1JELXd3RXlEN3FpUThDYi1sVFduRWZFdmhTTFF2NUlGbzhDa1cxR2cxN0ZHTW52VXktT0dFM0tkOWQ4NGh5S0hvazJIM0ZWeDJmTi1BZkczSHVYRjNJSjN4aURBRHE1dGhwLUlGQVNBdkpjVk9weTZ3?oc=5",
       "snippet": "AI can buy things for you, but most aren\u2019t ready to let it Accounting Today",
@@ -450,7 +513,8 @@
       "title": "WA government suspends Deloitte over AI-riddled report on uni merger plan",
       "publisher": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
       "seen_in": [
-        "Deloitte"
+        "Deloitte",
+        "General"
       ],
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQWpfVHFVck1MbVIwS213WkJnWGR6cGdIOGNnVXhJSGZ5N01jQ2lhN3FjN1B1YUMzRTV2ZkYwVFZtbUpkQ1c1RGk2QWJKN2xyd3hUQlZ2MVhVaXFWOWU2b19uazREdm00M3dxcmdhTUpHTjNISUNoYS1NUmRXTFk4ekxONVl1UlVib0dhWW9ZUkNtN2hkYnQ3enB1cUd6cElXa1pET3AxNHU2cXJhb1NkVg?oc=5",
       "snippet": "WA government suspends Deloitte over AI-riddled report on uni merger plan ABC News & Headlines \u2013 Australian Broadcasting Corporation",
@@ -521,6 +585,21 @@
       "first_seen": "2026-11-25T23:25:49.380817+00:00"
     },
     {
+      "id": "6c8e03b558c9",
+      "title": "AI Visibility Audit Names Five AI Search Visibility Gaps to Check First",
+      "publisher": "mykxlg.com",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOcDk3ellFTkF2NTZWM0d0Vm5rLUxRdkRwZlhWUHEyR0RMc3l3ZDR4SVR4WVA0V2tMRXItMWRaZDJVdm4tVXYzdGtKWTBFNEFHcHBhM2xpZWM5c29rcndNaFRKVEVnTXVDTGRBRGEtT3VfR3FaSURETllkYlNGQnV6NjJUc1cxX2Jad0hkdUdVNkpJenNWLUhzd3pfX3JJWFlkd0dZRTVNUm1pQWhaeVlCSUJZYl9oZGs2VXpzZzBubkxzYVZmS2Q2Z2RtVHZFQ1hxUkEzUFJnczMzSkhwZGp4dFdKZ0FpM3l5OFZyMGVHNHZ3X0ViVXZtaU55MzNfd1ZtaV9obmVR?oc=5",
+      "snippet": "AI Visibility Audit Names Five AI Search Visibility Gaps to Check First mykxlg.com",
+      "published": "2026-11-25T02:35:03+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-11-29T21:58:44.365290+00:00"
+    },
+    {
       "id": "113c7bcb6ffc",
       "title": "What SOC 2 plus AIUC-1 adds to AI assurance, and what\u2019s next",
       "publisher": "Journal of Accountancy",
@@ -542,7 +621,8 @@
       "seen_in": [
         "AICPA",
         "Accounting Today",
-        "General"
+        "General",
+        "Deloitte"
       ],
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGxMckZrLVJQSUhBN2V1cmEtWlpCazFVWkM5Y3MyYk1QZDdaQkhHb2Vnc3FlMWlVaENhT1BGZWNCSGhBa0JwRTE5M3MtMk95MUFkbDAxME1nZHVVMXZWbHluSG1LejRNWVYyQ3FHLTZYSVhGQ2k2YkJFTXlhcHA4d3dheWdQMEtvcVFPREFGdFczVk41djBxYlhGZkZ3TEw4NG12UE9PVzk?oc=5",
       "snippet": "Proposed SOC 2 changes lower disclosure threshold, add AI disclosures Accounting Today",
@@ -729,7 +809,8 @@
       "title": "AT Think What AI can and can\u2019t do for family office accounting",
       "publisher": "Accounting Today",
       "seen_in": [
-        "Accounting Today"
+        "Accounting Today",
+        "General"
       ],
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLUhyRkVncTN0eUpabURtSHEtY1pSQ09ON0sySVBLdDZSY09LR2dVTjBBcThjWHpXanlWN2pUWTFhUXhaSk4wQ1BxY3k5bW43YkphSVNUbW1XSGJ2MHA1dUotYkI4TDRHTERPV3NXRWJQbHRyeDdTZDVDVjBfMEd0em11M3JoTDA5aUV2d3EtNndTVDVSX01tQQ?oc=5",
       "snippet": "AT Think What AI can and can\u2019t do for family office accounting Accounting Today",
@@ -5881,221 +5962,6 @@
         "Regulation & standards"
       ],
       "first_seen": "2026-10-31T14:29:28.214746+00:00"
-    },
-    {
-      "id": "691d14a88c2a",
-      "title": "The AI tool your firm needs to navigate accounting's future",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "AICPA",
-        "IIA",
-        "Accounting Today",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQajB3ampVOHhlQVhYLWxOZzhob0V6Tlh2dzNscTcydUZrYjNYc1J0RURFVF9xeWpqSHg0eHNJcmlTZ2Z1OXp6TDFmRzdDdmhpRGxkamYwTWZCb3poTXVmT2xkMkRzUGJyS2phcGxSWUxWazhvWVJUTHlkb0VwcHFUcm9YR3ZFSmFESWtaTWgwTUxwRlEyUXl3YXBRUQ?oc=5",
-      "snippet": "The AI tool your firm needs to navigate accounting's future Accounting Today",
-      "published": "2026-10-30T21:31:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-10-31T14:29:28.214746+00:00"
-    },
-    {
-      "id": "d51620898d0d",
-      "title": "Beyond compliance: Identity security in the age of AI",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRWk1d1hPVEFHZUZCS0NWTDdvVTdGdy1ULTJSYWRZblB6VUlubVdxVUNXQUJnRHpMSm9qUGo3NXkxZXFxZGJGalRWbDF3WkFGSU11Y08yR05hMVN2Yk1ocHdfUlg0MFZEYmxOOVprcVlnUzJxVi1HRk0xWWkweWJYYU53ck9KanZSTnk0b3ln?oc=5",
-      "snippet": "Beyond compliance: Identity security in the age of AI Deloitte",
-      "published": "2026-10-30T20:50:03+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-10-31T14:29:28.214746+00:00"
-    },
-    {
-      "id": "74fe784e7e29",
-      "title": "Leaders from Wolters Kluwer, Microsoft, Salesforce, and McKinsey challenge accounting firms to make one AI move in the next 90 days",
-      "publisher": "Yahoo Finance",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSmY1alhlSi1sTTBhUUs1NHhKeXV0dEhRNkZpNEx3cTlaeEhLRTRXM3dJclhJVUI3c1J5YkdNb3lIaEY1UkxjV2diR2lKdVkzSnh1cmJJOUtrSGdaMk00ZjZmaVc1Rk9PVW5FV2dBRDFvdGowMW4wUjdDSU8xVTJtWXFBQlBuWUVlQ0RwRWtaSWxtVjdFdlhHUWk3aUxjUzNfLS1GZ0hWV055R1E?oc=5",
-      "snippet": "Leaders from Wolters Kluwer, Microsoft, Salesforce, and McKinsey challenge accounting firms to make one AI move in the next 90 days Yahoo Finance",
-      "published": "2026-10-30T20:15:00+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-02T15:45:55.754325+00:00"
-    },
-    {
-      "id": "fe22a9b10fa8",
-      "title": "SPYR, Inc. Engages PCAOB-Registered Auditor to Audit SPYR and Ledjr AI",
-      "publisher": "The Manila Times",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZTRweHRLaGVPcGM3SGpxUEE3alJpNEpMUGlTZWM4TEFzVnAwR2RLTTBsUzBmLVlnekktemdRR3ZXOF91M3hjWGtNdmhsa0hKWTY5OVl3R00tckR6cEYtN0kzQjE4Y3d5Y0N3WTNENEtKS0dJSUlEejNPY2ZnX1I3c1R2QzhkOU5zVHFZMHFaOXpMa1lHbGtneGF1NXVHMVlwRlRxcEVSa1IzeGZZZ3JldU5FRW9CS3diRTVFM05HRm5RS2tzem9PYk5XUUh4ZG04c21PTFcxQVpYQdIB3wFBVV95cUxNZThBMzVjMDhwSF9fdXBkTXdPVVF0NFd2UzNvNTFtd0tTbnk1VHFlOHRNZXdlbFgxRjkyNkhnM0NvajZYemlfVjZ2R1ptQUJETHVkRkxVV0NJLTR2RFNRRXdlcTBxWHhVaDRldjFWVzYtYkQxN2ZxcjVybFdLcWVabEpBaXdjUzZGOWI0aUZwUmVMNjh0dGlrd3VzYTZ6UV9FZmFLWGUtR09ETWVHM01KbklmYXAyX1VDRFlldVpSR0g4eG8yS2RkUWdOV21kZ29TOGxWaU9xcFpyLU8tV0RJ?oc=5",
-      "snippet": "SPYR, Inc. Engages PCAOB-Registered Auditor to Audit SPYR and Ledjr AI The Manila Times",
-      "published": "2026-10-30T20:08:05+00:00",
-      "themes": [
-        "Regulation & standards"
-      ],
-      "first_seen": "2026-10-31T14:29:28.214746+00:00"
-    },
-    {
-      "id": "f1c2e9555d9f",
-      "title": "Yooz Adds to Its Line-Level Automation Capabilities with Agentic AI Allocation",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVC1NQlJ0cGd1d0N1QXN3TWV3eVJMY25hRVFFNnJwckhkVGFQTlNkQVpOeS1tSHZfTUJUWmRFb3k5V0hXcTctaWJfc0IyV1I2S1dtWmFDQk0tN2NOTFVjRjRxTTRTeGZ3T2FEVFJPTVRIYzUxeFFjbW9mMzhjWlhoU1UtSXN6QWU1MjJIRDQ4R00zS0RPZTRFUWxCcUdRbkhOX0xuUUlKdFhzRGpqb3M0dWF1SjZCWWFzQmY1ZnRXdGxKVVRrODB3Z2NTdkw?oc=5",
-      "snippet": "Yooz Adds to Its Line-Level Automation Capabilities with Agentic AI Allocation CPA Practice Advisor",
-      "published": "2026-10-30T19:20:46+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-10-31T14:29:28.214746+00:00"
-    },
-    {
-      "id": "f50e9d64b06d",
-      "title": "Deloitte firms celebrate a decade of Transfer Pricing Advisory Firm of the Year recognition in the Americas, and become the AI Leadership Advisory Firm of the Year",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONm90b0NxTUViSHhlYzgxbkxiMklBU2NxR1lrNVlfa3h1SnRCWm42X2dXck5RVC1oWWtZdGpoWmJIR0pZWlRUYk1UNFB6akxqRmZSak5PMkhkUGZRTGpROU5tZER2c3N2TXc0ekQ4Q1gwQm93MW1HbXFya0o0MVpGVl92bjBsRzNqcDNlalYtOFNLSzZyb2pKZmlQbTYzWEFDM0VvN290TnBZQUNSeFJpT2p3?oc=5",
-      "snippet": "Deloitte firms celebrate a decade of Transfer Pricing Advisory Firm of the Year recognition in the Americas, and become the AI Leadership Advisory Firm of the Year Deloitte",
-      "published": "2026-10-30T17:34:11+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-10-31T14:29:28.214746+00:00"
-    },
-    {
-      "id": "c8741738ef6e",
-      "title": "Month-End Close Automation Tools \u2013 Accounting Technology Lab Podcast \u2013 Oct. 31, 2026",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNajUxUXNTNEltT1c5VTlLT0dDc0R0MThYbm9RMUc3NmdnVDZ5eGtteFd0T3g0LVVVcm90SXNvR3BtcnNnLTJlTnZ5Y1gxZ1FNbC1ER2xob3JvQkxneXE0eE9XRVg1cWZyTVM1SjFZZHJ1ZXpYSmRvY2QtSkFERWRUNkl2QkJLSWtNaVBBNzdDTnJyOXFmbnp0NFpRS3J0ZHozUWVqZk14UDVqcTdvbXJDYkJZTU0yQVMtemZSNUpjcU4?oc=5",
-      "snippet": "Month-End Close Automation Tools \u2013 Accounting Technology Lab Podcast \u2013 Oct. 31, 2026 CPA Practice Advisor",
-      "published": "2026-10-30T17:14:54+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-10-31T14:29:28.214746+00:00"
-    },
-    {
-      "id": "3aa22e56961f",
-      "title": "Microsoft Touts New Accounting Capabilities for Copilot",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor",
-        "AICPA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbGd3bC04QWtHN3UzZnpOdnE3ZjhZdWl3MVVmQXVmTDV4bkpkVUJCU3cwektFczdEenoteklwaFJ1alFuaGhnWnZGOGNZNjBnT3paZ1I1RVQtSDZ1cmlreEpHRGtDSlBWSHNVNi1MVEtac2FEZWYzbkV0Ul9QUEVvQnFTYlVSMGRaRGVkX0t2bkRfSUE3b2tfX00yWlpDaTBacTVXU2FYYndKVkh3?oc=5",
-      "snippet": "Microsoft Touts New Accounting Capabilities for Copilot CPA Practice Advisor",
-      "published": "2026-10-30T16:50:16+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-10-31T14:29:28.214746+00:00"
-    },
-    {
-      "id": "92a5617b5708",
-      "title": "AI won't fix your culture. You will",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxYUpWU1pFTEk2QmctQkZNVHF1SzUtYTc2Ry1Dc1VvbzU2VW9qbVdneU5UUnhudzNqNUVIMURKQmNxWm96LWxMUmJxWWFvaEFKRGZrODlLRW1pUkxHdGZ5c0hyeUpuOWM0akpMZXZ2X1dtSC1iWGlBRUtxMnNxdw?oc=5",
-      "snippet": "AI won't fix your culture. You will Accounting Today",
-      "published": "2026-10-30T14:00:00+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-10-30T14:48:49.018471+00:00"
-    },
-    {
-      "id": "b5f8283a69ce",
-      "title": "Your AI agents are getting cheaper. Your business might not be.",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb1M1UTB3ZDNLSUhWTkgtMm1MdWhPdHlmTVZxeUZyb0l6ZWNrbnQ5bmoxQWVGUnpFQThUUjhIeVoya0YzN3haVVM3ak5WOW00LVNfQ3dIX3J4MXpIaDZYSUVJNmFLbl9UZW0wYXV1N2duV2VEZHhWQWdYWnpZTHBjdGNtS3drZEJZQVhnWG9uYVVWSVh6M2hSZVZYcC04dGhLajlLY0hUODJFSjdRTENCZHVjcmhvcjFLWUc0cGlBVzEzOHpGV2ZFc0Vn?oc=5",
-      "snippet": "Your AI agents are getting cheaper. Your business might not be. Deloitte",
-      "published": "2026-10-30T12:43:35+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-04T15:43:29.484728+00:00"
-    },
-    {
-      "id": "7a1f022de8f1",
-      "title": "Deloitte Wins Inaugural AI Leadership Honor and Ninth Consecutive 'Tax Technology Firm of the Year' Award at 2026 ITR Americas Tax Awards",
-      "publisher": "Yahoo Finance",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFo4bXQ2WE04X3ZkZnBRN2dQcFZVdUUzellkeWpNdDFLNGVEMEl3bTdhYmdOZXNUT2QxZFlaZEtpdFUtN3BRSHg2VVVPaDEyVGh3anZ3Q2t6U1lLTG5Qam9uVEQ0czBlaUhMQlh0MVM0cjk3Q0V0VUZITWFyS0E0WFJpR2JvQWhQZVQ0MEVGZ2QyU3lxSnlIQXJKQnRmUnVXcmtn?oc=5",
-      "snippet": "Deloitte Wins Inaugural AI Leadership Honor and Ninth Consecutive 'Tax Technology Firm of the Year' Award at 2026 ITR Americas Tax Awards Yahoo Finance",
-      "published": "2026-10-30T12:02:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-10-30T14:48:49.018471+00:00"
-    },
-    {
-      "id": "e8420cd4f467",
-      "title": "[News] Audits, Rejected Orders and a Shot iPod: Apple\u2019s Reported NAND Playbook Before the AI Memory Crunch",
-      "publisher": "TrendForce",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcnZFNDdVQ2U1d09DQW41a1RMZktydm4zR0c2Tl8yZFVmOWpadXZFQUVPNklZQXp6bU9lSnBVZzZRWV9OdzBwbGU5d1lnajYzb0pRR0UzS2tpM25uYnJXWENLZ3U0ZTFUOVhyQzR3VE9WVjJucFhGVHhRVXpIeGhDYWdZOHM0SDU2UWR1aVlxb1NxZ0RSb3Rra2Q0NzhObGwzOGRhWXRxVzI5ZWhIZUMzN1lJTnFuajlua2xmbFhSNzNBeGMyTzM4eE5abnZVZlQ3LTN3cDNyWHlkR2lJSldhQ2MtZ24tLUU?oc=5",
-      "snippet": "[News] Audits, Rejected Orders and a Shot iPod: Apple\u2019s Reported NAND Playbook Before the AI Memory Crunch TrendForce",
-      "published": "2026-10-30T05:08:43+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-10-30T14:48:49.018471+00:00"
-    },
-    {
-      "id": "2b488ebf6bd2",
-      "title": "HRK beats out 7 to win FCC Mandated Audit Services contract",
-      "publisher": "OrangeSlices AI",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNakxaejVBX3V1eUVPM2FSaTZXZ2xlbmFXTDRzZGhMT0l3U1hIbnlrbmRuaWJFcWRDLTY2VEhZNW1jb29rXzZRUURuZURIdmtuaWhWNnVrcUJVUVltUXJjYmppSkRDUEJFMXEtSDZiZExUTk5GTS1iVnE4Mzh4Z3d5SVNTRWlIem1Wc0FRNQ?oc=5",
-      "snippet": "HRK beats out 7 to win FCC Mandated Audit Services contract OrangeSlices AI",
-      "published": "2026-10-30T03:51:31+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-02T15:45:55.754325+00:00"
-    },
-    {
-      "id": "bdb243fc39a0",
-      "title": "How retailers can win when AI agents make buying decisions",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDlNV01pb05Mdjh2ZTROLWwzSjFEZlEyM0F1UnJUaFB2SGM4b0JSTXhZd1VOSUNjTzlyalowamdrd0tWVE5DVDAxMHRDcnRMdnFkREZMYllGRVdrTHhnb1RUNzlhTDB6b0RTQk5hVUNYcHpZNHhESWZYZ2NaLWg1ZGU5NHVSMjJjSTJaTzRKYzVaWWFvWWZHVE9vcWFkQ3Uwb1J3bnlZUUNYaWM?oc=5",
-      "snippet": "How retailers can win when AI agents make buying decisions EY",
-      "published": "2026-10-29T23:16:15+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-10-30T14:48:49.018471+00:00"
     }
   ]
 }

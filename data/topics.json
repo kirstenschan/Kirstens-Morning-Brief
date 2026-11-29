@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-28T21:58:03.609877+00:00",
+  "updated": "2026-11-29T21:58:44.365290+00:00",
   "topics": [
     {
       "slug": "ai-in-audit",
       "name": "AI in Audit",
-      "new_count": 6
+      "new_count": 5
     },
     {
       "slug": "markets-business",
       "name": "Markets & Business",
-      "new_count": 284
+      "new_count": 249
     }
   ]
 }
