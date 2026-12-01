@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-11-29T21:58:44.365290+00:00",
+  "updated": "2026-12-01T05:21:08.713945+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -9,33 +9,237 @@
     "Other"
   ],
   "recap": {
-    "written_by": "rules",
-    "quick_take": "5 new AI in Audit stories since yesterday.",
+    "written_by": "ai",
+    "quick_take": "AI is now a hiring priority and a liability at the Big Four: Deloitte faces a state suspension over AI errors while it recruits AI talent. Reviewer judgment is the skill to build.",
     "standouts": [
       {
-        "id": "3334c85ea2e6",
-        "title": "AI-led analytics, risk-based screening to shape future of employee verification: KPMG",
-        "publisher": "ANI News",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaDlaMXVnNXpfRHVpOEdfUDBrRTNGZUUyVkk0UGRpQzJGMURKWS1rYnFDUUtlSG1zc3lWcTF3cEZmV3J3bExYa2tSQndfSEl4NDdWcWlWNVpCZF8tQzlXMTJPWi03cFhrazV4eTZYOXhfTHFoUDJReDFQSTRTYnNqV3VpQkszekVNN2hueVZVYUFLWHo2bUw3VlQtYWY4VDZpeFFmbG9IZjZYeElzcnp5em1TYl8tdHN2UXFLblN3NzdKaDZNVGtwdjQzVHJ6N1U?oc=5",
-        "why": "Themes: Firm tools, Risk & controls"
+        "id": "838c61ff33de",
+        "title": "Western Australia suspends Deloitte Australia over AI errors",
+        "publisher": "Accounting Today",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdkpEVzV1Y0MzLTJVWkkxUDZKLUxaNTVUZUtOS1huY3ZBVGwtS1FfNUI5U2UyMnJfX2VNOWxFd3I5a3JROHYyX3FZcDctS0RWN3A0SUJjR2xhUVd5X2huVEwySXpGSFpTT2FkVjVzT0xQNk15eHIwRXpDd0YxeXQycmFzd3p6MUZDTVBmeWFyT3ZGVHZUeGwwVFg2Vm5IZw?oc=5",
+        "why": "A government suspended Deloitte Australia over AI errors, a real consequence for weak AI oversight and a good interview talking point on review and controls."
       },
       {
-        "id": "98fc84238069",
-        "title": "Managing the AI impact on organizational resilience",
-        "publisher": "kpmg.com",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTHp6ZDB3NFJXNmV6V0ZmdFRCcjM4ektPMEVRRWpMd0xYLUZ6ZnZoVVk3WlhkVWhLUEx4b2xQcEtvSmJhbEctVVVYb1R1MDR4ZmNBSVh3VlFpenlkcTkzZy1LR2QyQ3ZKclptQWRRLUF1Z1A2aTVXd2dranVRUm5ERkhCd1Z3N0YwSk1zYVpBMzltLXEzN2tnRVVjdHk?oc=5",
-        "why": "Themes: Firm tools"
+        "id": "55cd668c5214",
+        "title": "Deloitte eyes artificial intelligence hiring push in Big Four race",
+        "publisher": "Financial News London",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXZiWksyTW5tNW5LZWJqSElwNlpFQ1ZvUE8zOWo5TTJmbGFzRzFQdmRHN2dkclV5b3NDSVprX3FyTHBxcXNQVG1MNW90dnBwTkFaLWpQYlFhZFI0MmVvei11czZUVGJMSHN3Y1c2eHFwbHNTQ1MzVTk2cFNBMmQwUG9UMUJRUHZOX0RabElheklkZlgzNE5IbnFPV1MyNVluZnB4ZFI4aWUtSVpjZEE?oc=5",
+        "why": "Deloitte is pushing an AI hiring drive in the Big Four race, signaling which skills firms want and how audit teams may be staffed."
       },
       {
-        "id": "7ad100487d4d",
-        "title": "Cortea's Valentin Neumann: AI is the price of entry in audit, experience is how you win",
-        "publisher": "Dealroom",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdnBIdk9sWkNQX1drU1FNYmFsWDNxRTVpZHZubDluZlNvdnFaWVVOcG5UQWpsVWJhUGZBOS1wOU5OaEczN2xLZ1ctdXR3d3Fnb1UzdWpveVBXTUM2bjEyWmJXRVdubjdZYTdOVFR6dWRsU2JHclUycUg2UnY2cHhHd2MtX3A1MDQ0VjlvdXNmMi0zdlg0Y2NNMG5saU1kdWphQm40ZzZlclFQMWtVdUFkTjRPVXhJV0pod3Zr?oc=5",
-        "why": "Themes: Other"
+        "id": "ee54a5b2c3dd",
+        "title": "When Software Drafts the Tax Position: Where the Reviewer Sits as AI Moves Into Tax and Compliance Work",
+        "publisher": "CPA Practice Advisor",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNX084UFh4YXZHX0lEeGVDMWh1N2hCMmVoU1VNTXVFb0gtYUpLQVNwU1ByNU0wSldENEM3TDdZNnVoM0dkdUQya3l4eEhFdGlZS0dDRFhObWxRMDVvcjdBLWJwaGE4eE8xWFprc3A3c1JqblZuXzN6MW9jNzM4Rm5vZkFFMzRPX0lBdWUyWTkxS015eG0teFM2cS1HWlZsd0pVN0ZCaXhfR214eTd1c0dscEFGT2d2RWlpNzI3RDdncHhTY2JvdkFCWWhnbkJ5XzUzUWx4YzlkSjNsc1lrLWI4QWVnRU90QUVVU0hqbA?oc=5",
+        "why": "Examines where the human reviewer sits when AI drafts the work, which bears directly on what entry-level staff will do and be accountable for."
       }
     ]
   },
   "stories": [
+    {
+      "id": "efb414a57632",
+      "title": "AI use cases by industry, function and type",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNDdFMFEtMTNqMHJEcHEySEdIUFl3ekw1TnhaNmQ2TGhvV1N5WmpibTV5TlNPTkRUaGFVNzFWbjlGX2RiNF9md0xkRUZCbnF3cVoza0Z4ZXFEanBOVzBnemVkNHVBYnBiTzhzNjFPVFZ1QXZmYTJoZWZuS00tb3pEMUVpenpxTWI1Yzgyeg?oc=5",
+      "snippet": "AI use cases by industry, function and type Deloitte",
+      "published": "2026-12-01T04:20:38+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-01T05:21:08.713945+00:00"
+    },
+    {
+      "id": "2bac623f001f",
+      "title": "Ataccama and Deloitte launch AI data-preparation tools for clinical trials and manufacturing",
+      "publisher": "Superpower Daily",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVENDclg4TEVlZ1o1YXZiNXlmcWJwYVRGM2JldmZieTdZbXI4a1QzUzhwOXBiM0k3SjlPazRzNC1SU21KZzlDckM1ZUladXlsQ2RQV1BWMF8tMTVJczFjMGU3Z3NnNXhqMW00amNYdks5X203T3g0eERFcERWOEdPdUV5UjNOTkVYM2F4SEhzSE9QUFlJQWZLX1lhMHU4cGlHc3ZHXzNCY0o5WkNXY3d2U1VvNzdVdDJDbWt6TTh6T2gzTDRj?oc=5",
+      "snippet": "Ataccama and Deloitte launch AI data-preparation tools for clinical trials and manufacturing Superpower Daily",
+      "published": "2026-12-01T00:12:00+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-01T05:21:08.713945+00:00"
+    },
+    {
+      "id": "9965167824f1",
+      "title": "Directors weigh AI guardrails, talent impact and emerging risks",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObnVRYjI0SG9DNkZwaHA1Y0x5bXdtUzdLWmlXdnJuY2VsYXU1YjN5S2FQWlRPSVZxYVVkRW5lbjJmdkt4aTVSSEtpc1JZNnhZY09UVmF3OEVJMHYtZzdfa3FTdVZtRUVhWGZVRHR5NUJ3YXFUejRpNFdvRF8yV1IxdTA0T20zNDU4ZjdrazVlMDFELXF0d0dn?oc=5",
+      "snippet": "Directors weigh AI guardrails, talent impact and emerging risks EY",
+      "published": "2026-11-30T23:38:06+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls",
+        "Skills & careers"
+      ],
+      "first_seen": "2026-12-01T05:21:08.713945+00:00"
+    },
+    {
+      "id": "838c61ff33de",
+      "title": "Western Australia suspends Deloitte Australia over AI errors",
+      "publisher": "Accounting Today",
+      "seen_in": [
+        "Deloitte",
+        "Accounting Today",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdkpEVzV1Y0MzLTJVWkkxUDZKLUxaNTVUZUtOS1huY3ZBVGwtS1FfNUI5U2UyMnJfX2VNOWxFd3I5a3JROHYyX3FZcDctS0RWN3A0SUJjR2xhUVd5X2huVEwySXpGSFpTT2FkVjVzT0xQNk15eHIwRXpDd0YxeXQycmFzd3p6MUZDTVBmeWFyT3ZGVHZUeGwwVFg2Vm5IZw?oc=5",
+      "snippet": "Western Australia suspends Deloitte Australia over AI errors Accounting Today",
+      "published": "2026-11-30T22:00:42+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-01T05:21:08.713945+00:00"
+    },
+    {
+      "id": "8f2bb54bc203",
+      "title": "What Should Accounting Firms Do with the Time AI Gives Back?",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLUVGT2dsX2ltVmY3NzlvRXJib1ZRbWtUcXNtaW9kTDFYMlh6UW9vcDZfY0t1SnVpZzk2cmFDSWt3WHhLQ21jNUZkdlBHRFpBUktEcEZsZkQ0MnpIVktKSmRTejhOOFl3Z3FhSXhzazRDSEh0b2dlQkplSTgzdnhwNjY1cThSeEV4WEVSZ3hhTUNFYjBxcnVsU3NHZ2Rvb09KTFJSdHJqV0VDanZ5YnkxdkxLVQ?oc=5",
+      "snippet": "What Should Accounting Firms Do with the Time AI Gives Back? CPA Practice Advisor",
+      "published": "2026-11-30T20:26:17+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-01T05:21:08.713945+00:00"
+    },
+    {
+      "id": "ee54a5b2c3dd",
+      "title": "When Software Drafts the Tax Position: Where the Reviewer Sits as AI Moves Into Tax and Compliance Work",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNX084UFh4YXZHX0lEeGVDMWh1N2hCMmVoU1VNTXVFb0gtYUpLQVNwU1ByNU0wSldENEM3TDdZNnVoM0dkdUQya3l4eEhFdGlZS0dDRFhObWxRMDVvcjdBLWJwaGE4eE8xWFprc3A3c1JqblZuXzN6MW9jNzM4Rm5vZkFFMzRPX0lBdWUyWTkxS015eG0teFM2cS1HWlZsd0pVN0ZCaXhfR214eTd1c0dscEFGT2d2RWlpNzI3RDdncHhTY2JvdkFCWWhnbkJ5XzUzUWx4YzlkSjNsc1lrLWI4QWVnRU90QUVVU0hqbA?oc=5",
+      "snippet": "When Software Drafts the Tax Position: Where the Reviewer Sits as AI Moves Into Tax and Compliance Work CPA Practice Advisor",
+      "published": "2026-11-30T18:02:39+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-01T05:21:08.713945+00:00"
+    },
+    {
+      "id": "baa60175d4e4",
+      "title": "PwC forms AI and cloud business group under three-year AWS agreement",
+      "publisher": "Superpower Daily",
+      "seen_in": [
+        "PwC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmhNUC1hZzVidzFCNWNFRVlpOHRBQzNzVDU3WjlqTDVPMFBVYjhydmZRTER3clo2c05KcmJFVk5YTGtlQnVUNkRvSS00V0VwekJqdGFTcnBrUXJFUFpsNDkteXpyNUlHTV94b3VqbnlROXAwNVhudWhySkI3VzB2eUVnU3F0SE83cnpfR1YyUnQ2NlFIR2NNd1VhT2ZhVkR2QXpwMg?oc=5",
+      "snippet": "PwC forms AI and cloud business group under three-year AWS agreement Superpower Daily",
+      "published": "2026-11-30T16:31:02+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-01T05:21:08.713945+00:00"
+    },
+    {
+      "id": "a012e2352340",
+      "title": "Monday Morning Accounting News Brief: Young Professionals Are Awfully Optimistic About AI; Deloitte Tops Auditor Ranking | 11.30.26",
+      "publisher": "Going Concern",
+      "seen_in": [
+        "Deloitte",
+        "PwC",
+        "EY",
+        "KPMG",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZ2M4RUpDUlkyS213OC1Pakk5Z0JGdGJudERYd1ZRdkdfcTJDREw1NjhBdFJBT1FVMmNvUGU5NTR3S1FYR2JEa3B0Vl9ianRWRDlJWlhNMzFqaTVZTFhyRlA2VEZtTm5zXzFpNHA3bzJvOVBFT21Ed3lGbEQ0WTRoUzFCNnRQVEM5YTR3ZVZSUjFvSGZaMGVQWVFsQzlDSXpaTzVHLWJBODlGdFYwbUY1SGZIUkp6NmRVenAwR0V6VjAzZl9GYWR2TmdyWU54ZS10Z2dMNTVUdzRxdnl4Tmp0Q2JOa3hxWi1pbU1vekhB?oc=5",
+      "snippet": "Monday Morning Accounting News Brief: Young Professionals Are Awfully Optimistic About AI; Deloitte Tops Auditor Ranking | 11.30.26 Going Concern",
+      "published": "2026-11-30T16:30:00+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-01T05:21:08.713945+00:00"
+    },
+    {
+      "id": "2e0e524406f1",
+      "title": "Ataccama and Deloitte Central Europe launch accelerators running on AWS to help enterprises make data AI-ready from day one",
+      "publisher": "The Manila Times",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdDdYN2QyRE1ITHVNZzlBU1hfcGFjdU1pTHhNYjBmZWJoUjRYVElsZy1kNVNkOVNJQWFpRFl4ODFwRkVJWnZ1dEFXaVpCQnY2dnRfREsyWTh0cG5kTVh6UjgxWTJadGtiaktST2c2Q0FkNjlPNUdkbnVVYll0QUYzRzZqM1ZBQmtETXFFVkljX0tnR2NtYTduN1JDc2FMMTd3Z0NpVXBld2lXaTFUbThOZHd2RlJIMHNqREF1N0NSX1NYT09jWmlGbi0tb0NzNGpIYjREdG9MOElUTWQwZTE4NzBWcGZWNXJYMnNhNDVCVjA3ZG9heVVxMDNpSmJZSURYUnRrdVoyS3otQlFQOXgxZWduQkZHTDdaWTNyQ1FYR1dzYTJWcVNYZdIBqAJBVV95cUxQdDdYN2QyRE1ITHVNZzlBU1hfcGFjdU1pTHhNYjBmZWJoUjRYVElsZy1kNVNkOVNJQWFpRFl4ODFwRkVJWnZ1dEFXaVpCQnY2dnRfREsyWTh0cG5kTVh6UjgxWTJadGtiaktST2c2Q0FkNjlPNUdkbnVVYll0QUYzRzZqM1ZBQmtETXFFVkljX0tnR2NtYTduN1JDc2FMMTd3Z0NpVXBld2lXaTFUbThOZHd2RlJIMHNqREF1N0NSX1NYT09jWmlGbi0tb0NzNGpIYjREdG9MOElUTWQwZTE4NzBWcGZWNXJYMnNhNDVCVjA3ZG9heVVxMDNpSmJZSURYUnRrdVoyS3otQlFQOXgxZWduQkZHTDdaWTNyQ1FYR1dzYTJWcVNYZQ?oc=5",
+      "snippet": "Ataccama and Deloitte Central Europe launch accelerators running on AWS to help enterprises make data AI-ready from day one The Manila Times",
+      "published": "2026-11-30T14:07:05+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-01T05:21:08.713945+00:00"
+    },
+    {
+      "id": "e7d2187d7d50",
+      "title": "Deloitte Expands AWS Collaboration to Help Enterprises Rebuild Their Core Systems for AI",
+      "publisher": "PR Newswire",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSURlUDJOMXFNcG13X0VNR2xwOGtCdmNfZ1NvUl9NY0dXdGFEeWpDZ2E0UzZZblptZzl0R1g0YTY0WmNOZ3owMWozZDlZLTZWTUUxNldOTGp6dGRiUFU0NXRZZURtUkF6QTY0QXpsMVBKeHhhTDFKNTZqN3R3MXRKY2FVeG9YNVhwbTBraDVGY0tmRV82M0VoczUxWWRvdVdBa0s2WkpHNUpDTEJQUXhMX0x3QWM5N0o5ZTdrQnU5UnZMMnpwY0dTUTg2aTVWZXV3SmJjZTROenlFb3cw?oc=5",
+      "snippet": "Deloitte Expands AWS Collaboration to Help Enterprises Rebuild Their Core Systems for AI PR Newswire",
+      "published": "2026-11-30T12:55:00+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-01T05:21:08.713945+00:00"
+    },
+    {
+      "id": "286ce32308f3",
+      "title": "Unlocking measurable value from AI",
+      "publisher": "kpmg.com",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52XzBkSGN2djZjUEVNYXBtdXgyOXoxREZYb1BRZ1Y3dkVmZGhXVVMxdjRHRWZVMTdacC1SUlAxRDVMY2RSeXdhNENSaDhpYS1wSlhUeGlSYTBnMlE3bmNIMVVCYkNCdjEzWVdaOEZJanVRSVZlSHpuMkQtdDdXbEE?oc=5",
+      "snippet": "Unlocking measurable value from AI kpmg.com",
+      "published": "2026-11-30T11:44:41+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-01T05:21:08.713945+00:00"
+    },
+    {
+      "id": "c3fd7a8018bb",
+      "title": "Agentic AI Blueprint for Telcos",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZldOWFFHSThIZHc3ZDN6RDFTX2Q2YjQ1Tm9jdW9pZ19pSi1qNElhU1o5cnl2eXZCY3FGZ19XdXVhbFdfV1JzYlBIQ19zTE1qSWd5czRXNWRhOVQ5amJHaEhUT3hSa3lPY3N3Qi1kVFlYNHB5N3VqMFFKNjg5bXFxb3FNOVhUZXlpRVRPSFVJcTRhaFBGaFRCbUlqNF9SX2tNUV92UWdR?oc=5",
+      "snippet": "Agentic AI Blueprint for Telcos Deloitte",
+      "published": "2026-11-30T08:19:04+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-01T05:21:08.713945+00:00"
+    },
+    {
+      "id": "55cd668c5214",
+      "title": "Deloitte eyes artificial intelligence hiring push in Big Four race",
+      "publisher": "Financial News London",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXZiWksyTW5tNW5LZWJqSElwNlpFQ1ZvUE8zOWo5TTJmbGFzRzFQdmRHN2dkclV5b3NDSVprX3FyTHBxcXNQVG1MNW90dnBwTkFaLWpQYlFhZFI0MmVvei11czZUVGJMSHN3Y1c2eHFwbHNTQ1MzVTk2cFNBMmQwUG9UMUJRUHZOX0RabElheklkZlgzNE5IbnFPV1MyNVluZnB4ZFI4aWUtSVpjZEE?oc=5",
+      "snippet": "Deloitte eyes artificial intelligence hiring push in Big Four race Financial News London",
+      "published": "2026-11-30T00:53:52+00:00",
+      "themes": [
+        "Firm tools",
+        "Skills & careers"
+      ],
+      "first_seen": "2026-12-01T05:21:08.713945+00:00"
+    },
     {
       "id": "7ad100487d4d",
       "title": "Cortea's Valentin Neumann: AI is the price of entry in audit, experience is how you win",
@@ -271,7 +475,8 @@
       "title": "Deloitte Suspended From Western Australian Government Contracts Over AI Report Errors",
       "publisher": "https://www.big4news.com/",
       "seen_in": [
-        "Deloitte"
+        "Deloitte",
+        "PwC"
       ],
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeW9nSEhWT1dQdXZJMi14ZEpNTGZTV01jSFNBY1VuaERhSkFoYUNjSF9YUU1wV1hxejNNNjNIS3I5MWVKWTktTWpHX3dLX01INVF6MUpNQnRYRXp5cWQzZEF0bGV1NnFkbXFqeWRKR3UxSS1Tc0g4MVBpUmVNRDAzNHRMc0c?oc=5",
       "snippet": "Deloitte Suspended From Western Australian Government Contracts Over AI Report Errors https://www.big4news.com/",
@@ -5887,81 +6092,6 @@
         "Other"
       ],
       "first_seen": "2026-11-01T15:23:50.004853+00:00"
-    },
-    {
-      "id": "238c7fb4c39d",
-      "title": "Tata Motors appoints Deloitte for Iveco audit alignment",
-      "publisher": "Multibagg AI",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLTNIMUp5VG9zNjZtWEVjQlE4S3lVLTkySkFTaUhkaGZyUWgyZGFiS3FfRDJvR1RjYURMUU5fUk44RkdhWjVsWEJHVWQ4Snl1RmswWUR6TXE5VmdDNWp0SGtrREliTWlob1V6azRFbHIwV3BEWVh2bDk5eFpiR0RyU2FvMVdzaG1nbE9GLTFvVncxRVdYMUdkT1BTTnNBdXBDYTVpUmU1TlJac2JxTE1sdXgyalI3ZWpKbEtz?oc=5",
-      "snippet": "Tata Motors appoints Deloitte for Iveco audit alignment Multibagg AI",
-      "published": "2026-10-31T09:07:47+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-03T15:35:19.510683+00:00"
-    },
-    {
-      "id": "1c90f05ae17b",
-      "title": "Tata Motors Limited Plans Deloitte Auditor Appointment From FY28",
-      "publisher": "Multibagg AI",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdm5RNFBFWnRCQjFKQzVoRTRmTkd0eHV4UkQ4Q3pqZk1IQTBxN2Q4ME5ib3JwM3ZqYTVBejNreGZqREwtaHNSbTJ2QVoxdGRuNW1BYkVUVzN2TUo2bmJVYmVMUHJLeHppOFlDVXN2cEFGY1FyOUp4SHJnbUZPR1VYVXFrZzd0ZnlQYkNiS1pQMGN1MUNaVEU0T1AyN2tPVGU3LTcxZi00UU9YQQ?oc=5",
-      "snippet": "Tata Motors Limited Plans Deloitte Auditor Appointment From FY28 Multibagg AI",
-      "published": "2026-10-31T09:05:44+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-04T15:43:29.484728+00:00"
-    },
-    {
-      "id": "50547307ed5f",
-      "title": "Quess auditor keeps qualified conclusion on tax deductions",
-      "publisher": "Multibagg AI",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdjdBMmhIa2ZLNjI5b3NQVlFmMzRlSEdKbU5XaVBfQXF4RTdDeklGWHJYNFowR3VqeUR3SzFnd1gyN1I0TEpCWU5icWUzWDBUR3ZWZVJwV3RJYVNWTlB0R2o0a2toaDBVN3JpLXY3V05uOV9Qb3I2MzlyZzlPbWoxQkhzeWU1MzlCV1A2dEhFdjdrQmU3bFMyYi1EMTBoTHEtMkdTaGtuYVNUMkdQeTdYUmNYemlfaEZBQ01VejJpTi1GUE9M?oc=5",
-      "snippet": "Quess auditor keeps qualified conclusion on tax deductions Multibagg AI",
-      "published": "2026-10-31T00:29:10+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-03T15:35:19.510683+00:00"
-    },
-    {
-      "id": "006360b9ef79",
-      "title": "Deloitte wins AI leadership honor and ninth straight ITR technology award",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdmo2cE9Db1FMRC03RU9fYmJZbjdIVHNKME9fNkJNSmJVUXc5WmxFbDlpaEtQYUN4c0t1U0d0RnFLYWd5VnI0LWZDb3VTNGRweEI5eHNYWHhuLWlhRUcxdFNrRHlqeXEyS1JWR3hLTGxsZGlSb1BrMWJJdllFTzhlYWpKdUdSR2tQTWNCQ1ktNGRZdTVaQzUtMVF6SjdfR1gyS0hWSF9TbFFCdw?oc=5",
-      "snippet": "Deloitte wins AI leadership honor and ninth straight ITR technology award Deloitte",
-      "published": "2026-10-30T22:39:54+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-03T15:35:19.510683+00:00"
-    },
-    {
-      "id": "a30015cbfc3e",
-      "title": "SPYR engages PCAOB auditor to audit Ledjr AI financials",
-      "publisher": "scanx.trade",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHVBWnI1ZHhOU2pwSVVtemJqMFlXSUIwOGZJcHNlZThjdkpDUDZtTzhrMGl4d0JiNFU4OC1YclM2MFpELVVZaVlYbVdGelg0MExqRG8yYVBGMTJTanZTM1F0aHZrWXkwbGlBeVBrWXhqazh5UDc0bVowZ3NBNEx0Q3E0N2w1bW9LUU9iTlJZd1BiTVNPbWdacy1VTGhmQTlXYlFOZXRR?oc=5",
-      "snippet": "SPYR engages PCAOB auditor to audit Ledjr AI financials scanx.trade",
-      "published": "2026-10-30T22:03:11+00:00",
-      "themes": [
-        "Regulation & standards"
-      ],
-      "first_seen": "2026-10-31T14:29:28.214746+00:00"
     }
   ]
 }
