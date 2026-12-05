@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-04T22:16:18.763453+00:00",
+  "updated": "2026-12-05T22:06:21.979552+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -10,32 +10,93 @@
   ],
   "recap": {
     "written_by": "ai",
-    "quick_take": "Big Four firms are pushing AI agents deeper into audit and advisory work, while Deloitte's research suggests governance of those agents is still immature.",
+    "quick_take": "Big firms are pushing AI fluency into hiring and operations, while the AICPA names a global AI lead. Expect AI skills to come up in interviews.",
     "standouts": [
       {
-        "id": "e1d458476658",
-        "title": "KPMG\u2019s 100+ AI Agents successfully audited a listed co\u2026.Are Auditors\u2019 jobs at risk?",
-        "publisher": "The Finance Story",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOXoyZlBfRFNyQ0toYlAwYldTVGpWTmtZbmEzY3NiYm9TX2t2VC1XZjdHMlpHa3RsV0lOa214X01PTEhLSlU2VndlbzBxOGRDTGttTDdpamhRdnRteFZ1TW5rOTlmZXVjVXBLN3JzS1BXQ1BVSC1rUDZLVng4aS1UMTFOV3A1UnB5cFFjMmZWRVlTT3g5Rm1haEMzUTlHN25DZFd6cHFR?oc=5",
-        "why": "KPMG's 100+ AI agents reportedly audited a listed company, which raises the question of what entry-level auditors will do and gives you interview material."
+        "id": "ab65c4ac2fe4",
+        "title": "PwC Predicts Early-Career Hiring Surge as Firms Hone AI Fluency",
+        "publisher": "Bloomberg Tax",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2Z5UEtRWHN4cTAzRFhsVW5qTmktTzVCd0dZSlROdDF2Q29pYldMbHpmeUhVSFNvcDdpVmRFdDhTSnJDd1BndkVlaHBRelRUTWVxanBsYjdPMEkweFZhamdqM3BibGtlWXFXSW93b3RtTVVtdUp5UW5CSF81WVRLQkpQR1B6NVBsU0J3Z0dWcHBVY0JlRFZkTXBacE93TGNqZE1fQnhiTlpibXNRVjdaNnpCc1U?oc=5",
+        "why": "PwC predicts an early-career hiring surge tied to AI fluency, a direct signal of what entry-level hires will need."
       },
       {
-        "id": "1a3929cbb0f1",
-        "title": "AI Agents: Deloitte Finds 80% of Governance Practices Are Immature",
-        "publisher": "Brief IA",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQUYwWkpXSEQzc1JUOEt5ekJ3ZG1CbEx4ZTNUZjdKdU1QQ3kwdDE0ZnpnVTlhazNmVVNCRUNCaUdOd3ZhNDRaNjdmOHpKUnh1b005Yk5FUjM5bmZRbFhOelBEUmUxSldNcENlRDBQMzEyMlQ0RkdheFlYSmJHRV9LS1RIdVZUYlRRU09ZR0trQWNRX1R1?oc=5",
-        "why": "Deloitte finds 80% of AI agent governance practices are immature, a gap in risk and controls where auditors may find work."
+        "id": "be8c228c3c05",
+        "title": "AICPA and CIMA expand Amy Pawlicki\u2019s role to lead global AI",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYVk2V0ZlTTRBXzRGM0FJOHJpekp1OV9XSnptWmdpSkVGcGFVM0RUNlBLZThWNm1WMmtNTkIyZUVvQjZTVFpKNi1BaUZZbGFoQTZROGxwRkJhQlZWVEdfUnAtNDRmc3VOSFB3bmF5cHc1eXlsZG1rLU1ZSkdEOFRJZi13?oc=5",
+        "why": "The AICPA and CIMA giving Amy Pawlicki a global AI lead role shows the CPA profession's standard-setting body is prioritizing AI."
       },
       {
-        "id": "128238ce9e6c",
-        "title": "EY announces the development and demonstration of an implementation of AI agent controls and execution evidence using NVIDIA technologies",
-        "publisher": "EY",
-        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcTcxY3BtbUFZTjNLaWtHNFBWQUt2cUdTRkpIcW00WDA4Z0RuRS1xT21jV1Z6UkN2ZHhoSlZYeHlpX2pDazczNVY4OXphUUZ1ak5qandLcnl1NjRRMjh5VTJObWdIc0RQa01yM2FVclRFY0xYZmU5UXV2b3VJTk4xcnRTQ1ExQnhhRXkyRF9hTE8wX0NXWUU5QkdTQjd6NHdFV3FncVV0azZoT0FQNmJEZXh6TElPZDdydGdLQVA1YTh4Vjg2QUo2S1IwY0FBX0xLOW9KRjItUHdHRkc1WUVPVXBlRHBkNkI0U3gtZFVVSEJYQk5QWkNqTWJXbzJ0NWg3UkE3aW9xRVYwN2s?oc=5",
-        "why": "EY demoed controls and execution evidence for AI agents using NVIDIA tech, showing how firms may test and document agent activity."
+        "id": "2f460bf78521",
+        "title": "PwC and Armadin announce collaboration to strengthen cyber defenses with AI-powered offensive security",
+        "publisher": "PwC",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaWpzanRZV3EzSEhiUm8tWDMxV0lGaEFobEx2U29WQmQ5VmltVXpjVEpuSGVhV3lILXluNlVLSEtMSUg5dzhPaGxZRlNoS3ZWNjhWcl9QRFUxYkFLa1loZlNURnRpUm1VZ2Q3OFNWMU5COGVaOC1vUnBGblprT1lMeVAycG1fYnlqdVlmSEc0SW43VHc?oc=5",
+        "why": "PwC's tie-up with Armadin on AI-driven offensive security shows how agentic AI is shaping cyber risk and controls, which auditors must assess."
       }
     ]
   },
   "stories": [
+    {
+      "id": "07fdd878a964",
+      "title": "The State of AI in the Enterprise \u2013 2026 AI report",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUVREYkptal9nUmFBQkVOUXEyenVHbFBVTGQ5SU5OV1FlRGMyYXZLdGl6M2U5RUJZX3ZXc3JLcXFsZjBTTWJDYU8ta1FTSGRnYzdZQmhQN3pnYzZKb2lOa3FCeVJ3OVN3UXhDM3hHMlpSTmVBY3N0OFBpcUdEQjVTdlJzdldVRUFTZk9RZTlaX1ZncmVtaEZET1BSMUNqQQ?oc=5",
+      "snippet": "The State of AI in the Enterprise \u2013 2026 AI report Deloitte",
+      "published": "2026-12-05T20:29:13+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-05T22:06:21.979552+00:00"
+    },
+    {
+      "id": "0ef36cb19827",
+      "title": "CFOs invest in AI, but do not know what it delivers",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVVU4ZWZ0TE5ZY0w5Y193VmFGMHJlQ1FEbXNVSjViV05TT2t6c3dfT3ltWHkwZkh0NEI3Y3hVaW5VOXV2VVl4dzJnSlBjdnJYRVdCbmU5ZVdUM1F0Z3owdlJGOGFJVDEwNGV4cThjaEgxZ25BeG5oQU50Z2NiWXVWeA?oc=5",
+      "snippet": "CFOs invest in AI, but do not know what it delivers Deloitte",
+      "published": "2026-12-05T08:09:38+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-05T22:06:21.979552+00:00"
+    },
+    {
+      "id": "6210bed1f260",
+      "title": "How AI agents are changing who books travel and how",
+      "publisher": "PwC",
+      "seen_in": [
+        "PwC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTzAzZjVTblJZclR4TDk2d1hPdnRXbGpLTXo2WkFLUndNdGo4ZVQwMXFOcl9ySDhIWlhxcG5oWk11NHFCYWJXTGpVNnYtYzJOQ3FnelEwcnI0dnRBQ2pDNEZwaXdrUm9hX05hMEV4Y2hKVnNGUkNCby1zdW5qWWxVYVFESDFNT2o0bk1N?oc=5",
+      "snippet": "How AI agents are changing who books travel and how PwC",
+      "published": "2026-12-05T05:21:42+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-05T22:06:21.979552+00:00"
+    },
+    {
+      "id": "06c85a5bed02",
+      "title": "PwC partners with agentic cybersecurity provider Armadin",
+      "publisher": "Channel Dive",
+      "seen_in": [
+        "PwC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTHlGaFFzZmIzQ3dSbjdoZkNYZUFVT1RzVnNxeVozbjlTMnU4UVA0ZEZDdzNxWDRyMC14dXhUaTVqUGxlZFJhejFrV1FSMmpFNjhRcVlxT3NLb3BqYXQ2TGdjRXJnV21qMl9aNWRuVlpqRmF4ZVY1X1NQVE5nMGNkNWVfV3BnREt6R0VteDcxZ056Z1E5X3E0R1cydFI2Zw?oc=5",
+      "snippet": "PwC partners with agentic cybersecurity provider Armadin Channel Dive",
+      "published": "2026-12-05T05:17:53+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-05T22:06:21.979552+00:00"
+    },
     {
       "id": "e713eeafb32a",
       "title": "Online CPE & CE Session Dec. 10: The AI-Assisted Tax Practice: Faster Answers, Automated Work, and Human Responsibility",
@@ -83,6 +144,22 @@
         "Other"
       ],
       "first_seen": "2026-12-04T22:16:18.763453+00:00"
+    },
+    {
+      "id": "9dfa80b86828",
+      "title": "TurboTax AI will prep returns, but accountants will review and file",
+      "publisher": "Accounting Today",
+      "seen_in": [
+        "Accounting Today",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMzNwLThGQXBfNTNYSTBINGNGZlp5Uk1HX0UxZ3BCRFppMFY0WG44WFItSjZ2dkluejdFSG1ldlc1TnEyNEVjS3pFdThnTTZfT0VKcUlpdkNBRHJQMzhxYnpvSk1yQ3hlWmlPbl9rLURvUGdRc0czSVNyTkQ4OTIzSkRuaDhRR29pZ2FMMG1uNEM3dUFVTzVuRGVLY1JsWnVNb0p1WW9Hd3Zzb01SaWprNlFHN19aaXc?oc=5",
+      "snippet": "TurboTax AI will prep returns, but accountants will review and file Accounting Today",
+      "published": "2026-12-04T19:08:22+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-05T22:06:21.979552+00:00"
     },
     {
       "id": "4aca61fa1bef",
@@ -346,6 +423,21 @@
       "first_seen": "2026-12-04T22:16:18.763453+00:00"
     },
     {
+      "id": "27167a6ebddf",
+      "title": "Bestow Launches AI Migration Tool With Deloitte",
+      "publisher": "Wisevoter",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWU1VTU5qVnZSUEJWRzV2dmJqd1UyakR6U2oteHZMOHhzNHZBdy10dDI4dUtsNUNkaTlkUGkxaFoxQTVHU3pKd2VmUmtwbm5DNlVZYmFkVUtRcTlHc3dDZ25aVERUMmFMT24wamxyWDdiTFhLOE1fUjdJTXB0aDdOZEI3NW12eURlZzN6em5CZ3pWc25BUUE?oc=5",
+      "snippet": "Bestow Launches AI Migration Tool With Deloitte Wisevoter",
+      "published": "2026-12-03T16:04:46+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-05T22:06:21.979552+00:00"
+    },
+    {
       "id": "6ed546bb8122",
       "title": "AT Think The White House AI accord has the right structure. It needs credibility",
       "publisher": "Accounting Today",
@@ -500,6 +592,36 @@
       "first_seen": "2026-12-03T16:58:17.679421+00:00"
     },
     {
+      "id": "1530e28c46b3",
+      "title": "High-performing AI starts with human-AI habits",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOWMtYV9mMXNPYWpkakpvOERMekQ5V1NtMXoxakRtWnhuWFVFVG1qS2xHd1EwQTk3TUVHdnV6dnBwNzBLbFR6dVRaMmdPd0dQUFZ4OFd4UXpaZWVOdWcySXE5S291Y2kzSkxwSzV6ZUNydzVRR3RZME9vZVh5SFY3d29ZYjFELXVpY0oyUktPbGZIc3Nkal94aW5vX09LZw?oc=5",
+      "snippet": "High-performing AI starts with human-AI habits Deloitte",
+      "published": "2026-12-03T12:43:13+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-05T22:06:21.979552+00:00"
+    },
+    {
+      "id": "be8c228c3c05",
+      "title": "AICPA and CIMA expand Amy Pawlicki\u2019s role to lead global AI",
+      "publisher": "Yahoo Finance",
+      "seen_in": [
+        "AICPA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYVk2V0ZlTTRBXzRGM0FJOHJpekp1OV9XSnptWmdpSkVGcGFVM0RUNlBLZThWNm1WMmtNTkIyZUVvQjZTVFpKNi1BaUZZbGFoQTZROGxwRkJhQlZWVEdfUnAtNDRmc3VOSFB3bmF5cHc1eXlsZG1rLU1ZSkdEOFRJZi13?oc=5",
+      "snippet": "AICPA and CIMA expand Amy Pawlicki\u2019s role to lead global AI Yahoo Finance",
+      "published": "2026-12-03T11:28:38+00:00",
+      "themes": [
+        "Regulation & standards"
+      ],
+      "first_seen": "2026-12-05T22:06:21.979552+00:00"
+    },
+    {
       "id": "1fc50cf0c630",
       "title": "EY survey finds corporate America is deploying AI agents faster than it can supervise them",
       "publisher": "Crypto Briefing",
@@ -530,6 +652,22 @@
       "first_seen": "2026-12-03T16:58:17.679421+00:00"
     },
     {
+      "id": "ab65c4ac2fe4",
+      "title": "PwC Predicts Early-Career Hiring Surge as Firms Hone AI Fluency",
+      "publisher": "Bloomberg Tax",
+      "seen_in": [
+        "PwC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2Z5UEtRWHN4cTAzRFhsVW5qTmktTzVCd0dZSlROdDF2Q29pYldMbHpmeUhVSFNvcDdpVmRFdDhTSnJDd1BndkVlaHBRelRUTWVxanBsYjdPMEkweFZhamdqM3BibGtlWXFXSW93b3RtTVVtdUp5UW5CSF81WVRLQkpQR1B6NVBsU0J3Z0dWcHBVY0JlRFZkTXBacE93TGNqZE1fQnhiTlpibXNRVjdaNnpCc1U?oc=5",
+      "snippet": "PwC Predicts Early-Career Hiring Surge as Firms Hone AI Fluency Bloomberg Tax",
+      "published": "2026-12-03T10:00:00+00:00",
+      "themes": [
+        "Firm tools",
+        "Skills & careers"
+      ],
+      "first_seen": "2026-12-05T22:06:21.979552+00:00"
+    },
+    {
       "id": "9957f24b06ef",
       "title": "Finance Trends 2027: How Finnish leaders can turn AI investment into measurable value",
       "publisher": "Deloitte",
@@ -545,6 +683,36 @@
       "first_seen": "2026-12-03T16:58:17.679421+00:00"
     },
     {
+      "id": "104dec04d659",
+      "title": "The Human Premium: Why the age of AI is the age of HR",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWm1mWmtsSjFQZXZkdUNVOWZzX2l5YnVhblg0U2ktOHFSR3lscndhNXFKc0V3Wnc1emdzMWNRbmxsZDZVaTVrZUd1aklLcFdTQ2pWRmR4Z01DQkxXc1EyVWNMZTJIT211Ri1rcnJsUFZqdWxJSU1wczZsSzZETHpzdVY2OTI1MGtIS2FiUElzdnRtbDFZa0NwdV9pUXQycVE?oc=5",
+      "snippet": "The Human Premium: Why the age of AI is the age of HR Deloitte",
+      "published": "2026-12-03T08:00:00+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-05T22:06:21.979552+00:00"
+    },
+    {
+      "id": "73f5ec0c6e51",
+      "title": "Agentic AI threats are here: What defenders can do now",
+      "publisher": "PwC",
+      "seen_in": [
+        "PwC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV8wZ1hPSFEtakdnQnJRNm5NN0dIc1ZKNnpFU3lZdGp6VG1NSVVfVWExOWN3UkMtS3N3QUEwNkdkRWhBeEZxaUtjUGdlUWZRcW5NVTl5MHBaRG1oZWZrdXRhN0RaUXdaZ0pBZlVUM0hhRzZ3ME41T3hDRU0zazQxZWVWTFp4cjVzWGd0Yzc2MkFHMV9TcHh0MkxoLTRpVmhyTmVnd294SzBHb3lqNzNzbzdR?oc=5",
+      "snippet": "Agentic AI threats are here: What defenders can do now PwC",
+      "published": "2026-12-03T08:00:00+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-05T22:06:21.979552+00:00"
+    },
+    {
       "id": "7444a298551e",
       "title": "AI for Accounting and Management Control: The 2026 Reference Guide",
       "publisher": "Brief IA",
@@ -558,6 +726,22 @@
         "Risk & controls"
       ],
       "first_seen": "2026-12-04T22:16:18.763453+00:00"
+    },
+    {
+      "id": "8d09826010af",
+      "title": "CPE Session Dec. 9: How AI is Changing the Work of Audit Firms",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczU0NzQyRHdLS29zd2NXUDZFTm1Pa2xUekl1YmF5YUxBV2VGSWN2LTlPOTlqV2JhT1NUQmxZQlkyQVlzX2FQcUwtbGYyUGFTTGRBV2lFeVNiZWtrcGVnZlFOdExoTUh5Q0NpTU44aUFyMkVBN1NLOGdwd21wb1NfRFNRbE1Md2NRRm1neVRRZW1IQmFldlpxVHJxYlc3cGxDeDlkeld2OUFMYzRzWlJTal9WWllEZw?oc=5",
+      "snippet": "CPE Session Dec. 9: How AI is Changing the Work of Audit Firms CPA Practice Advisor",
+      "published": "2026-12-03T04:16:42+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-05T22:06:21.979552+00:00"
     },
     {
       "id": "695827759782",
@@ -606,6 +790,21 @@
         "Firm tools"
       ],
       "first_seen": "2026-12-04T22:16:18.763453+00:00"
+    },
+    {
+      "id": "929aa6bad909",
+      "title": "Payment Times Reporting: Managing the compliance burden with AI",
+      "publisher": "Accounting Times",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOXJmaE5CX2RWSnRHclBLbmhMdG1nUV9yQmphZThodVR3bTY2dk4wNUMtd19nTkFJemdBazc0aHBmeWhnXzRwV2s2c2duTHdZa3FXOGEzZFlrWXdINjlDX0VabjRIZXczNFlJTG1hSy1LTWJhcnl4QTQyXzFWdGVCcEM4T2lsdWMtYTM3bTJLSzZnd1VOTVMtT1I1QVdiSnZCSmhhN0k1Q19CTS1S?oc=5",
+      "snippet": "Payment Times Reporting: Managing the compliance burden with AI Accounting Times",
+      "published": "2026-12-02T20:21:04+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-05T22:06:21.979552+00:00"
     },
     {
       "id": "52bd5f314ec6",
@@ -704,6 +903,21 @@
       "first_seen": "2026-12-03T16:58:17.679421+00:00"
     },
     {
+      "id": "a9ad523694e7",
+      "title": "Cross-border Tax Talks: Grid expectations: Data centers, AI value creation, and tax strategy",
+      "publisher": "PwC",
+      "seen_in": [
+        "PwC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRVFxdFZzajRFTURQQlZUNWNUemRXOTF5d2NOUkY4YU00NXpSdHNoZHpGS285U1ZnZ0lnLVhidUY1bEdDUXBZRTliZDBRRlc2VkxmWFU0ajE3N05wNHMwYkd1NkZGaV9wVzF0Mlp1OXhUUFJFZHY0aWVzazNNNHJSa0VCQ1FyTENCS0NHaDVvZnRQUjgtdnQyUzlOc0I4U3I4X0JnemNoaGc0OVBxcEszbDBfV1d2QldPbGphaVNiWFhZLUdh?oc=5",
+      "snippet": "Cross-border Tax Talks: Grid expectations: Data centers, AI value creation, and tax strategy PwC",
+      "published": "2026-12-02T15:41:18+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-05T22:06:21.979552+00:00"
+    },
+    {
       "id": "9c913da45bb5",
       "title": "Are We Using AI to Solve the Wrong Problems in Accounting?",
       "publisher": "CPA Practice Advisor",
@@ -794,6 +1008,21 @@
         "Firm tools"
       ],
       "first_seen": "2026-12-02T12:48:18.462628+00:00"
+    },
+    {
+      "id": "d0c4ea16aa4e",
+      "title": "AI for Accountants: Transforming Your Practice and Unlocking New Opportunities for Clients",
+      "publisher": "Superpower Daily",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNb0c1WXJsNDY4RDZXRXY1R3hFNzBrX3NUazdldF9PM2Y3ZjNiLU9OUWx0c0FTNDMwakVTNi11eGRQWi1udUliTUFPUmVUWlBBdXJoU2hTbmVHeUY1SS1hQ2NEcjY2SEh2Zk5yTXJNQlh3bi1FYlNYdnd4c2FOdlhjVkEwaENDWWJrYlFRVHZUVlhmc3ZmaDNHNHkxYWM5M1ZwVW5pNFhaZHphb08xdUVVU0dDQVgza0xuZTYtOGFjUFFwNkFrN1dSSHBWZXNwTEd4bzlvU3pES2JjYmUyTTJJM3BuQVFvZVloMFlPVWZwMWRFejA?oc=5",
+      "snippet": "AI for Accountants: Transforming Your Practice and Unlocking New Opportunities for Clients Superpower Daily",
+      "published": "2026-12-02T05:26:42+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-05T22:06:21.979552+00:00"
     },
     {
       "id": "2cca02a7f9d8",
@@ -1030,6 +1259,22 @@
         "Firm tools"
       ],
       "first_seen": "2026-12-02T12:48:18.462628+00:00"
+    },
+    {
+      "id": "2f460bf78521",
+      "title": "PwC and Armadin announce collaboration to strengthen cyber defenses with AI-powered offensive security",
+      "publisher": "PwC",
+      "seen_in": [
+        "PwC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaWpzanRZV3EzSEhiUm8tWDMxV0lGaEFobEx2U29WQmQ5VmltVXpjVEpuSGVhV3lILXluNlVLSEtMSUg5dzhPaGxZRlNoS3ZWNjhWcl9QRFUxYkFLa1loZlNURnRpUm1VZ2Q3OFNWMU5COGVaOC1vUnBGblprT1lMeVAycG1fYnlqdVlmSEc0SW43VHc?oc=5",
+      "snippet": "PwC and Armadin announce collaboration to strengthen cyber defenses with AI-powered offensive security PwC",
+      "published": "2026-12-01T14:38:09+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-05T22:06:21.979552+00:00"
     },
     {
       "id": "64ce7bbd610a",
@@ -1312,6 +1557,21 @@
         "Other"
       ],
       "first_seen": "2026-12-01T05:21:08.713945+00:00"
+    },
+    {
+      "id": "9db88488ca53",
+      "title": "Deloitte Expands AWS Collaboration for Enterprise AI",
+      "publisher": "Inside Public Accounting",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0RtTGhGQ0h3VmFFMEZTYTFZaWM5cDRaNnBEWlJjd3Z4M2ZxZF9PQ2x2OVVfdWhlSDBtaG8zMGd5bTBUZ3NubzVzMmRqSFctejFPWjYyYlhjZGNmRVVrcjUxQVpmSG13SVhUYVN1ZUxfSjNwbkhSbDQ0cV8tWi1mYnRMQkpleXBmRFJNQzE3NHMwckpJUXNiUVk5U2FCbVJpcWlNT3FfN2xMVjY1SDNpUmUyYlVTZw?oc=5",
+      "snippet": "Deloitte Expands AWS Collaboration for Enterprise AI Inside Public Accounting",
+      "published": "2026-11-30T19:10:19+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-05T22:06:21.979552+00:00"
     },
     {
       "id": "ee54a5b2c3dd",
@@ -6374,297 +6634,6 @@
       "published": "2026-11-05T23:59:28+00:00",
       "themes": [
         "Firm tools"
-      ],
-      "first_seen": "2026-11-06T15:36:14.790374+00:00"
-    },
-    {
-      "id": "76bde25350fb",
-      "title": "White House Accord: AI governance and board oversight",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWxvbGN5b1l4Sk9BRkZycXVybHpmTVdGRVVQYTdXNkl1Qm9KOWhrOXNITVZ5WjBMNzVvem9wbEg5cHZjeDNqcEZqZGQxajdFckFxZVR5LTNLa0ozdEJ2X29DaHlsdjQ0Zl9YVENONmdTRk1jTlpfa2k5QUdBQU83ZVN1UXpaUGRaOV9MMU1uYzBRMGo4cVpOMVhqdC0?oc=5",
-      "snippet": "White House Accord: AI governance and board oversight EY",
-      "published": "2026-11-05T21:11:00+00:00",
-      "themes": [
-        "Firm tools",
-        "Regulation & standards",
-        "Risk & controls"
-      ],
-      "first_seen": "2026-11-07T15:26:04.482579+00:00"
-    },
-    {
-      "id": "d956fadac103",
-      "title": "Scarcity is pricing the logistics model out of the market. AI is your only way out",
-      "publisher": "PwC",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa3pEdktYQnR1bzJsbXU2dmhTMzFPSWpOTmszZUhpM2pveFBfN3RfUTJCWHlqdm9SajVfdzFfT3pfcUFHUE9Vc3V0Vk15NlN3ZU1TUk0wS2RCY2E2ZWZqMnlPcy1qWE9kdVFKR0JtX25jN0k0ZXBQa0k5bXhWVktra0xFQ0I2Wi1vWkM4U0JYcVpNUXJYeWxhWGJ2NERxWFF2Y1RFM0NhWDJjWU9hZVBFbGZYR0NGYkhnYWR0U2VR?oc=5",
-      "snippet": "Scarcity is pricing the logistics model out of the market. AI is your only way out PwC",
-      "published": "2026-11-05T21:05:38+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-06T15:36:14.790374+00:00"
-    },
-    {
-      "id": "30cf7fd3cdc2",
-      "title": "\u2018AI is Being Overlooked by Small Businesses,\u2019 Says \u2018Shark Tank\u2019 Star Daymond John",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSHVsd25yYm5Ka2JFdkR2SnlWQVlLYmJDM0Zoa3NwWEc4Q1ljVUVOWDdEODBvTERJUzVJaENtWGE5LXlWUXIwelNGVFpVZ0pDYWNxWHlGTmNJUFhxanFQTUh1YXprUEo3bGh6ZWcwZTJKdDNPc3lxZVBpS3RscmxEOWxMZkVTeDR3bDNoUWRlXzV0OUJmNkhrdExHOVIwSmg1YXROb0d4MFBJaGJHbXIyZVdPYWFIdC1PS2o5a0pqcGZJaXlSQ3RnOURB?oc=5",
-      "snippet": "\u2018AI is Being Overlooked by Small Businesses,\u2019 Says \u2018Shark Tank\u2019 Star Daymond John CPA Practice Advisor",
-      "published": "2026-11-05T19:50:38+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-06T15:36:14.790374+00:00"
-    },
-    {
-      "id": "abd17f979be5",
-      "title": "What AI benchmarks can teach accounting firms",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0hoUGs4NlNad05oTFJNanNwSU02b0J4cUFacldFcmFWQ0JHR20xT1R1S2RJZlNIQjZGd0VGeTc2VUpkUWM4b3N6SW1TSGhZX1IyOVBUQ2RNamoxai12bjlveklEbjNSQ005N3BSZ0pGRDVweWs5T2E0djJVYlNJSWdKN0NEdGh5Sndid0JR?oc=5",
-      "snippet": "What AI benchmarks can teach accounting firms Accounting Today",
-      "published": "2026-11-05T19:45:00+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-06T15:36:14.790374+00:00"
-    },
-    {
-      "id": "93981de96471",
-      "title": "Capital is concentrating in the largest deals, while AI and energy attract investment",
-      "publisher": "kpmg.com",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTGN2ZkNHYUViLXFua0d3NU5yVjBWWlhiZ1JCdkxaOTRFQXBibkZwbWhyVEIzNWNXRkZDbWNKYTdadEY2UXpUWGg4V0dWWG1QN0lQa2RRZzNxTEFqVE1DandvMmNZYVdaZVhucV9sYi1vMGNTb29XR1ZaX3I3VHJCT29HZGRXb1l2OG91VFlBUkRnVllfOWZJaFQ5Qi1ZaTItcTBMU2p4ZTZnRk00S3YtV0NGU1JlSnFZemcteHJtNFJ5UzRsM2RIWUdkcF9fVzRRY21qUF9HZ1dadWRnLVE?oc=5",
-      "snippet": "Capital is concentrating in the largest deals, while AI and energy attract investment kpmg.com",
-      "published": "2026-11-05T18:37:17+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-06T15:36:14.790374+00:00"
-    },
-    {
-      "id": "b862d57741f1",
-      "title": "Gartner Identifies Three Steps for CFOs to Turn AI Time Savings into Business Value",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLXFxcW5CT0FGTzNKVzE4emJCMjZRMUFwT2xLU2YybkJCOEEyVmdKN0lVZGhZU2hEbXVDVXVRWUxoTzBrTE45cUk3VzlsTXNzZDQ0RjZ3WWQ1ek15VXZYQlZGc3RqbENhdlczV0xQMEgwTE9ERE5XVTRxamhIdTBQYmF2NW1HUjFOYWh4SUxhekFiOWRrbFJrNmM0VDVnT29BajY2TU5HV0xIa1k1Xy15VjBHSlltZkNYeE41UEcwTlJlcldma3UxYVFNRDhLM3RHLTlN?oc=5",
-      "snippet": "Gartner Identifies Three Steps for CFOs to Turn AI Time Savings into Business Value CPA Practice Advisor",
-      "published": "2026-11-05T18:24:35+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-06T15:36:14.790374+00:00"
-    },
-    {
-      "id": "fd10352f8d07",
-      "title": "AI Moves Into High-Stakes Financial Judgments, Raising the Bar for Governance",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZU1fVFlDNVBaT05DQkdlZ2lZcUZlVG14UHEzNnVZbkp5X2RhaDZvWVlaRVd1TWlDMkF6NW5VVmRXMzVuczIwQzhBeE54RkVPc0E5NVdKM05HdVNQNnFmdU9LUGNJM0lwZ3hWUEluZnhyN3NiX3ZTTXRzNVNzU1VWUU9NN0xDc0tIUWY2Y0NKaTRkYzVDd3ZSdnlUMlYtaWxlVFloNnc2QXFDWWNPSk5vUG5mMnNFeHktNFRjMlJ3OEdJYjJ6VGtBeHpR?oc=5",
-      "snippet": "AI Moves Into High-Stakes Financial Judgments, Raising the Bar for Governance CPA Practice Advisor",
-      "published": "2026-11-05T17:20:07+00:00",
-      "themes": [
-        "Risk & controls"
-      ],
-      "first_seen": "2026-11-06T15:36:14.790374+00:00"
-    },
-    {
-      "id": "5a636dd82077",
-      "title": "Copilot is not an AI strategy: how infrastructure prevents standstill with AI",
-      "publisher": "PwC",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMWJqVDNEc1lDRUh5WUlQdGZSeklwb3NzY09uYU02MlZpek5TWjlzOF9yNFFqX00tNTFaTmxWa1hiN0ZvU2ZWTVctYVNaY0FtUG9FSURSci13SUFCUUxSdUlsTXl0aUpFTktrSWtndGxscXBNSGxrRlU0TmFBRXhCb3V5RktGdnZEVFdxeTAtNU1TSWVYb1EzNk42M3VYd0tRSzZ2VWVVWDVaYXRvU1R4UDBR?oc=5",
-      "snippet": "Copilot is not an AI strategy: how infrastructure prevents standstill with AI PwC",
-      "published": "2026-11-05T17:18:24+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-06T15:36:14.790374+00:00"
-    },
-    {
-      "id": "7a0cd18ef878",
-      "title": "Wolters Kluwer launches agentic tax preparation capabilities in CCH iFirm Taxprep for Canadian accounting firms",
-      "publisher": "Business Wire",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQM2hJUVR2cU9mZEs1cDdLMWFNTmNsckZNNHdnSlRDdW5xUlJ5anlCbG02LXpoV2F5NENabEhNbVkzWTN1bHN0dkxtQVFyV1ZISXdKeFcwa2JFUGhtYVVaZndWSW9kS1VSVW1XaUY2TWdvUjNRRzdLS0QySE1pWEZKenBvOWtEQjM2bUJwa1UxWFRadDBpUmpkdDBiekRqUmtrXzAteUdMTnhkbEl0dWg1UTFqVWVNVHZ2YzB6RzRIN2RMaTVrR1VwTTV4emtQbzB0cllIUzdjQUhiSmFQZXBJc2VOXzRBamQ1eHlOYVdfek81WUNsR1hBb0ZGT3Q?oc=5",
-      "snippet": "Wolters Kluwer launches agentic tax preparation capabilities in CCH iFirm Taxprep for Canadian accounting firms Business Wire",
-      "published": "2026-11-05T15:00:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-08T15:23:55.546429+00:00"
-    },
-    {
-      "id": "40e5b9e008d7",
-      "title": "EY launches Studio+ in Ireland, bringing 350 specialists together to turn AI and technology investment into measurable customer and business outcomes",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWHpVYk00UmtfY0wzcWNWd3luZlY2WkRzdEZydVdEZDE3Yk9ZNWZzZVktdmhtZWdyYm05WURzVzlzTHd2V3lWVmhqWGZWSlZxZ1VMSHRBblhhaEI2dnJQLW5Yck0xZWRzTXZlcGIzUzhOMlROTDI2cXNBa2tqa3FwN0xPWS15bTZLanhod0QwTWRTTmY0eHVYSktydVRzTWs?oc=5",
-      "snippet": "EY launches Studio+ in Ireland, bringing 350 specialists together to turn AI and technology investment into measurable customer and business outcomes EY",
-      "published": "2026-11-05T14:51:11+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-06T15:36:14.790374+00:00"
-    },
-    {
-      "id": "15c607cdd93f",
-      "title": "Boomer's Blueprint: The agentic workforce is an org design problem",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOEhXVTloWHVtZExmZGdxcktCVHZEUkY5bzRwSFc0cGhETk44dW01bGY1aGJHQXhId2dLb3k2QU43UlJLRkhwVXdGYTgwUW5JdVVCV3RzTERWbUJ5RVRfVTFtamVQbjRUaWdGVkwzWmgwUU1OTklvTkduZ1BKWXJDdlBrUE9Qa3lGNW9NQUpER3NrYmtYTUN5ekJlOTIwcC1MZWJfUFNwUQ?oc=5",
-      "snippet": "Boomer's Blueprint: The agentic workforce is an org design problem Accounting Today",
-      "published": "2026-11-05T14:00:00+00:00",
-      "themes": [
-        "Firm tools",
-        "Skills & careers"
-      ],
-      "first_seen": "2026-11-05T15:46:59.050312+00:00"
-    },
-    {
-      "id": "2f12e6ae00fb",
-      "title": "Technology was the easy part: six lessons from bringing AI to banking clients",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM1JZcHJKNUM0dTVxSnY3azBtNzJSdXNvSWtCWmo1UkZRWWpSN1pFRmduNHd1NFRyQ1M5SmdrX0RFZWx4SWphbExQLWx0VFkyQTlIek1vQTZlTzF4VFo1bnRFNFJ5YWJjS1djVEF4aVdIRkRxb3A1SDM5WnpJSVdnbWxVS3loMnBMQ3ZISzlEM192cFVOcnNwYThGNkc4Z2V4M21OUw?oc=5",
-      "snippet": "Technology was the easy part: six lessons from bringing AI to banking clients Deloitte",
-      "published": "2026-11-05T12:05:23+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-05T15:46:59.050312+00:00"
-    },
-    {
-      "id": "61226def3ae7",
-      "title": "MindBridge and Validis Partner to Automate Financial Data Collection for AI Audit Risk Analysis",
-      "publisher": "FF News",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBbmhDb3AxOFlmRUJRYjhpMWFDRXlqUkQ1ZUJXTENPRE1wdU9WeVhTa2NXbTJQclktSlJHMVItYldMUHYzYVc0U1MtTnUxSjhuZmtxZTZtQVFYZngtLXJWcUhfbw?oc=5",
-      "snippet": "MindBridge and Validis Partner to Automate Financial Data Collection for AI Audit Risk Analysis FF News",
-      "published": "2026-11-05T12:02:10+00:00",
-      "themes": [
-        "Risk & controls"
-      ],
-      "first_seen": "2026-11-05T15:46:59.050312+00:00"
-    },
-    {
-      "id": "feef96707ecb",
-      "title": "KPMG Tests Advanced AI on Private Company Audit Clients First",
-      "publisher": "Bloomberg Tax",
-      "seen_in": [
-        "KPMG",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRnFYclk1R0gwYnBuMU5vMnVwYlhwR2o3SzVVbjZYckFyWVJoMndzQVpheU1lNG1wOXBxaTM5UFU3dVhUS2pyV0o4SWY1dWk5SWZZdEMwXzc5NHdvaWx4NnlTaEltcHU3UXVIWWVKTXdoRVVBYmhyS0hSbExTbjd3Y3ptZl9PWWRxU3ZpNHZ1RnpPaWJHSlBIMWpTcEJfZUNwRHdYaE1TTmlCUFJpQTBhOXV3?oc=5",
-      "snippet": "KPMG Tests Advanced AI on Private Company Audit Clients First Bloomberg Tax",
-      "published": "2026-11-05T09:45:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-05T15:46:59.050312+00:00"
-    },
-    {
-      "id": "2a0719685002",
-      "title": "South Korea's Accounting Association Calls for Cutting CPA Intake to 850-1,000 a Year, Citing AI and Hiring Pullback",
-      "publisher": "BigGo Finance",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80V2lPNUxaV3VqN0pBMDRRejFFa3lOemFRMlZCd2dnZUdMcmZSc09hTjdkVmxJcjZfMjFUamJBbVB0cnBfd1hRSExpdGRvdTB0MDBQOS1SUUUtRFY5a1F6MmhBeTV5NlJaNWowbFJrYkNKN1BWcWc?oc=5",
-      "snippet": "South Korea's Accounting Association Calls for Cutting CPA Intake to 850-1,000 a Year, Citing AI and Hiring Pullback BigGo Finance",
-      "published": "2026-11-05T09:35:00+00:00",
-      "themes": [
-        "Skills & careers"
-      ],
-      "first_seen": "2026-11-05T15:46:59.050312+00:00"
-    },
-    {
-      "id": "b2d8f50a1c50",
-      "title": "Korea accounting bodies urge cutting CPA intake to 850\u20131,000 amid AI shift",
-      "publisher": "Chosunbiz",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR1hXS1pEUFMzYmxzcHBiMC1LZW5wdG1yWkdFQ2I2cW5GYi0yRkJxY19ZcWRmbW9sTm42R0g2U0xCbkxURG9aWHg3cWVxU25HT24xQXR5MnNldFJrWmRZbTUxNUplbmltdG9OaWpTYThLeWZyalAxdEhmLTRmUTA3ctIBlAFBVV95cUxPbThmd24yQzgtZmNyQTRNbkVfcEhWaEk3MFpxOTNIM2VIU3J0OURqRk8xWDdWa2NxYlN6Ymw4b0hGUXFQM0FmeExMTDR4WEZweHZsQlBOMkU3dzZWMGhZalgxY3B5bmpVbkxDUENuZWZlRDZQREdxU3l6X2ZXV0VrXzlQbk0wYXFMV3RQV21RUDB1bUJW?oc=5",
-      "snippet": "Korea accounting bodies urge cutting CPA intake to 850\u20131,000 amid AI shift Chosunbiz",
-      "published": "2026-11-05T08:32:00+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-05T15:46:59.050312+00:00"
-    },
-    {
-      "id": "dff185e6ad9d",
-      "title": "The audit firm\u2019s AI governance playbook: Policies, approvals, and guardrails that actually work",
-      "publisher": "Thomson Reuters tax",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXoybXA2M0ZLS0FNQ1JPbUVJRkNqUGpKYzg2dXdSRnp1ZzRoRXRVUHdlbV9TRjFrUGZhelZPb19ISUdCTVpFQW9mN21MVnVtRjlJRHVvSlZWcVo1Z2VYaWxPWmJlbWlNTEtnN1NidzlEMFV2cXdZeGNPajVJRWxEdVN5b2lQN21CcWJUUkQ1WmRPSk15MFpRNElB?oc=5",
-      "snippet": "The audit firm\u2019s AI governance playbook: Policies, approvals, and guardrails that actually work Thomson Reuters tax",
-      "published": "2026-11-05T08:00:00+00:00",
-      "themes": [
-        "Risk & controls"
-      ],
-      "first_seen": "2026-11-08T15:23:55.546429+00:00"
-    },
-    {
-      "id": "bbaa30e07bb9",
-      "title": "Vi Launches Vi Intelligence Lab With PwC India for Agentic AI",
-      "publisher": "Elets CIO",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUTZieWJaalBESFFtVmZNMFZsaWZYMUF0RFFMbkV5c2g0WkpmcXpjY3pQekhCQ2pEcnljUllQV0VTVHI0aGQtMVJQQlkzc25hQzhBNkdhUWFnVFhyUzFLbFhia2NfUUZFWThvdUNFaUU5SFo3d0RZTzVCMGtxdjlvTWFtT3ZibS1rQkNKS1d1VGxpd3c?oc=5",
-      "snippet": "Vi Launches Vi Intelligence Lab With PwC India for Agentic AI Elets CIO",
-      "published": "2026-11-05T07:38:02+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-05T15:46:59.050312+00:00"
-    },
-    {
-      "id": "16ed1468d821",
-      "title": "\u201cThere\u2019s nowhere for accountants to work, even if we hire them\u201d ... Calls grow to cut annual intake from 1,150 to 850 as AI spreads [fn Market Watch]",
-      "publisher": "\ud30c\uc774\ub0b8\uc15c\ub274\uc2a4",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zSDRaS2FlNHBwY3ZEdGFTU3QzQ29VLVJVTzd4bHBaUFJDblYzd2NveXJZcjRYQ21VbzNuVjhEcVBQTzYwaHQwblZ1SzhNQmhyV1VISFJRNGk?oc=5",
-      "snippet": "\u201cThere\u2019s nowhere for accountants to work, even if we hire them\u201d ... Calls grow to cut annual intake from 1,150 to 850 as AI spreads [fn Market Watch] \ud30c\uc774\ub0b8\uc15c\ub274\uc2a4",
-      "published": "2026-11-05T07:14:13+00:00",
-      "themes": [
-        "Other"
       ],
       "first_seen": "2026-11-06T15:36:14.790374+00:00"
     }
