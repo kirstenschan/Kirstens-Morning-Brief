@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-05T22:06:21.979552+00:00",
+  "updated": "2026-12-06T22:11:29.295022+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -10,28 +10,28 @@
   ],
   "recap": {
     "written_by": "ai",
-    "quick_take": "Big firms are pushing AI fluency into hiring and operations, while the AICPA names a global AI lead. Expect AI skills to come up in interviews.",
+    "quick_take": "Today's headlines are thin on detail: two big-firm AI pieces and one on protecting junior training. Treat them as signals, not hard news, since only headlines are available.",
     "standouts": [
       {
-        "id": "ab65c4ac2fe4",
-        "title": "PwC Predicts Early-Career Hiring Surge as Firms Hone AI Fluency",
-        "publisher": "Bloomberg Tax",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2Z5UEtRWHN4cTAzRFhsVW5qTmktTzVCd0dZSlROdDF2Q29pYldMbHpmeUhVSFNvcDdpVmRFdDhTSnJDd1BndkVlaHBRelRUTWVxanBsYjdPMEkweFZhamdqM3BibGtlWXFXSW93b3RtTVVtdUp5UW5CSF81WVRLQkpQR1B6NVBsU0J3Z0dWcHBVY0JlRFZkTXBacE93TGNqZE1fQnhiTlpibXNRVjdaNnpCc1U?oc=5",
-        "why": "PwC predicts an early-career hiring surge tied to AI fluency, a direct signal of what entry-level hires will need."
+        "id": "f6bef99f31ac",
+        "title": "AI in Accounting: Protecting Junior Training and Nearshoring",
+        "publisher": "Mexico Business News",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ2U0RmlzSVlURF9DZ2VMcmFPaEwyWjBGbW9JMlhSUTk3c2RZd05xZGJFaHFrbk9JU191a2VqRW9udnRONkRwazhIVTRjZ3J0ZEw3cllxYWFGMmJ3VHZnejdHUEdzaFMxWDl2Ri16OHJkaWI5eDhFaXlreVQ4eEFVaXNnWDRoX2k5TG1nSkNxNGFaUDBBcUowZUFKdjM?oc=5",
+        "why": "Most relevant to you: it covers how AI could affect junior training and offshoring, which bears on what entry-level work looks like."
       },
       {
-        "id": "be8c228c3c05",
-        "title": "AICPA and CIMA expand Amy Pawlicki\u2019s role to lead global AI",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYVk2V0ZlTTRBXzRGM0FJOHJpekp1OV9XSnptWmdpSkVGcGFVM0RUNlBLZThWNm1WMmtNTkIyZUVvQjZTVFpKNi1BaUZZbGFoQTZROGxwRkJhQlZWVEdfUnAtNDRmc3VOSFB3bmF5cHc1eXlsZG1rLU1ZSkdEOFRJZi13?oc=5",
-        "why": "The AICPA and CIMA giving Amy Pawlicki a global AI lead role shows the CPA profession's standard-setting body is prioritizing AI."
+        "id": "db766ccff3c7",
+        "title": "Value beyond the numbers: AI in accounting",
+        "publisher": "Deloitte",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWG1Vem1Kb1RXb1BhOU94cXV3XzZyYzZOczZCSUczTWlBb25UVlpFVVE5OUcwZkxzQTQzaklURWpDN0xsclFTWjNVVUJvVVhKSWp4RDZqZm1rODlSYU5mbHlDaUJ4Z0ZpSlBCQWxrTTJRekoyN3dWN2YxeVdsYmVJNnYyM1ZMR0o0eTVUc0VwOUxhNVltOGw5dFdXRQ?oc=5",
+        "why": "Deloitte's take on AI in accounting offers talking points on firm tools and value beyond the numbers, useful for interviews."
       },
       {
-        "id": "2f460bf78521",
-        "title": "PwC and Armadin announce collaboration to strengthen cyber defenses with AI-powered offensive security",
+        "id": "0152bc715060",
+        "title": "AI in HR: Redesigning the HR operating model",
         "publisher": "PwC",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaWpzanRZV3EzSEhiUm8tWDMxV0lGaEFobEx2U29WQmQ5VmltVXpjVEpuSGVhV3lILXluNlVLSEtMSUg5dzhPaGxZRlNoS3ZWNjhWcl9QRFUxYkFLa1loZlNURnRpUm1VZ2Q3OFNWMU5COGVaOC1vUnBGblprT1lMeVAycG1fYnlqdVlmSEc0SW43VHc?oc=5",
-        "why": "PwC's tie-up with Armadin on AI-driven offensive security shows how agentic AI is shaping cyber risk and controls, which auditors must assess."
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaWJJa1c3TVBQZUVudW9mbS1xMzE1VmJCdl9zckx0aDJNTlEzczhVT0R5RWRmQU9IaUFlV3ptbkpRd2tGR2FjX1ZPX05QUTBVTGhieEVPZy1mWUpTRldTdTlwQnFpbkxXNmwtSU5JdmZoRlIwWk9waHR4R3FObS10US11R2Y5TUxyT09EcTFLbnBKcHAwLUE3T28zbjVnZw?oc=5",
+        "why": "PwC's HR piece is off-topic for audit, but it shows how a Big Four firm approaches AI operating-model redesign."
       }
     ]
   },
@@ -50,6 +50,21 @@
         "Firm tools"
       ],
       "first_seen": "2026-12-05T22:06:21.979552+00:00"
+    },
+    {
+      "id": "0152bc715060",
+      "title": "AI in HR: Redesigning the HR operating model",
+      "publisher": "PwC",
+      "seen_in": [
+        "PwC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaWJJa1c3TVBQZUVudW9mbS1xMzE1VmJCdl9zckx0aDJNTlEzczhVT0R5RWRmQU9IaUFlV3ptbkpRd2tGR2FjX1ZPX05QUTBVTGhieEVPZy1mWUpTRldTdTlwQnFpbkxXNmwtSU5JdmZoRlIwWk9waHR4R3FObS10US11R2Y5TUxyT09EcTFLbnBKcHAwLUE3T28zbjVnZw?oc=5",
+      "snippet": "AI in HR: Redesigning the HR operating model PwC",
+      "published": "2026-12-05T18:06:32+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-06T22:11:29.295022+00:00"
     },
     {
       "id": "0ef36cb19827",
@@ -96,6 +111,21 @@
         "Risk & controls"
       ],
       "first_seen": "2026-12-05T22:06:21.979552+00:00"
+    },
+    {
+      "id": "db766ccff3c7",
+      "title": "Value beyond the numbers: AI in accounting",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWG1Vem1Kb1RXb1BhOU94cXV3XzZyYzZOczZCSUczTWlBb25UVlpFVVE5OUcwZkxzQTQzaklURWpDN0xsclFTWjNVVUJvVVhKSWp4RDZqZm1rODlSYU5mbHlDaUJ4Z0ZpSlBCQWxrTTJRekoyN3dWN2YxeVdsYmVJNnYyM1ZMR0o0eTVUc0VwOUxhNVltOGw5dFdXRQ?oc=5",
+      "snippet": "Value beyond the numbers: AI in accounting Deloitte",
+      "published": "2026-12-05T01:25:11+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-06T22:11:29.295022+00:00"
     },
     {
       "id": "e713eeafb32a",
@@ -1314,7 +1344,8 @@
       "title": "What CPAs can do to prevent AI agents from failing",
       "publisher": "Journal of Accountancy",
       "seen_in": [
-        "Journal of Accountancy"
+        "Journal of Accountancy",
+        "General"
       ],
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMU1iZ0RuY3p3cUZhYlozV0NZQTJ6Q0ZYQXpRLUlvOEg0WTBvWkMxVGt6d2hfckU1LXZLeXNiSHdiSW5JaFFEYVdhU0Rsckl2bW1JTC1JOHZIWjhBY3g1NzFPNjFqUGl6ZTIyZVVJak82Wm01ejRuUVU1Q085bGxWb25IRWt4eE5MQmZ1Q2NkQVZMZkFiemlpZ3JjZFg5RVVxaEs5a05maw?oc=5",
       "snippet": "What CPAs can do to prevent AI agents from failing Journal of Accountancy",
@@ -1323,6 +1354,21 @@
         "Firm tools"
       ],
       "first_seen": "2026-12-02T12:48:18.462628+00:00"
+    },
+    {
+      "id": "f6bef99f31ac",
+      "title": "AI in Accounting: Protecting Junior Training and Nearshoring",
+      "publisher": "Mexico Business News",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ2U0RmlzSVlURF9DZ2VMcmFPaEwyWjBGbW9JMlhSUTk3c2RZd05xZGJFaHFrbk9JU191a2VqRW9udnRONkRwazhIVTRjZ3J0ZEw3cllxYWFGMmJ3VHZnejdHUEdzaFMxWDl2Ri16OHJkaWI5eDhFaXlreVQ4eEFVaXNnWDRoX2k5TG1nSkNxNGFaUDBBcUowZUFKdjM?oc=5",
+      "snippet": "AI in Accounting: Protecting Junior Training and Nearshoring Mexico Business News",
+      "published": "2026-12-01T11:30:00+00:00",
+      "themes": [
+        "Skills & careers"
+      ],
+      "first_seen": "2026-12-06T22:11:29.295022+00:00"
     },
     {
       "id": "08f03d994b13",
@@ -6471,171 +6517,6 @@
         "Firm tools"
       ],
       "first_seen": "2026-11-07T15:26:04.482579+00:00"
-    },
-    {
-      "id": "4b4e7593f5d2",
-      "title": "Capturing AI\u2019s value",
-      "publisher": "kpmg.com",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUFllRTVqc1pjQlJBQ1NtTEJZSjNoYVZ2X1E5cHRfWjBDNWc0R05rT3lMT1B4cnBOYnZDcE1nVVlOUEF2YmRlNmdfS3AzeXVzdTlHamtsbzRKV3dYejJpa1BacDBwUFpVVk8wU3pPbkV4NGpZZlF1UVBRWkFublprdm91V29nOWtGRGg0WQ?oc=5",
-      "snippet": "Capturing AI\u2019s value kpmg.com",
-      "published": "2026-11-06T20:11:30+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-07T15:26:04.482579+00:00"
-    },
-    {
-      "id": "9dd3e371f7a5",
-      "title": "Highlights AI Week 2026: turning AI into business value",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY1Y0bGJxM2RNby1OTFpTN3Y2czFESmZfVUdEVWZNai02WkxocG9kSEN3cnRPVVQ5LVBicE1ZWmw5REQ1ZXBldHo0WmZuTFVGTTNrQjlvaFB3a3R3bEVWbDI2U0hmd2dsaXUtYVViYnIybDEzRXpVWHA1VWtsYnRGUEpTbXAweXBfX3BxcWJlSGZ0d3BsREJBTERn?oc=5",
-      "snippet": "Highlights AI Week 2026: turning AI into business value EY",
-      "published": "2026-11-06T16:52:15+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-07T15:26:04.482579+00:00"
-    },
-    {
-      "id": "332ae77a263a",
-      "title": "Overview of Intuit AI in QuickBooks Online 2026",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRFhyWl9QUDkyWGdDWkJHS0NkWFdTTFdFdXp6bGw1cmhuVkVMUmMzbXBtTHEweURVQWt4bVFRT0RXN2VqUHRMaFZSM3BSUGJLei1KWjlVRGs0Z2d4ZEVVM0xsMHAwWXBnUnNKWWIxbWVjNFFzOEtLWU9WNG9lZF9KVEs3aXhHMVh3aGJ5bFFDVm11VVQzdUxzRzU3VDlFQ1NwZTBr?oc=5",
-      "snippet": "Overview of Intuit AI in QuickBooks Online 2026 CPA Practice Advisor",
-      "published": "2026-11-06T15:22:29+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-06T15:36:14.790374+00:00"
-    },
-    {
-      "id": "df8a57f61ceb",
-      "title": "Regulation (EU) 2026/1744 \u2013 Digital Omnibus on AI",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdE5MWWxHNF9MUjUyMWk1S1RyX3VVbndZSXFYWDZDUnJXaGo3V3pLQ3Jzd2lOMVRGQUJWOTZLSTU4UG13dDQzdDB3RlJyTHBNdV9peDUwTUhtVnRDcWNQckZRMjBDZmE1WGoxSWNqelViZEhmQWFOQjlkU1Q4TEFzOFhCOC1qaXlCYjI0SDBONGpaNTFSUjZPQWxCSQ?oc=5",
-      "snippet": "Regulation (EU) 2026/1744 \u2013 Digital Omnibus on AI EY",
-      "published": "2026-11-06T15:03:37+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-07T15:26:04.482579+00:00"
-    },
-    {
-      "id": "e28488d29dcf",
-      "title": "The vanishing point in agentic commerce",
-      "publisher": "PwC",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNDNRUlBXVzhmMUN5NzBERmpOUUZuUk41TTh1Z2ZhcU1mcU5xU2tVLWlNM2hYekVhYmtiTWhEY2xqZGk3X1hUY0t3ODFJUXBoZDdQWVBDTmVNc2c3SjN2dXVWOFpJUHdqeXdYVUtHTTdHUlNtQmRHUFEyZ0Q3bG9ZOVo2Uzl5bkg5eHJUV3NZbGJFbGdQV0E?oc=5",
-      "snippet": "The vanishing point in agentic commerce PwC",
-      "published": "2026-11-06T13:48:52+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-08T15:23:55.546429+00:00"
-    },
-    {
-      "id": "4f78326e72da",
-      "title": "Magic AI tops Deloitte UK Technology Fast 50 ranking",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSkpVM0RLZmI4OThSelFjODRaNHBqZTlKSWo0SWptb29DbUlrbXNrOVJubzdTWnd0RnJKWkJJWjk5cWxWM3RTU2YxRmZwUWpGeFlWRDU4SE5rbmVMMk81UlR4bWs5WkprZVhoWEU2WHJ0UV9oUFdyb1E5QmJWR3JDOXZOZGRTT2gyWklSN21UXzJHT1RtZ3dPek1qTHdXcUpLY0cyWVRhcTA?oc=5",
-      "snippet": "Magic AI tops Deloitte UK Technology Fast 50 ranking Deloitte",
-      "published": "2026-11-06T11:13:30+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-06T15:36:14.790374+00:00"
-    },
-    {
-      "id": "ded52068e8c4",
-      "title": "Growth Reimagined: Building Consumer Trust in the AI Era",
-      "publisher": "kpmg.com",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ05qTV9DR3g0ME1kcWlBc01xZU9QSnZSNFRaR0RFYzF0SElSLTFxWDBySGZnYTJjNTJoSDVuRU9ZbTBIeTAzVTFMbkRCQXdXWW1XeUJmTlBDV0x1NzMwOFdidEdJTHd4czlxdkxqT2JjdXdPYTNSazBjdXlkQjd2dGQ2TUNXM1NaUDJtQjh3Nkc3aHdZNkJhLUFCV3FPQkxnTXc?oc=5",
-      "snippet": "Growth Reimagined: Building Consumer Trust in the AI Era kpmg.com",
-      "published": "2026-11-06T08:37:34+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-06T15:36:14.790374+00:00"
-    },
-    {
-      "id": "e2ce3960f36b",
-      "title": "The State of AI in the Enterprise",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQkItT1BackpFcWh3NlpHUmdWYjR2Q2ROUjhWTWY4bVhuWjBPd3JVdkRRb2tGWDQ5M2xpTkV5U1YzWG1SbEU1LWdpT1RYcjF1SWtTc2dKdk5QdTlwY3hheXdOOXlRY0sxZWs1UF9CTV9iTkNvSUhXZ2F1bzREYlJTS2RtSTNHOXBaMTdqTVhCOXRxSkVrSDVVMmVBYjV1TUE?oc=5",
-      "snippet": "The State of AI in the Enterprise Deloitte",
-      "published": "2026-11-06T08:00:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-09T15:48:25.451694+00:00"
-    },
-    {
-      "id": "98b7e668dd0c",
-      "title": "How industrial products CFOs can get AI investments right",
-      "publisher": "PwC",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVDdUUi0wcDlFSlQyV2Q5eXVDcHgyUVlxSTM2aFBTMXZ6MDB6Zm5nX2pnSTBTclNkQU91ZmJ5TTh0b2loa2hZMWRfVFpzcWJqYnh6eVdKX3ZRbTlnS096T3QzVTkyWlVqMktzLTkwaG42clJJN3o2WXZmWUhwVkNOSTZPTmxVcWpVamljdjQ1ZlBYcGhBNTRDb3A3ZXpyQjR3S0c2U25lcHR3U0xVYXp1OHR2MA?oc=5",
-      "snippet": "How industrial products CFOs can get AI investments right PwC",
-      "published": "2026-11-06T08:00:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-10T15:34:03.755356+00:00"
-    },
-    {
-      "id": "5689b5f4c731",
-      "title": "How to redesign management for the agentic enterprise",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcVg3S1JqeHBGZmxMWjVNdGh5bjFFeDVEbjZyVkJzaHRtUjJLbm1scXJGUzk0SGlWT2tmd3FVbGFpdUt6ZXhQeTVOTk1fVllLVERoUzdsQnB2T3dIZENBR1VZZHl4bmRjbmx1MkszV2d5NGREdE1UeEl1ZmZ6X1BKeUNTbEwxbVpfWlhmdEVMdjFUMUVGOEltZGZzcW1VaG9NVjk1TDZBRlc?oc=5",
-      "snippet": "How to redesign management for the agentic enterprise Deloitte",
-      "published": "2026-11-06T00:18:21+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-06T15:36:14.790374+00:00"
-    },
-    {
-      "id": "611afa714cd4",
-      "title": "Deloitte named a Leader in IDC MarketScape Worldwide AI-enabled Adobe Professional Services 2026 Vendor Assessment",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQk9OOTdRakV3TEtFWl93dTQxNkpkRFRhbVZDeVNucHZCOGR0WnBNaE1RendNMGdIYlNSd29KMHBWUWxVRm1Od2RjUjhQVl83MkNsZGJLaWk4N1BGMmN2ekl2dEN1aC1iMWt2TGU4SkxxdHlMUTd6ano0TDg4TUZCM25MOWhqR29KdWxnTXJUZUVSNFBtdkxrU2dBdHVhdlhrWUdTSTFKYV9mdkZBTXNRZ2ROQnRpel84SG1BdDdQY2pFUkx5Mk1rbmtZaURrYUt3NmV6aXpIdFlKSXVKVVZZaF9PeC1ZQkxWd2ZKbFJFdE92MTZUa3l3?oc=5",
-      "snippet": "Deloitte named a Leader in IDC MarketScape Worldwide AI-enabled Adobe Professional Services 2026 Vendor Assessment Deloitte",
-      "published": "2026-11-05T23:59:28+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-06T15:36:14.790374+00:00"
     }
   ]
 }
