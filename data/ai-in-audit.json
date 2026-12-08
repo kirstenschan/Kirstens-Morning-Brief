@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-06T22:11:29.295022+00:00",
+  "updated": "2026-12-08T03:54:49.632566+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -9,31 +9,9 @@
     "Other"
   ],
   "recap": {
-    "written_by": "ai",
-    "quick_take": "Today's headlines are thin on detail: two big-firm AI pieces and one on protecting junior training. Treat them as signals, not hard news, since only headlines are available.",
-    "standouts": [
-      {
-        "id": "f6bef99f31ac",
-        "title": "AI in Accounting: Protecting Junior Training and Nearshoring",
-        "publisher": "Mexico Business News",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ2U0RmlzSVlURF9DZ2VMcmFPaEwyWjBGbW9JMlhSUTk3c2RZd05xZGJFaHFrbk9JU191a2VqRW9udnRONkRwazhIVTRjZ3J0ZEw3cllxYWFGMmJ3VHZnejdHUEdzaFMxWDl2Ri16OHJkaWI5eDhFaXlreVQ4eEFVaXNnWDRoX2k5TG1nSkNxNGFaUDBBcUowZUFKdjM?oc=5",
-        "why": "Most relevant to you: it covers how AI could affect junior training and offshoring, which bears on what entry-level work looks like."
-      },
-      {
-        "id": "db766ccff3c7",
-        "title": "Value beyond the numbers: AI in accounting",
-        "publisher": "Deloitte",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWG1Vem1Kb1RXb1BhOU94cXV3XzZyYzZOczZCSUczTWlBb25UVlpFVVE5OUcwZkxzQTQzaklURWpDN0xsclFTWjNVVUJvVVhKSWp4RDZqZm1rODlSYU5mbHlDaUJ4Z0ZpSlBCQWxrTTJRekoyN3dWN2YxeVdsYmVJNnYyM1ZMR0o0eTVUc0VwOUxhNVltOGw5dFdXRQ?oc=5",
-        "why": "Deloitte's take on AI in accounting offers talking points on firm tools and value beyond the numbers, useful for interviews."
-      },
-      {
-        "id": "0152bc715060",
-        "title": "AI in HR: Redesigning the HR operating model",
-        "publisher": "PwC",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaWJJa1c3TVBQZUVudW9mbS1xMzE1VmJCdl9zckx0aDJNTlEzczhVT0R5RWRmQU9IaUFlV3ptbkpRd2tGR2FjX1ZPX05QUTBVTGhieEVPZy1mWUpTRldTdTlwQnFpbkxXNmwtSU5JdmZoRlIwWk9waHR4R3FObS10US11R2Y5TUxyT09EcTFLbnBKcHAwLUE3T28zbjVnZw?oc=5",
-        "why": "PwC's HR piece is off-topic for audit, but it shows how a Big Four firm approaches AI operating-model redesign."
-      }
-    ]
+    "written_by": "rules",
+    "quick_take": "No new AI in Audit stories since yesterday.",
+    "standouts": []
   },
   "stories": [
     {
@@ -6472,51 +6450,6 @@
         "Firm tools"
       ],
       "first_seen": "2026-11-08T15:23:55.546429+00:00"
-    },
-    {
-      "id": "92fd2967ab95",
-      "title": "EY launches enterprise-scale agentic AI to redefine the audit experience for the AI era | EY - Global",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV2RwemhMMTdRUm5xZFByUnVnMl92QmlZT0ItV0pPdWx0NTFubmxVQTV2Q21wbEVjS2RxSEs1a0VxVzBTQ1J3R0xYRTRLNEVhME9DcmI0WmR2a19vVmwwUUUxQWJ1cmFEaU85Qm96MjFadGw3UXYzYXZoRXp5NVUyUExSMTI1TWY0SDNBQ3hud1dHRW0tWVE2S0dER3BET01iQ25nMF9zczB5cW8waVAxZXR3?oc=5",
-      "snippet": "EY launches enterprise-scale agentic AI to redefine the audit experience for the AI era | EY - Global EY",
-      "published": "2026-11-07T22:22:42+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-08T15:23:55.546429+00:00"
-    },
-    {
-      "id": "3cc849d21d20",
-      "title": "Vi Intelligence 2026: Vodafone Idea + PwC AI Lab, 1 Goal",
-      "publisher": "https://tech-insider.org/",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTDljSEJtYk03RXU5RDlBVWROel96U1VrQkxvVnV5UXZjdXVRdEZMb3RDN25TeVhQaktjTk5jTWQtaHBrTW1uc19ESnREZThlaUJZSkdUMGVMdjN2YldMRnBqTktudnJzUVItLXpRdWZiYV9HLVprRkM0YlNvYmozcGpSZHVGMVA1TGVxSmNIY1pjUQ?oc=5",
-      "snippet": "Vi Intelligence 2026: Vodafone Idea + PwC AI Lab, 1 Goal https://tech-insider.org/",
-      "published": "2026-11-07T00:24:58+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-07T15:26:04.482579+00:00"
-    },
-    {
-      "id": "9ca6ee7031eb",
-      "title": "Vi Intelligence Lab: 3 AI Pillars, PwC in Mumbai [2026]",
-      "publisher": "shattered.io",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX0RMLW5ZVGRCMGJtZ1M0dHc3QVF0bUV6NFNpeEIxWl9tT3UxUzN0ZkpBMkdBem5GQmlNVGQyaEhEbEk3NGV1Sm5JWGxuMWtPbjE3NUVJNW5FN1RwNlhYZ1Z4ejFaWUlmYTJCeHVFT1VQT3UwNW54N3V3NlVUTVFidU9GNA?oc=5",
-      "snippet": "Vi Intelligence Lab: 3 AI Pillars, PwC in Mumbai [2026] shattered.io",
-      "published": "2026-11-07T00:02:03+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-07T15:26:04.482579+00:00"
     }
   ]
 }
