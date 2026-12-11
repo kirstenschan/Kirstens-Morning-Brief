@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-10T05:22:58.109871+00:00",
+  "updated": "2026-12-11T07:24:11.467758+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -10,32 +10,217 @@
   ],
   "recap": {
     "written_by": "ai",
-    "quick_take": "KPMG's AI tool is reportedly cutting busy-season hours, while the Deloitte report error and an AI task force call for external auditors show rising scrutiny of AI itself.",
+    "quick_take": "The SEC's chief accountant is weighing in on AI in financial reporting and controls, while firms push AI tools and stress redesigning work and testing AI like a control.",
     "standouts": [
       {
-        "id": "16f5970cd665",
-        "title": "KPMG: AI Reduces Some Audit Weeks by 30 Hours",
-        "publisher": "Brief IA",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMkxxeHdoc0VTMmNMWS1SNGZQME5TUDUyTDA3WXpZRnRocl9peVpHaGUwVUYxV3JKeWt4Mm9POEJTMWpLSEpRSVhQSnkzMmhyN0tWZ2w3dktBSzZ1bWFGZ0xSZzVRRTBJWVhRNTlmZVpmblMtekNRNGl0SjBhRDFwZ0Vab24?oc=5",
-        "why": "KPMG says AI cuts some audit weeks by 30 hours, which signals how junior busy-season work may change and what to mention in interviews."
+        "id": "116eae8a6058",
+        "title": "SEC Chief Accountant Addresses AI Use in Financial Reporting and Internal Controls",
+        "publisher": "JD Supra",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUEozVWtwdzJCckJ4UjZYQWdEQlEyekVtd04yUzNPbmw5VmlmcXdTQ0VYNnU3cWE4TllzN3BQOVFQV1pONk14Z1VJS2hiNVhZUTRnZlhveFRUT1JFMjNkelY2VHpJZ0VNVk1oanlxSW1Sbjh0Y2NOUW4xbzNTTkVHemtnWWpLQlk?oc=5",
+        "why": "The SEC Chief Accountant addressing AI in financial reporting and internal controls signals what regulators expect of clients and auditors."
       },
       {
-        "id": "b366012c94a3",
-        "title": "AI not to blame for errors in $437,000 Deloitte health report",
-        "publisher": "AFR",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTWYtVVZwUTNuclFaeEJ5OHh1TjNjaGhGdm9DYVpuQTBxTGtYbkxzYjZGTlhwelFtYUhVUk05eEYtdENyTW9GRXN4X1VBVFBhd215RG1TSU50T1V2SWowYXJaWEpUQV9BcTNma2lNWVl0dXJSWGxibE80MV9zSG9OMTlvRGE0aVhBWldLUnh0a0o4d0lFRGNTLWdCZDczX0U1YVlJV3J2TnoyeDFobHkwVmpfLVFMSHhBNFh4aTQyeDJpU1RQN2M5cg?oc=5",
-        "why": "Errors in a $437,000 Deloitte report show the reputational risk of AI use, so reviewing and verifying output is a skill to build."
+        "id": "5a41080f4b98",
+        "title": "AT Think Plant the error: Testing your firm\u2019s AI the way you test a control",
+        "publisher": "Accounting Today",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMEI0RF9IWWZrajNVc1diczdVNVhNV0dKTVZONUlDbzdIRzAweU1pNldiQzNBcXpOcUYwbVZyV0pSbFdfRUpfTm8tV3AtNmVVWTVhejU0aG1zaW9FazdZS3JWQTFfcHd3MXFiek5JTGlUVmMzUk5meWdOWnZRa3NQUWNpV2NoN2V3dHptSW1vbDlBUm0zVnQ0eGg3NTQ1TDVra0JXa0Zlekc?oc=5",
+        "why": "Treating a firm's AI like a control, testing it with planted errors, is a practical audit mindset you can discuss in interviews."
       },
       {
-        "id": "8b65abc7332b",
-        "title": "Trump admin's AI task force pushes companies to set safety milestones, hire external auditors by 2026",
-        "publisher": "Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORlJYRXdjMzRFWllTNUpaTm5qREp2LUlRUjlMUk5fTVY2TFhtWjFrZ3ZDYWVjYnVLN2M2ekE4QndsNkFnTElPQWp2eFpXRC1hTjJ3ejRaaVhTUTFrdFdwWG9CU19RRURqaGh4dEt6UXpxZURuLUQ5ak5RMVpMZWhycEhKU2hneXlURC1kSldqMnA1RmpYR2w3dHI2YVRNVkNKOUdDajM5V1ZZVklqVnZTa1llMXJmN3N2LWljN3JiUXVhN1YwZGxmanU0NFhqVkkwaWow?oc=5",
-        "why": "A task force pushing companies to hire external auditors for AI safety by 2026 hints at new assurance work for auditors."
+        "id": "7c21fd6950d8",
+        "title": "EY study finds AI is everywhere, but value is lost where work hasn\u2019t been redesigned | EY - Global",
+        "publisher": "EY",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaEYwS2lYUjFmTEs0ekE5aWtHQWF3c2FsX0NxTTR3VDhMb1cwTklLU0oyUTNZMk9SZ2ZhWVJETWxwbWZHWHN1RnRnSE1UcnRBTXYxZFJKMlhudV9oS18xMUdUZ3A5bDdLZGhyWjh2TzBocGpXQ0NZNTBYSFJhUVBjbTRUNG4yMk9lM05tdXpzZTcweTJUS3I4dHRWT2l3U1FQSk1LN1NjNjN4WmhIeHBPY2x6cDVYb0o0UDNwVEliUnpHUQ?oc=5",
+        "why": "EY finds AI value is lost where work isn't redesigned, hinting at how audit roles and entry-level tasks may change."
       }
     ]
   },
   "stories": [
+    {
+      "id": "277f903918d8",
+      "title": "SEC chief accountant says companies remain accountable for AI-assisted financial reports",
+      "publisher": "Superpower Daily",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZHE1QkpFUW1hbnJ5U2hDMW1fU3EyVFNhRGs2blB4ZEY2S1Jxb3UyWnB4eGF2WUI2a3VlYWN2N3NzUmt6bm1ZRmpKODZUMkdfRlhnSnhjd2RkQV9naVFtTU0tVl9LRGM4SF9lMTA1bE9ZaGJlX0xrVDBkQzVGWk93aVRJWUxORGE0d2gtSDJRM3BjM2o1c1lGaHUtRnVwcmY0OXNTS3dzZkowSmZGNHBGUHBUT29mVDhVd1o0NDdVaw?oc=5",
+      "snippet": "SEC chief accountant says companies remain accountable for AI-assisted financial reports Superpower Daily",
+      "published": "2026-12-10T21:24:18+00:00",
+      "themes": [
+        "Regulation & standards"
+      ],
+      "first_seen": "2026-12-11T07:24:11.467758+00:00"
+    },
+    {
+      "id": "c360a183d6ae",
+      "title": "Leaders to expand AI decision authority despite concerns",
+      "publisher": "Accounting Today",
+      "seen_in": [
+        "Accounting Today",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFVlMURtSnJJaVV3VkFfWF9OMldhYXJrTWJ5MnRzb2FiTXA3aGVPZW45NFo4OXFjMUFEWVR4eElqVmlfVUVGVkY2UWFpb0ZUQXlGRXVBTm1mZzlSTnU4OC1tX1JzUnBVQnpPR1hwR1Zhb1AwVHZ2QzJiSWJXUWRaX3FSS1ZwaGtSam9VWmh6TVo2bmVyOUZ4aQ?oc=5",
+      "snippet": "Leaders to expand AI decision authority despite concerns Accounting Today",
+      "published": "2026-12-10T20:54:35+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-11T07:24:11.467758+00:00"
+    },
+    {
+      "id": "116eae8a6058",
+      "title": "SEC Chief Accountant Addresses AI Use in Financial Reporting and Internal Controls",
+      "publisher": "JD Supra",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUEozVWtwdzJCckJ4UjZYQWdEQlEyekVtd04yUzNPbmw5VmlmcXdTQ0VYNnU3cWE4TllzN3BQOVFQV1pONk14Z1VJS2hiNVhZUTRnZlhveFRUT1JFMjNkelY2VHpJZ0VNVk1oanlxSW1Sbjh0Y2NOUW4xbzNTTkVHemtnWWpLQlk?oc=5",
+      "snippet": "SEC Chief Accountant Addresses AI Use in Financial Reporting and Internal Controls JD Supra",
+      "published": "2026-12-10T20:33:46+00:00",
+      "themes": [
+        "Regulation & standards",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-11T07:24:11.467758+00:00"
+    },
+    {
+      "id": "2d8795c04966",
+      "title": "EY MENA and ServiceNow to advance agentic customer experiences across the MENA region",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV0NZR3ZiQmdnZDlya3hoQmZUd1JBOVVOM0JHZTd5ZXpIMTNQT25PNzdJeG9sS2Z4S1FwWHp0dmxQTzNKWDB2TVRjbnIwbU95ZExuTk90S3QtYVRPNVd6YTVTU0Itelg4dlFxTlJFNjJUQUJORWpoaFR1bVBtbUFkRjl4d0FWbG1LVGM4S2J0S0ZZZ2NscUl5WFFWVkE4MEhoVUN4ZURXOEVRb09JZE5rOGt3c3NSVEx1M3d1TzJxLWNsSjNDRkE?oc=5",
+      "snippet": "EY MENA and ServiceNow to advance agentic customer experiences across the MENA region EY",
+      "published": "2026-12-10T16:45:43+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-11T07:24:11.467758+00:00"
+    },
+    {
+      "id": "7c9bcab588f4",
+      "title": "PwC survey: Post-midterm business strategy, AI and cyber risk",
+      "publisher": "PwC",
+      "seen_in": [
+        "PwC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVEJYaExvYlN4OF9GZ2UzZ3QxZ1VzZkdrem1IMlMxVm82RkkzRllMTFA4dW56WElvbU9OMWVfS1FoSm56VGF6WmpaMHlieEE5TWF0VmtPSUpvNXZWTHBSempBWVlxTGZyd0dOdEZJdUZ0U2g5MEMyRXpYdV93alBvZG9xVDdFYU5qM1plRUY5OEJUTzFZOXIxdQ?oc=5",
+      "snippet": "PwC survey: Post-midterm business strategy, AI and cyber risk PwC",
+      "published": "2026-12-10T14:27:51+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-11T07:24:11.467758+00:00"
+    },
+    {
+      "id": "5a41080f4b98",
+      "title": "AT Think Plant the error: Testing your firm\u2019s AI the way you test a control",
+      "publisher": "Accounting Today",
+      "seen_in": [
+        "Accounting Today",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMEI0RF9IWWZrajNVc1diczdVNVhNV0dKTVZONUlDbzdIRzAweU1pNldiQzNBcXpOcUYwbVZyV0pSbFdfRUpfTm8tV3AtNmVVWTVhejU0aG1zaW9FazdZS3JWQTFfcHd3MXFiek5JTGlUVmMzUk5meWdOWnZRa3NQUWNpV2NoN2V3dHptSW1vbDlBUm0zVnQ0eGg3NTQ1TDVra0JXa0Zlekc?oc=5",
+      "snippet": "AT Think Plant the error: Testing your firm\u2019s AI the way you test a control Accounting Today",
+      "published": "2026-12-10T14:00:00+00:00",
+      "themes": [
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-11T07:24:11.467758+00:00"
+    },
+    {
+      "id": "3e46ba2f9fd4",
+      "title": "Taming the Beast: What financial controllers need to know about AI",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZy1lRmp1Qm5mYnBmNDF0ODRDZEVzWk5fNFJyUl9VMEczZGlxaFVEbjM2dEswc2p4X20zQkxVcmVpemZQX1pFSEl2QkJ2QXZISWR5M2xseGtzcV9Qby12UmNVNDNNeVk3Z3N1dUcyeHVPVW9EbjRHU2ZLdnhwanNsTXlCSk5kdlFRVkVScXd4TU5neUhRMUhuRXFzT2J1dVdhWWI5Q1NVSE50VDA2RmRxcjhVSTVfOVFROUJnb1ZjWUt5T0xnWGczZzMwa08?oc=5",
+      "snippet": "Taming the Beast: What financial controllers need to know about AI Deloitte",
+      "published": "2026-12-10T13:19:17+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-11T07:24:11.467758+00:00"
+    },
+    {
+      "id": "df99b753499f",
+      "title": "Ataccama and Deloitte Central Europe put AI on solid data footing with new AWS accelerators",
+      "publisher": "EME Outlook Magazine",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYU5YbVVvMEJYcE1IYlV0TTlJREwyUVJIR1UzT2Nhck9WOGxEcjVGeGY0djhwZS1XVElwVG9OdHltcExwREx4U3dVQU84QzJ3YUppbjZkTFlubEowMlZuRk5va1JxYTVCWFZMQ3V2OUJRTUQ3ZFlFbEdSQkZOMDJOY3o1VjN0SzRpVWltWWQ0b0QwZWtTRVo3bFlVZ09SbFBOai1OREJhZVNxdlZ6X3hWY3ZtQVNCUWpyejh3cG4zRTBXVDZmeG5Ia3NlMmxnVXlHalZJS25R?oc=5",
+      "snippet": "Ataccama and Deloitte Central Europe put AI on solid data footing with new AWS accelerators EME Outlook Magazine",
+      "published": "2026-12-10T11:52:31+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-11T07:24:11.467758+00:00"
+    },
+    {
+      "id": "caa069a49073",
+      "title": "Physical AI and the 10% EBIT ambition",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS1YyamFsd3NYT0lXdlJoWUFmcHl3LTBINXFyTTJpUDZXZlRpcWgxV3FDTnQ1dnN6NnhEdmJnZGhXamlvOWVPcVBnWU1NZzNwZ2dfYkFwdUxDVWNHcUE0dUJpUEZYS3VEUG5BOGU0Z1pvVEpvNERLWG5iSHJXcElOcGVKN1BPMGc0Znd4YTZ1Xzh1QWNFbmVCTW9MU3AtTU1qbm1ja1UxSQ?oc=5",
+      "snippet": "Physical AI and the 10% EBIT ambition Deloitte",
+      "published": "2026-12-10T10:58:47+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-11T07:24:11.467758+00:00"
+    },
+    {
+      "id": "0d921664486c",
+      "title": "How AI Could Reshape Tax Work in an Ageing Switzerland",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRTJPQ2ItVmZLcmUzaDBLX0JTcjRhRVJIbmx2dWVXV3ZfRk9TdmdDZF93dnRFdmFKNnVkYndLTTlEM0F4MTZYSjBPZ3VtTnluTDJiQy03TjNiMl9aWmhKTFlhQ2V4QjZQcDVFT2dleHVEMTNnU1oyY2txbVdrbnlfQUt0SjlyOWkwOG1pVWM4V1JNTFY2eXo4SnJjMTU3aUVSa2NQUUxmTURVU3gzb3c?oc=5",
+      "snippet": "How AI Could Reshape Tax Work in an Ageing Switzerland Deloitte",
+      "published": "2026-12-10T09:17:13+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-11T07:24:11.467758+00:00"
+    },
+    {
+      "id": "0efd1675ca72",
+      "title": "Redefining Banking Through Artificial Intelligence",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUjFRVEVZdXFpM3JsNTVDaVI2cHNpUTNldVZvckloaTBUYW1DV1ZacFRBRkc4RmVuSHhzREp3V2ZjWE9aZ25pZFd2OEhmUlE5UGdiSzZZb1czdGpGbUM0cUgtY2xCeENKQm5WUmJsYlF2b25lNW5SWjMwQ2FQeVpxaU9qUnFSY2FBSXJ6NjVzdUVhNkxaNDE4c00wbnFwWlp1bEpzSHkwQVFXQ0txZWNF?oc=5",
+      "snippet": "Redefining Banking Through Artificial Intelligence Deloitte",
+      "published": "2026-12-10T07:36:05+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-11T07:24:11.467758+00:00"
+    },
+    {
+      "id": "e95886595271",
+      "title": "State of AI in the Nordics 2026",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdXFteDVJT0x1X1JPWmVOdkY2em1pSnF1OFBCUTA2UlVjX0pYQWNJUlRldlJVZlFqMURVSnhwN2stVXJfMzVQVjROcHBwb0pHOHpuQy1CNVlCQmRYaDJWT1R6NERwbFpDT1FHQXBRUWpHN2hDYkE1MDNRVWhfaHREMF85bUxtbmcyWmlhUTZDT0l6WUxvOHBYdmF5VUxUNEZCM3kzcm53?oc=5",
+      "snippet": "State of AI in the Nordics 2026 Deloitte",
+      "published": "2026-12-10T05:57:56+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-11T07:24:11.467758+00:00"
+    },
     {
       "id": "985b727a10dd",
       "title": "AI is testing Australia's cyber foundations: what boards need to know",
@@ -129,6 +314,21 @@
         "Skills & careers"
       ],
       "first_seen": "2026-12-10T05:22:58.109871+00:00"
+    },
+    {
+      "id": "328879d65511",
+      "title": "State of AI",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZWEwZEpFdE0tTmN1M1dPYVBnTFJDNlQ5ZWZPQkZwZTc3bnBGMFVKR1lDcHUtOUR1X2l0STIwTzNoMFk4Q3J1UWZtM2RSR3dBNURlb3IyRFFXXzdkOFZHaUZrMDctZERXdW5OemZqX0tMRW9YYUI1NHBjM1A5ZHFFLTF3cGZiWFUxZUhZWEYyVkFpODhSTDBoYmNOLUxNNk0?oc=5",
+      "snippet": "State of AI Deloitte",
+      "published": "2026-12-09T18:04:21+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-11T07:24:11.467758+00:00"
     },
     {
       "id": "ed9bf805dde7",
@@ -314,6 +514,38 @@
         "Risk & controls"
       ],
       "first_seen": "2026-12-10T05:22:58.109871+00:00"
+    },
+    {
+      "id": "7c21fd6950d8",
+      "title": "EY study finds AI is everywhere, but value is lost where work hasn\u2019t been redesigned | EY - Global",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaEYwS2lYUjFmTEs0ekE5aWtHQWF3c2FsX0NxTTR3VDhMb1cwTklLU0oyUTNZMk9SZ2ZhWVJETWxwbWZHWHN1RnRnSE1UcnRBTXYxZFJKMlhudV9oS18xMUdUZ3A5bDdLZGhyWjh2TzBocGpXQ0NZNTBYSFJhUVBjbTRUNG4yMk9lM05tdXpzZTcweTJUS3I4dHRWT2l3U1FQSk1LN1NjNjN4WmhIeHBPY2x6cDVYb0o0UDNwVEliUnpHUQ?oc=5",
+      "snippet": "EY study finds AI is everywhere, but value is lost where work hasn\u2019t been redesigned | EY - Global EY",
+      "published": "2026-12-09T08:00:00+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-11T07:24:11.467758+00:00"
+    },
+    {
+      "id": "73e51c13e80f",
+      "title": "AI-driven cyber threats top 2027 telecoms risk radar as operators rethink talent and technology returns",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2loRHd5eGtVU3hGZ2xyQUUxSXRZM1BmaUFYRUxmajV2OXhzSFlDUzRvT1NNS0xoTDFIWVBVV2IxUzJrdFdVaDdoam9lTWZSM0sxbGNxbll5aXdXT2F3eVVXWkpvSUY5TGF2VDZuY3pERXNJUEVNTXZtVW15elRMcTZQSmZkdThkSEdod0NsRl9ySmZEaURyLWVJX3NLQ0phUTQwZlM0NVRQNldlWUFnU3laMDBkbFgzQnE2cEp6WG15V0FNUVBraFBRSkRIMDVwVWV0RWgtSm13enBrY0E?oc=5",
+      "snippet": "AI-driven cyber threats top 2027 telecoms risk radar as operators rethink talent and technology returns EY",
+      "published": "2026-12-09T08:00:00+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls",
+        "Skills & careers"
+      ],
+      "first_seen": "2026-12-11T07:24:11.467758+00:00"
     },
     {
       "id": "231a2b0c9198",
@@ -559,6 +791,21 @@
         "Other"
       ],
       "first_seen": "2026-12-09T01:05:39.218886+00:00"
+    },
+    {
+      "id": "096c2bb45649",
+      "title": "A Holiday Haunting: AI, its ripple effects & the 2027 outlook",
+      "publisher": "kpmg.com",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9DTkJNNkVhdDh3clNCSnAycGxHbFkwVzMydVF5UDlVQi0yeWVtZk4xS2dpYVlob29zZWg3bTNrajVEV1ExUEQyN2piTE53SDVwZmpqUElBSWdIczZiRGtKTmVENk1GdTZMOWtueUliVnE4Tm9UY0lkbVpDaEQ?oc=5",
+      "snippet": "A Holiday Haunting: AI, its ripple effects & the 2027 outlook kpmg.com",
+      "published": "2026-12-08T08:00:00+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-11T07:24:11.467758+00:00"
     },
     {
       "id": "54bbb2e04380",
@@ -865,6 +1112,21 @@
         "Firm tools"
       ],
       "first_seen": "2026-12-09T01:05:39.218886+00:00"
+    },
+    {
+      "id": "b8e690212fbe",
+      "title": "Nvidia faces accounting scrutiny after missing 10-Q deadline, raising fears of further AI sell-off",
+      "publisher": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+      "seen_in": [
+        "PwC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Xa25nSENwbUs0cWJPQnRVWDZBdVpiSG5MaG4wTy0tZ05HWTMtSUF1UHBQS05VX1lDcW1DT19JdWlMWjJQblAtWEJWR2liazRiS1RF?oc=5",
+      "snippet": "Nvidia faces accounting scrutiny after missing 10-Q deadline, raising fears of further AI sell-off \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+      "published": "2026-12-06T11:00:18+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-11T07:24:11.467758+00:00"
     },
     {
       "id": "07fdd878a964",
@@ -6732,327 +6994,6 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUzdfZnM1azBSSGh1dkZjbU9zbWQ3UWdXSU9lWVJ2U0h2eXRtSFhrOG1LdW1PNXlGUWNkVnNEV2NpZUU3b1RPRlZaQkpXNHJTVHZWZVhUOU1VVklNSzJIOGlpMEhIX3VkWWtja0Y4Tm1iSUs4X2FMbUhzU1hka3NoYQ?oc=5",
       "snippet": "AI now Ireland\u2019s top cyber concern EY",
       "published": "2026-11-11T07:52:34+00:00",
-      "themes": [
-        "Firm tools",
-        "Risk & controls"
-      ],
-      "first_seen": "2026-11-12T15:46:43.455638+00:00"
-    },
-    {
-      "id": "07c86bdcee60",
-      "title": "How the EY organization transforms to become AI-powered",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVXdfVTBCSmdwWC1wanZlQ2Q5NmtBSTNWbHdESEtYNEhjT2tjSmpWenBGSFp4THB1cmZZWGZTcEFMVWNNX1IzTDVFbHNORUpaY3hxM1ZvNFFTU2NiS1RNNmFxbWJTS3pscko0QmlYZFpveGU1Y1JPLWFfblhfWmx1RmxrM251VHlZYmJIczFTcUhoRFZJQ2d3?oc=5",
-      "snippet": "How the EY organization transforms to become AI-powered EY",
-      "published": "2026-11-11T03:16:25+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-11T15:37:24.939781+00:00"
-    },
-    {
-      "id": "b127d8546b77",
-      "title": "Audit Board Targets AI Misuse With New Enforcement Unit (1)",
-      "publisher": "Bloomberg Tax",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdExJSnZPR3lTQ2l5VkphQ25UR2ZIcEdMUzRMMGhiR1c4N1JjeC1LWEhORXk5T1dvc21OaXpmcmFhal80TEk1TFdlaVRrZGplb1RJQld0bHVNNndLbmtGMVJVX0hKdjQzblVtWTE4Vnlab3JDSmI1M2FCYjN1VG1CVGFjSDBlajdYcWJ1Y0F0UjlTTGZBaEpaZWVqMnFWZ01BdldWUzJhaDUzdUdhOHlfSm52T25Ddw?oc=5",
-      "snippet": "Audit Board Targets AI Misuse With New Enforcement Unit (1) Bloomberg Tax",
-      "published": "2026-11-10T21:56:00+00:00",
-      "themes": [
-        "Regulation & standards"
-      ],
-      "first_seen": "2026-11-12T15:46:43.455638+00:00"
-    },
-    {
-      "id": "79b840733bbc",
-      "title": "Safebooks Unveils Enterprise Finance Automation Suite",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObkZiSlJpVWJnS2JMTk9CSUpLeS15ZWI2MUJyM1RyLWZKcWFWZG5rQnp5ZnVXZTdPaTMxWTZfbEw0dF85Z2hjc2hWbzJnU3RsVnQ3NHl2enFOU3g5bjRXV2VHOEtxRXFrRGJ2VzdreTNkaGZpYVV5S2ZTWW9haEExQVNKQmN4X1lSMVRmUlVSUkQ4YUhyWkg3ODRSdXBqSm1Ia3g4STZGcFNUeEE?oc=5",
-      "snippet": "Safebooks Unveils Enterprise Finance Automation Suite CPA Practice Advisor",
-      "published": "2026-11-10T19:52:17+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-11T15:37:24.939781+00:00"
-    },
-    {
-      "id": "f0573209afd6",
-      "title": "Canopy Coworker AI System Now Available to All Firms",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb00tOWs3V2puSEIyWGtMbmR2NFFaTWQyQTRaV000WjA2YjZqUS1WblBxdVdRWkl5eVhHaG9JZGFvVndtMFNHaGU2YUlOMWRWVUQ3N2g4TWpBTFMzdENYS3NoZmJrZHBtajdvNkRRaWdnRllRclJTZ1NwNWE4cFFNTG5ZdjZ5LW1LWnU1QzdxQVVSSDJwc2lBaVNlSS1UcXBXdFV3aFhZVnlTZw?oc=5",
-      "snippet": "Canopy Coworker AI System Now Available to All Firms CPA Practice Advisor",
-      "published": "2026-11-10T19:38:05+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-11T15:37:24.939781+00:00"
-    },
-    {
-      "id": "c580de89df1c",
-      "title": "AI use for Black Friday deal searching stalls",
-      "publisher": "kpmg.com",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNldqYTVkTzNIWi0tUlM0Q1drQnQ2cjlyd1dHM2VNLWNYcHZGMlhBamhxcm1RVUszWF9WRzdVVEs0X1o1VGZtSVR0SDV2aE1TTVliZ3NBUldoZ01yWDJYSHAyZ1VYVVJzUnVveVk5Y0U0WThwZG5vZWFsei1UaDZmRUhIZjZYUWtyMjNuZW5PVEFGNUZRS1AySFlYR2x1WE1BaGV5Yg?oc=5",
-      "snippet": "AI use for Black Friday deal searching stalls kpmg.com",
-      "published": "2026-11-10T18:29:48+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-15T15:27:56.622753+00:00"
-    },
-    {
-      "id": "f5cd224c77fb",
-      "title": "Blue J Announces $176 Million Series E to Put AI Agents to Work for Tax Professionals",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLUNmSGdpX1o2dl8tSkVrODhNZ2hfQTJSU0F3UlZZTzZQeDBMM0JYVUVkbkhCVi1JTkp1Q0d3SHBaMHlTZkc0MDdkakN6WWdEbjc1WXMzMVZiZXJnWlBaQ1JDLTdONEc4Tm1CblRoQjhzT28wNktZV1FPWVBuUmMwSVRORndKeTZfOE5mY20zX2ZEektMSjRWbURVaG9BM2ZjVjU2VE5QblVIUnMxUGtfYk5SNFlqQXR1UVh6ZjFBTjFqMXV2a0wzb0pFQzNNc3JTSlpGOENpOA?oc=5",
-      "snippet": "Blue J Announces $176 Million Series E to Put AI Agents to Work for Tax Professionals CPA Practice Advisor",
-      "published": "2026-11-10T17:41:35+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-11T15:37:24.939781+00:00"
-    },
-    {
-      "id": "eab3310a1ab2",
-      "title": "PwC's Experts on Transforming Finance and Supply Chain",
-      "publisher": "AI Magazine",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb3Y5ZEVaNE9YWWhCSEJIU1R1OFJFc2p6b0dfRzJ1Vmh0MV9KSXZYbkhrV2xsQ2I0V3BQZVNZNk5qbVh3a21BT2NhMEhELXBnX2JQdzFhUC1abGZIamJCYnlYaVhkRlFURGRmRWw4Q2doLTcyQlRvbDk0SXRqUVh1LXJ4LS11eHU5SUVtWUdTVG9ISHktYnZZ?oc=5",
-      "snippet": "PwC's Experts on Transforming Finance and Supply Chain AI Magazine",
-      "published": "2026-11-10T17:04:01+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-14T15:26:46.508444+00:00"
-    },
-    {
-      "id": "d02aca36bad7",
-      "title": "Croner Intelligence launches AI virtual assistant for Audit & Accounting",
-      "publisher": "Business & Accountancy Daily",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPelk0enY4ZmxEVU5tMzBIaEdaZFdBVWhISHp4VkpocTlZbFNERVVmWHktMFBudnVXQ2pmYnI4eUhQb0dTZDNacm9wM2pIcXpscmlBNHBETUVxV3lWSWlxakV4aXdVSV9jNWNwbWQzWm0ybXN2WG5aTVUtYUd6SU5QMjU1ejh3TGVrRjNjNjRFQ0d3cWlkM0JVdXMyZXBpa0k?oc=5",
-      "snippet": "Croner Intelligence launches AI virtual assistant for Audit & Accounting Business & Accountancy Daily",
-      "published": "2026-11-10T16:17:46+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-11T15:37:24.939781+00:00"
-    },
-    {
-      "id": "4b7e925c0a67",
-      "title": "Croner Intelligence launches audit & accounting AI assistant",
-      "publisher": "Business & Accountancy Daily",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kd2xIQ3pocjg3b3RmbkNzRWNOQVNTR1VoUFFMZVNOV01xWi1FUEhodVo5UzNEZjVqLURNVGFyMGpuRm45OHlScloyTHZLenFlWU5vWV9n?oc=5",
-      "snippet": "Croner Intelligence launches audit & accounting AI assistant Business & Accountancy Daily",
-      "published": "2026-11-10T15:29:12+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-10T15:34:03.755356+00:00"
-    },
-    {
-      "id": "a2f185770696",
-      "title": "2027 Accounting Industry Predictions: Bennett Thrasher CEO on AI, Talent and the Evolving Business Landscape",
-      "publisher": "PR Newswire",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORzNPbjZWS0NVR09pQjhkbXVVLVR4OXFBeTE4TTVZbnpzOTNxdWVCQThQTnYyamNWUlFjNmZ1MmdLbEJJSmFqMzFYS2w5WFRrX0ZKMFdZdHp4Y3NSbXExaUxya3FjWG51UFJlekd0bDJmTTQyMkRPb1NVSTk1OHZoakprdXdXSlJEbnpzOUdZS19tMlhIVkJwS21EVnF1UWg3cjU1UlIxbW1NSWc1amZ5VjZ0UzB1MHVxaU11QVgzRnFaQ3hEOFFLSzdJVUNnMHpqelBRMWR1N0VCUklhd1V2Z2Z4LWhVaEMwVjJGVVNQaVU5bk5a?oc=5",
-      "snippet": "2027 Accounting Industry Predictions: Bennett Thrasher CEO on AI, Talent and the Evolving Business Landscape PR Newswire",
-      "published": "2026-11-10T14:07:00+00:00",
-      "themes": [
-        "Skills & careers"
-      ],
-      "first_seen": "2026-11-10T15:34:03.755356+00:00"
-    },
-    {
-      "id": "55610dbb88dc",
-      "title": "Artifact AI Names Rafael Casas Head of Deployment",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY2xWLXVmS2R4RGcwSnpWOGtnakcyNlFwRzVYZkhIWXAta2NRQkdUdE1TT3lvOFdJdmU5TkY2MFhEMWg5OXdpdlVxUEdhYTV3QWJJTWhNbGRJdGFEamM3S2FnRVZWR1o5YXdNT0daNDdyZ1VhcVJad255UHhOWDdEcWxnc3ItcDA3bU5ZTDFweG9vN0JIeUtzTFBDQmZBNmtxdWZLM1Zn?oc=5",
-      "snippet": "Artifact AI Names Rafael Casas Head of Deployment CPA Practice Advisor",
-      "published": "2026-11-10T13:25:57+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-10T15:34:03.755356+00:00"
-    },
-    {
-      "id": "28129e0c2592",
-      "title": "Furever Bookkeeping Mobilizes \"Audit Defense\" Unit to Counter Surge in AI-Driven IRS Enforcement on Mid-Sized Businesses",
-      "publisher": "EIN Presswire",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSzFfY3ROanBjNldfWDVlVlR3SFNxa24xd1VzMjNVTHM1UjhKbkg2RGtXNlJHaEdJTFNORUp0d3FGZUl4QjBLV3VyNDJONXM5WWttNXBBT2pkRFY2SzJZcHR3QmdZVk1tTjBPbGxXOVFIVUJlRG1aUHhPb3ZIMGpqa0tFX3BzdlgydDBHM0JFM0ZaWFltSUhyUG04cHhiWGZnNFhFQkc1a3Y3S2lNLTYxSTJzWGF5eFFrWVJXcnl3a1Z4YU1hWDFKM0g0b3VoUXROeHdWdGpSVjA0V2NUYnNIQXNWeWZZMld6d2d4VndFRUNya3NqVnZOaw?oc=5",
-      "snippet": "Furever Bookkeeping Mobilizes \"Audit Defense\" Unit to Counter Surge in AI-Driven IRS Enforcement on Mid-Sized Businesses EIN Presswire",
-      "published": "2026-11-10T13:00:00+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-10T15:34:03.755356+00:00"
-    },
-    {
-      "id": "9bc92553430d",
-      "title": "Artifact AI Names Rafael Casas Head of Deployment to Help Accounting Firms Put Their Expertise to Work",
-      "publisher": "Yahoo Finance",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcmE2V2IwMEVUZ2RjdmhBU1lnM2RBOFptSGJoMmw5bVpsNUdEMzVGTGlCMHMyUndiSGdzZUFNbGVOOEo1YnFJZkJsSXVhYkg0Z2IzeUNxZHNERzJrRDJ3YTU3ZWRQT3RiTm1uM0prWkt4eEJnTUZBMFhrNko2THhyeXdhOUlENXY5ZGFob0Z5eVBSUVdPbzJPaW1R?oc=5",
-      "snippet": "Artifact AI Names Rafael Casas Head of Deployment to Help Accounting Firms Put Their Expertise to Work Yahoo Finance",
-      "published": "2026-11-10T13:00:00+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-13T15:36:28.900764+00:00"
-    },
-    {
-      "id": "939bbbd71501",
-      "title": "PwC to Train 85,000 Staff in Critical Thinking as AI Reshapes Work",
-      "publisher": "https://www.big4news.com/",
-      "seen_in": [
-        "PwC",
-        "KPMG",
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56bnE4Um1iZlp1VmRTUnh3QWJyLXRmV1BVWTJXX21iRjIycW5MX2lBU0V3ZEloZkxQSGhuNUFxOTdFOWRQSFVWUm5ENkNOR1hQS0JQcjYyY0FsZ19qamdQNk4zc2NLZkpvdkRDRTFCUmgyNzZj?oc=5",
-      "snippet": "PwC to Train 85,000 Staff in Critical Thinking as AI Reshapes Work https://www.big4news.com/",
-      "published": "2026-11-10T12:53:35+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-10T15:34:03.755356+00:00"
-    },
-    {
-      "id": "ee20cde8e237",
-      "title": "When AI Falls Short, Only 8% Blame the Technology, Latch Research Finds",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU2YxTEZWdWYtZTg1enlJc3NOUEVYanc1SGZTeTcwLU5aaG1LQTNtb29MczgzXzZhUWprUDUxSUtVTl9YdUR6ZDJ0dXlyMDdZRm9GWWZTSFpFOVY5MUo0Y2xMUGxFamFPR0JYcXU3b2YtTFZTZ2FXYkFRUF9YajZyM08tU2twa1NjTWhZdVYyU3VnNkZlbkRpcUZhUGcwLWZ0dXR6SURjaUlQWnYyTGdLZHZGeXdwNW5ZSGhMVV85RQ?oc=5",
-      "snippet": "When AI Falls Short, Only 8% Blame the Technology, Latch Research Finds CPA Practice Advisor",
-      "published": "2026-11-10T12:35:50+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-10T15:34:03.755356+00:00"
-    },
-    {
-      "id": "0ca74155a431",
-      "title": "International Accounting Day: keeping human judgement at the heart of AI-assisted audits",
-      "publisher": "Universiteit van Amsterdam",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdFEtdVdxVnZOeldLa3A5QUR5N29jdXB5czZobTNoZzdMNllDUUpIRW12TFY4Z1dmUldRdExPbzRGRWRRZUlfblJBX0ZRVFJiRW81a2NmbHNFQTZFSFdIMXJ5djUzb1J1QWRHWTBuQTgzSVZGVjM2RDFaSGk3ZzF3SXB0Nkhzd05UR2E3ZUZqeWRaaWlIV3ZHcDR6MFhOUHdlRmdha2E3Z0NUaTZqdFBSQWtXODM0VU0yTmJvQWU3dm9hOE1CTVJnaTdWclczcmRMWm4wYzlFN081SHJvV0huTVQycFNkb29BZmozY18xNC1jaXU0d1RqdWhXLWI5MVNyUW5wdi11TQ?oc=5",
-      "snippet": "International Accounting Day: keeping human judgement at the heart of AI-assisted audits Universiteit van Amsterdam",
-      "published": "2026-11-10T12:33:17+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-12T15:46:43.455638+00:00"
-    },
-    {
-      "id": "04c897e3c7cb",
-      "title": "PwC US to train 85,000 staff in critical thinking as AI reshapes work",
-      "publisher": "International Accounting Bulletin",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOczVGSjR3cVFGYWFGbW45aldBNVJMcHY5Q01MSzdmU1FCVEtrVllBVWVGY1lvNDdUTVdfUGhfWFR1NEhscGVXT0c4bnZ4RHBDVkZMWUpKamFlWUpTcmpESmVmVFQ1ZnBWMnhkaFN0QjVwTWhFbXBWeFQ3UkxKeGFKRmtFT0ZiUUc5R1RLTEtSZmhsbUJRRjNPVUpuY3NzRGQ3dHR0SXVYZXZCVmwzOFRBaF9hekZMUUFKbUdWeWRocw?oc=5",
-      "snippet": "PwC US to train 85,000 staff in critical thinking as AI reshapes work International Accounting Bulletin",
-      "published": "2026-11-10T10:43:13+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-16T16:30:35.201579+00:00"
-    },
-    {
-      "id": "ab5a01a20953",
-      "title": "As AI reshapes the workforce, boards face a governance challenge, says Deloitte Global Survey",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTTBzcS16VjEtaUotY2NaLWQ3amxZelBGRUdPc2EtQ2E0Y21FdkxScC0zYTNUZ2hwcm81cUhfYVRyNnltYVowTU5kenBWOTBsN2hsdmhHdWRsd3hhTGVTclNfR1RZYUZOWkd2VTJLOEhDNmhnVm93YVZLT2JBa3dsXzY1UE16NlhCSTRmM2pKR3hRNy00c1VKWTdjYU4?oc=5",
-      "snippet": "As AI reshapes the workforce, boards face a governance challenge, says Deloitte Global Survey Deloitte",
-      "published": "2026-11-10T08:35:21+00:00",
-      "themes": [
-        "Firm tools",
-        "Regulation & standards",
-        "Risk & controls",
-        "Skills & careers"
-      ],
-      "first_seen": "2026-11-10T15:34:03.755356+00:00"
-    },
-    {
-      "id": "b638c87d3af2",
-      "title": "Sumary Raises $25M for AI Accounting in Europe [2026]",
-      "publisher": "shattered.io",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdGh2TkJpaXd6cGlpNzU3TXV3TFRjMEJGN1ZYbHQ4VS1fNHBhNmNoMFNlME9YRk0yU1pITzZIRFlNOFg4WHFBcFg2YUVielh5OFdiUzkzWHotYlR5Y1k2VlNMMUlfa3pMNU5nQ0prbC12c2w4eV9zbXU2aUNlbUJGdk5yMDM?oc=5",
-      "snippet": "Sumary Raises $25M for AI Accounting in Europe [2026] shattered.io",
-      "published": "2026-11-10T08:29:45+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-10T15:34:03.755356+00:00"
-    },
-    {
-      "id": "e5cf40174e96",
-      "title": "Sumary Raises $25M Seed for AI Accounting in Europe [2026]",
-      "publisher": "shattered.io",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdGh2TkJpaXd6cGlpNzU3TXV3TFRjMEJGN1ZYbHQ4VS1fNHBhNmNoMFNlME9YRk0yU1pITzZIRFlNOFg4WHFBcFg2YUVielh5OFdiUzkzWHotYlR5Y1k2VlNMMUlfa3pMNU5nQ0prbC12c2w4eV9zbXU2aUNlbUJGdk5yMDM?oc=5",
-      "snippet": "Sumary Raises $25M Seed for AI Accounting in Europe [2026] shattered.io",
-      "published": "2026-11-10T08:29:45+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-13T15:36:28.900764+00:00"
-    },
-    {
-      "id": "0601268a95b8",
-      "title": "Annex 22: From AI adoption to GMP Assurance",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTHprZVM4VFJxUnhlSS1KVGhHbEIySWxfNlU5WEdPbTNYTlNKNVFFYUdheUlzV2REMjZJQXVvT2pnYWsxZlpqWDNYU0tkZndjM0huN0pVVGRTQU53ajZmb0FXQlh2Qlh5dVVWV09sc01fR2ZHdHJVMEMwM0RwWkI5S3dka0RCbnJBSGtkTWVoSHVfS0VzRFhSeXVUcmVrQmNEbW5qcVBnX2lsNlZDeXR3?oc=5",
-      "snippet": "Annex 22: From AI adoption to GMP Assurance Deloitte",
-      "published": "2026-11-10T08:00:00+00:00",
       "themes": [
         "Firm tools",
         "Risk & controls"
