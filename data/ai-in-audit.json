@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-11T07:24:11.467758+00:00",
+  "updated": "2026-12-12T07:20:36.562617+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -10,32 +10,191 @@
   ],
   "recap": {
     "written_by": "ai",
-    "quick_take": "The SEC's chief accountant is weighing in on AI in financial reporting and controls, while firms push AI tools and stress redesigning work and testing AI like a control.",
+    "quick_take": "Big Four firms are pushing AI deeper into audit work, with EY rolling out agentic AI and KPMG pitching relief for busy season. Accuracy and controls remain open questions.",
     "standouts": [
       {
-        "id": "116eae8a6058",
-        "title": "SEC Chief Accountant Addresses AI Use in Financial Reporting and Internal Controls",
-        "publisher": "JD Supra",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUEozVWtwdzJCckJ4UjZYQWdEQlEyekVtd04yUzNPbmw5VmlmcXdTQ0VYNnU3cWE4TllzN3BQOVFQV1pONk14Z1VJS2hiNVhZUTRnZlhveFRUT1JFMjNkelY2VHpJZ0VNVk1oanlxSW1Sbjh0Y2NOUW4xbzNTTkVHemtnWWpLQlk?oc=5",
-        "why": "The SEC Chief Accountant addressing AI in financial reporting and internal controls signals what regulators expect of clients and auditors."
-      },
-      {
-        "id": "5a41080f4b98",
-        "title": "AT Think Plant the error: Testing your firm\u2019s AI the way you test a control",
-        "publisher": "Accounting Today",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMEI0RF9IWWZrajNVc1diczdVNVhNV0dKTVZONUlDbzdIRzAweU1pNldiQzNBcXpOcUYwbVZyV0pSbFdfRUpfTm8tV3AtNmVVWTVhejU0aG1zaW9FazdZS3JWQTFfcHd3MXFiek5JTGlUVmMzUk5meWdOWnZRa3NQUWNpV2NoN2V3dHptSW1vbDlBUm0zVnQ0eGg3NTQ1TDVra0JXa0Zlekc?oc=5",
-        "why": "Treating a firm's AI like a control, testing it with planted errors, is a practical audit mindset you can discuss in interviews."
-      },
-      {
-        "id": "7c21fd6950d8",
-        "title": "EY study finds AI is everywhere, but value is lost where work hasn\u2019t been redesigned | EY - Global",
+        "id": "9fbaa4b1eae5",
+        "title": "EY launches enterprise-scale agentic AI to redefine the audit experience for the AI era",
         "publisher": "EY",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaEYwS2lYUjFmTEs0ekE5aWtHQWF3c2FsX0NxTTR3VDhMb1cwTklLU0oyUTNZMk9SZ2ZhWVJETWxwbWZHWHN1RnRnSE1UcnRBTXYxZFJKMlhudV9oS18xMUdUZ3A5bDdLZGhyWjh2TzBocGpXQ0NZNTBYSFJhUVBjbTRUNG4yMk9lM05tdXpzZTcweTJUS3I4dHRWT2l3U1FQSk1LN1NjNjN4WmhIeHBPY2x6cDVYb0o0UDNwVEliUnpHUQ?oc=5",
-        "why": "EY finds AI value is lost where work isn't redesigned, hinting at how audit roles and entry-level tasks may change."
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUGE5dWJ4bTNqY3pIR2E2Wll2bjRrdDhHR1VoVXMtVl9nYjFCN0pwQ202NzIzNXRHemNTVWRGVjQ1OUo1M29Va3FZX2dDWjNweHV5eV9TN1drYS1tT2dSU05jWFczbWxYMWp1OTBXeXZKVFBza2Vub0w0V29TR21yUWxkQy1JTXdMNGRTVGNYYkk3LUFwY2I2cUJ3?oc=5",
+        "why": "EY launching enterprise-scale agentic AI for audit signals how day-to-day audit work and staff tasks may change; good interview talking point."
+      },
+      {
+        "id": "e57f78dbb84d",
+        "title": "Friday Footnotes: Deloitte and Rhode Island Are Done; KPMG Promises AI Makes Busy Season Suck Less | 12.11.26",
+        "publisher": "Going Concern",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOVNMYUxKZExaTGp6V0ZiTUdYYTM4V1QyTFBDR3JKMy1wb0FuTTVBbHRrUWNuQ20yc0psQ3U1UF9VTGZCLTBKNDRGNHpSM3ZkTTk5M1lIYm42anBrQTM5VHhvZTdsSk5pOFhSMVM4Y1F0cmUtZ29GTTNjdGY4Tk9IeVFJTE9VS3VYN2NQZDU2ekFuS2w1dmlhc05NVThNT1R4MThnd1lzRGVQcVdUbE9aODBXbmhOTHc4RDkzbVN6Q053QURqcDZPR1RNb2I3aGFp?oc=5",
+        "why": "KPMG pitches AI as easing busy season, which speaks directly to what entry-level auditors may experience on the job."
+      },
+      {
+        "id": "6053914eb14b",
+        "title": "More than words: AI can mess up numbers too",
+        "publisher": "Accounting Today",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWXhWQWIyNm12ZGdTMzRBNmFRMjlUbjlmd3JLa2o2TkhwZ3NDa3hyMzFjcGhCeXhZbTlIcTR0anFiWVJuVFppMFMxVUZXaV9Nam95X051VG5FcXVDekdmV1Ezd09OejZCNnNEYmJyQWo2VjNTTHJuSkJtdW01LTBSbDAzMjUwQQ?oc=5",
+        "why": "A reminder that AI can get numbers wrong, so auditors still need to verify outputs, a core skill for new staff."
       }
     ]
   },
   "stories": [
+    {
+      "id": "10d783124b43",
+      "title": "AI maturity in smart semiconductor manufacturing",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTRSLU9XMWs0Qks4NVRrOVpMMVVhLVliMXZZWGJVT0ZxQ3dDRFhBY0R0dGFGU2FITlJzaDUtYzlmMHdCdTI0T1lSMHBleng2RkdxSU1GcFB1Wk1RaEU0LWVUUG1pUkhfZnF5SmE0OUdoYzVUa1dSZ3lTQlpSNG5CN1pKT0hyWWdobHVfUW45MHl0MnJVcjRkbTc4XzZpZk0?oc=5",
+      "snippet": "AI maturity in smart semiconductor manufacturing Deloitte",
+      "published": "2026-12-12T06:55:58+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-12T07:20:36.562617+00:00"
+    },
+    {
+      "id": "e57f78dbb84d",
+      "title": "Friday Footnotes: Deloitte and Rhode Island Are Done; KPMG Promises AI Makes Busy Season Suck Less | 12.11.26",
+      "publisher": "Going Concern",
+      "seen_in": [
+        "Deloitte",
+        "PwC",
+        "KPMG",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOVNMYUxKZExaTGp6V0ZiTUdYYTM4V1QyTFBDR3JKMy1wb0FuTTVBbHRrUWNuQ20yc0psQ3U1UF9VTGZCLTBKNDRGNHpSM3ZkTTk5M1lIYm42anBrQTM5VHhvZTdsSk5pOFhSMVM4Y1F0cmUtZ29GTTNjdGY4Tk9IeVFJTE9VS3VYN2NQZDU2ekFuS2w1dmlhc05NVThNT1R4MThnd1lzRGVQcVdUbE9aODBXbmhOTHc4RDkzbVN6Q053QURqcDZPR1RNb2I3aGFp?oc=5",
+      "snippet": "Friday Footnotes: Deloitte and Rhode Island Are Done; KPMG Promises AI Makes Busy Season Suck Less | 12.11.26 Going Concern",
+      "published": "2026-12-11T22:00:00+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-12T07:20:36.562617+00:00"
+    },
+    {
+      "id": "6053914eb14b",
+      "title": "More than words: AI can mess up numbers too",
+      "publisher": "Accounting Today",
+      "seen_in": [
+        "Accounting Today",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWXhWQWIyNm12ZGdTMzRBNmFRMjlUbjlmd3JLa2o2TkhwZ3NDa3hyMzFjcGhCeXhZbTlIcTR0anFiWVJuVFppMFMxVUZXaV9Nam95X051VG5FcXVDekdmV1Ezd09OejZCNnNEYmJyQWo2VjNTTHJuSkJtdW01LTBSbDAzMjUwQQ?oc=5",
+      "snippet": "More than words: AI can mess up numbers too Accounting Today",
+      "published": "2026-12-11T21:40:02+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-12T07:20:36.562617+00:00"
+    },
+    {
+      "id": "b5d0a9938d49",
+      "title": "Groupe Hueber Assurances scales customer service with Salesforce AI",
+      "publisher": "kpmg.com",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRTFHUmozVHVWRDFtOTA0TnFVZ0hXNklQUFdCdWhaR0IyUF80SDZYQ2tFXzVuMExUWmYyc0lLbE93WllyUUktdHRvZUhlRG5GVjRoRk5BVml3cmY0YlBkeUNzM1pId3dvUGZtak1PZU9hbGtPUExKb3pMdXF2d3dUTjFsVzJuVWhsMldJQ2dIVU5FZDd4T0pfWkk1a0RRX3JxTG50bWtscFBTb1dtT3B3?oc=5",
+      "snippet": "Groupe Hueber Assurances scales customer service with Salesforce AI kpmg.com",
+      "published": "2026-12-11T21:10:16+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-12T07:20:36.562617+00:00"
+    },
+    {
+      "id": "a52d4c905c2a",
+      "title": "Tech news: Digits touts SMB ledger AI agent harness",
+      "publisher": "Accounting Today",
+      "seen_in": [
+        "Accounting Today",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbngtakJEaWI3WlpHLWtfeXNUWUNGbjZ6MHB4TUdTaEpJYXVkNGZ6cUNXLTg3Wlhscm5lUVN5Z1I4QmhlZTlXTmJXWUxwRE9xYk1KbTIxN2djTmtGbHhsMGoycmxjYU9VUDZlXzNhN0lyb2REOGphemxwQnNqTmlQcnFFZU0tSzVTNk1sc3BLOHQ?oc=5",
+      "snippet": "Tech news: Digits touts SMB ledger AI agent harness Accounting Today",
+      "published": "2026-12-11T16:29:42+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-12T07:20:36.562617+00:00"
+    },
+    {
+      "id": "9fbaa4b1eae5",
+      "title": "EY launches enterprise-scale agentic AI to redefine the audit experience for the AI era",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUGE5dWJ4bTNqY3pIR2E2Wll2bjRrdDhHR1VoVXMtVl9nYjFCN0pwQ202NzIzNXRHemNTVWRGVjQ1OUo1M29Va3FZX2dDWjNweHV5eV9TN1drYS1tT2dSU05jWFczbWxYMWp1OTBXeXZKVFBza2Vub0w0V29TR21yUWxkQy1JTXdMNGRTVGNYYkk3LUFwY2I2cUJ3?oc=5",
+      "snippet": "EY launches enterprise-scale agentic AI to redefine the audit experience for the AI era EY",
+      "published": "2026-12-11T15:17:52+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-12T07:20:36.562617+00:00"
+    },
+    {
+      "id": "a9ab24b3295d",
+      "title": "Realizing AI Value: Governance and assurance",
+      "publisher": "kpmg.com",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOREg0ejFKN21ieU5RZnBONTByZjBybFo1U29wNC1qUjlIdXRHTEpUS2FPakpmTTlPQ1pFdzFwdWIxa19fQTNkNE1IbjZXOWtPR00xRUxJaE5fbWVuSkJINFpUeU9nWEJxVGROY2RHd3U3dy0yN2RnbkNiaFoweVpIRFZIak55WU93?oc=5",
+      "snippet": "Realizing AI Value: Governance and assurance kpmg.com",
+      "published": "2026-12-11T11:36:17+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-12T07:20:36.562617+00:00"
+    },
+    {
+      "id": "93ff4edd92ae",
+      "title": "BCAS launches AI-powered WhatsApp bot for chartered accountants",
+      "publisher": "Moneycontrol.com",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeFpZR1ZKNDR2dTlDbG5yOXdoOWlleVk1amlfVGo3N3dyTVZoUEJCOFQ0eUtQZGRlVWxFVVdyMngwRVFFdnBYTW1yeGJ1bDE0QTZxc0JlZllkWFZ3VTdNT1RKZGw0UGcxLTVFbmVnRThTdC1FMXNKdXdUbjluQXZTMFRQTkFPOE1TUHZRSXQ4RXNHLW1Pb3JKdzhVdkpXeVg2SncwNVl6bF9Gb3lhRkY4aUE2d1JtU2xjRTlEadIBwgFBVV95cUxPandDeVREWGRvSzRYc0JXZm1ncER1T2twMjlZTDhkaTY0cFd1RXlodHl5N01Fc3djMENoZmp5cndldkZSSU5hcWZoV3NMYzNucWlkSGliWG1nbm50MFRiRTkzRzJuX2hQd0xQVzdWckdxOVNTQWxnVjhSMjl5ck9yS3ZUT1A1b0ZGY2dJQi1pY19MX3VaRG4yRERNVWJobTIwY0V5Y1hDLUtLWC10RE1PVV9MQ2ZLaC0ySWduRzV2UzFzZw?oc=5",
+      "snippet": "BCAS launches AI-powered WhatsApp bot for chartered accountants Moneycontrol.com",
+      "published": "2026-12-11T09:06:02+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-12T07:20:36.562617+00:00"
+    },
+    {
+      "id": "958b04cef23d",
+      "title": "EY survey links connected AI-agent controls to more reported savings",
+      "publisher": "Superpower Daily",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWVR1YWRaUnJWTmpkcEJaeVZPbmd4VjcyRlozWXpUNDFmai1lWHRHS1Y2SVI5ZXRETTg5UjZOMmJtMHZ3WFdteEd5MEttSjg1ZmhERHU2VGpnamZsZzA5Zm9mN0pPQi1pSERfODVHNjhHQmpKa0dkTFlRbGhyRTlCWG5IbE9tM3A5MWpHSnBwSm92MTZDOWNPMWMxRmF3RmZoamo2Sg?oc=5",
+      "snippet": "EY survey links connected AI-agent controls to more reported savings Superpower Daily",
+      "published": "2026-12-11T08:11:01+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-12T07:20:36.562617+00:00"
+    },
+    {
+      "id": "be3bb896f380",
+      "title": "Technology Lab Podcast \u2013 CCH Impresses with Accounting AI \u2013 Dec. 2026",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPazhWdVNDR2lPRXhQcVBBcHdlNjVfSEk1c3VYU0c3bC1mOUo4ZGVpcGFWTHdqc2V0N3JCdGNJOXRoeUxoM0RlcGRlYVQxVkNjTEtHRFVMVjJScUpnTFg0eEEyLWhRVG1qUjNtRlltUkpZT2RYV2t4RWIzSGszMjlkVGZn?oc=5",
+      "snippet": "Technology Lab Podcast \u2013 CCH Impresses with Accounting AI \u2013 Dec. 2026 CPA Practice Advisor",
+      "published": "2026-12-11T06:27:46+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-12T07:20:36.562617+00:00"
+    },
     {
       "id": "277f903918d8",
       "title": "SEC chief accountant says companies remain accountable for AI-assisted financial reports",
@@ -131,6 +290,21 @@
       "first_seen": "2026-12-11T07:24:11.467758+00:00"
     },
     {
+      "id": "412482dd7683",
+      "title": "EY announces next-gen AI-powered smart contract review tool | EY - Global",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0Y3YU92MHVxNmEwYnVXcUNQc2FDbVBjN0tsNUlNZVJvTTJXaXdEdzY3SXVlcDNSMjV3cVY2TnFYMVhwRXZHcmNmbFNCR3gxWlhVa0FFekpRM1lFMGNydW1uU0xldGJHQ3E5VXdtODdDYzczUEsxa0Z1cFEzSjlxUHNJUjR5OU1YOVl3UmVpcTN2YWs4MmZic09MYnUzUXJFUWgw?oc=5",
+      "snippet": "EY announces next-gen AI-powered smart contract review tool | EY - Global EY",
+      "published": "2026-12-10T13:23:27+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-12T07:20:36.562617+00:00"
+    },
+    {
       "id": "3e46ba2f9fd4",
       "title": "Taming the Beast: What financial controllers need to know about AI",
       "publisher": "Deloitte",
@@ -175,6 +349,21 @@
         "Firm tools"
       ],
       "first_seen": "2026-12-11T07:24:11.467758+00:00"
+    },
+    {
+      "id": "1685cad71161",
+      "title": "EY says Sidetrade AI systems comply with EU AI Act",
+      "publisher": "IT Brief UK",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcjByaXFWSTJSQzhYMGtGTmNiN1FwVkRURXF2WjBUVUNmcE4zYmRBNkVYV3M1ZmJHVVdJZFVrZjltandkM3Zwc2pEMVJscFE2VDgwUzhGcTBLYlgwLXdzQnplS1ZRWUprSE9NQ25jcm1keEtJbDJwdlhxUm11cm9EcDFfVHc?oc=5",
+      "snippet": "EY says Sidetrade AI systems comply with EU AI Act IT Brief UK",
+      "published": "2026-12-10T10:23:00+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-12T07:20:36.562617+00:00"
     },
     {
       "id": "0d921664486c",
@@ -975,6 +1164,21 @@
         "Other"
       ],
       "first_seen": "2026-12-09T01:05:39.218886+00:00"
+    },
+    {
+      "id": "7c2b0ea73993",
+      "title": "Finance drives Duke Energy\u2019s next era of energy and AI",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOUMweDRFZnZIZzUzTGpCdi13eUtpOGdVX0wxUGx4TXhvWDRxX2Jmd2xNZkhkRFQ5VXFhWldNdjBFcTkyUjVNcWl4ejZ3ek9Wd04zNmw5T3RvNkV4RTJGd1RLSzVzcGFmYThpc1lZd3V6MWlWaXdqeU0ycFptZFk1ZFRQejNvVnNMNjg4b0huNFA5YnUySHRCck41TDN5ZmlKQUlvOE9HSQ?oc=5",
+      "snippet": "Finance drives Duke Energy\u2019s next era of energy and AI EY",
+      "published": "2026-12-07T17:27:30+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-12T07:20:36.562617+00:00"
     },
     {
       "id": "dd6d1b3f633f",
@@ -6770,235 +6974,6 @@
         "Risk & controls"
       ],
       "first_seen": "2026-11-14T15:26:46.508444+00:00"
-    },
-    {
-      "id": "bb1c5b8c858e",
-      "title": "BookedKeeper Launches Managed Marketing Plans for Accounting Firms as Client Search Shifts to AI",
-      "publisher": "PR Underground",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORU5DMnhQejJpc25BV093azBjd3VCSFVhZ1h2dzEtcHl2TXhRNk1zekFqelBiSHI5MmpPZEJZNWtROUZ0VUxNVU40Skh3WmdacHhmMjZWcE44Q1dWZVozYWdOSWY0WnM3aEZ0ZzFjbjEwbHZ0OE5icG9lRk9MTUtkRlVXU1Y0OWVTVkFsLUp5eG5IcDJDUEVCRGdLVF9RRHU1eUJjU3o0NkpMYTVVaXJQV1ViYzVaY0hlak5uVU9lTktPdVJ3Zlk0TU9zOHA?oc=5",
-      "snippet": "BookedKeeper Launches Managed Marketing Plans for Accounting Firms as Client Search Shifts to AI PR Underground",
-      "published": "2026-11-12T04:03:06+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-12T15:46:43.455638+00:00"
-    },
-    {
-      "id": "af5725b4fbed",
-      "title": "KPMG scale trusted enterprise AI in Thailand through Microsoft Copilot and Microsoft Agent 365",
-      "publisher": "Microsoft Source",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSXFtTlZoQ0IyMFU2M0REX24yN3FWYVppZnBHM3A3bHF5TVphWFp0X254WHc4Z3N6V2EzT1BSX1Q1ci1mekQxdkp5ZFJXLWZKSm00OWpmVVRuUC1vOU5FYzJTUWZWZkhIWkstOVpOUmc4WkVXSnNDc0tyRHhDQW1fVEhjcXBYel9JWDZ3TktyeXQzTUNEZnNPbjB5TDV0T1ZmRWwzTHNaWHF5Y015aTB1Uy1xSEl4M1BLVXpXdjBFR3oyaTI2aElYamQ1RUd2OE1jdGR3Tm1MQnRqeW5XVnc?oc=5",
-      "snippet": "KPMG scale trusted enterprise AI in Thailand through Microsoft Copilot and Microsoft Agent 365 Microsoft Source",
-      "published": "2026-11-12T03:41:41+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-12T15:46:43.455638+00:00"
-    },
-    {
-      "id": "c7857d0c4f89",
-      "title": "The Death of Anonymization: Why Masking ERP Data is Poisoning Your AI",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU09ZTVVzaDV0Q0I3ZTFseDFyNV91QzdmcU5kZG05MGxqbTdXdHFTQUtCRjN6MGFseHJ4M3oyUlNoRkhIRXQycV8xMUNhbjhycFhhaTRWWmx5WU1yV2VGekIwLXFPb25tWG5nMTdyZ3dLMHdMZ193bHZfZExCS3MyZlkwN0toQ2VodURtRm1IYnU3YS1kMmF3MWt2MGFfamxhSUJKdGZPUE1UY3k4MkZwQ2ZMek9NY3A5aE1Dc1hNZw?oc=5",
-      "snippet": "The Death of Anonymization: Why Masking ERP Data is Poisoning Your AI CPA Practice Advisor",
-      "published": "2026-11-11T23:20:46+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-12T15:46:43.455638+00:00"
-    },
-    {
-      "id": "483c105f7fb8",
-      "title": "The AI Reality Check: KPMG\u2019s Christian Peo on What Financial Leaders Need to Know Before Year-End",
-      "publisher": "Financial Executives International",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS2NUbU02OXBVRGl2LWtKcTVQR1NsbkJ3UDAtdUV0V1pXa3Bib3ROaHF3cVRJb25rZ0FzUFYyUlZVQlF3Z3lxclpqeUEyZWJDREZzc09td1NlTTFaUDRlbWJkRExuT1NCMGFWcXNNQnd6M2ZtNndaSDZGRXY5LXFRRzZVT21WZDRRdTNhSnhGUkUtT2E0ZkNoTVV0ZEg0Q3paMFUtZGpCWDN5YjBBOXpZ?oc=5",
-      "snippet": "The AI Reality Check: KPMG\u2019s Christian Peo on What Financial Leaders Need to Know Before Year-End Financial Executives International",
-      "published": "2026-11-11T21:33:42+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-12T15:46:43.455638+00:00"
-    },
-    {
-      "id": "701c8cebf36a",
-      "title": "Before you switch it on: why every accounting firm needs an AI review checklist",
-      "publisher": "Accountants Daily",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWNickxFRmdGc1RxQ3I5bEZ3M3daZHVoQTFCQ055VWNpWk5zSE9HX0hMOWFLQlM1Z3pQTHhCd1RPQ0EzaC1qc1dKZ0NyNER1VjdrN1c4N19KZmJYbjRKZVV4WklBSGRSaDlnTTllcGZzZjlCMXA4aG9CeWIzcDl3bGdjdnJpaWY1dlpxRnlaSFBlNHBVemtpSGNOemNzdVVpRFg4LVpzbTBpM2d5TXBNWkJlVU9yUlhwdmxtUlZ6TE83Qll0T0tBanl4Yw?oc=5",
-      "snippet": "Before you switch it on: why every accounting firm needs an AI review checklist Accountants Daily",
-      "published": "2026-11-11T19:53:47+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-12T15:46:43.455638+00:00"
-    },
-    {
-      "id": "568b690f2f25",
-      "title": "How Operations Intelligence helps prove AI value",
-      "publisher": "PwC",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZS1hV1VtRVdYVEFhc09ScEJNV3BYWnJQUUc3Zm96Tzhjc0I3VVZCQVliMUk0VVkwdVVKSVZSeHdBcF9pTDBIcGtWaTlhTTU3cVBEbEdwTUNvTUl0Q2w1elpjdF82RmR0d19aQXlvOUxJQ0JwSnVCT0RoVDJaeG5DOUFGbDViU0xoT0habWxkSjBJenF4cHBEZC1TWkN6QQ?oc=5",
-      "snippet": "How Operations Intelligence helps prove AI value PwC",
-      "published": "2026-11-11T19:07:40+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-12T15:46:43.455638+00:00"
-    },
-    {
-      "id": "ebba606f8ce6",
-      "title": "AI ambition outpaces data readiness in tax and finance functions, EY study finds | EY - Global",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUVBlT3RVTnd1Nk5JZi16Y2tJS0JWbjFCNTJ3MHV5aEVvMWlhNzA3UW82azJoWS1KR2tjX3JoRndvYnFCSkxzS0FCb0hNV3VWUjc0MEtzZldIbzJUZ2piTl9iTzd4SzFVd2pjMnozVjFTQ1FKdDJUMmVDU3lQYXd6SDBRT3F3dU83aEt3a1B3bUdROUwxV0xVOE4tUDZaVE9SeEZRWF9ZcHdtaVA1ZUtWUEtDU2V4SGdpYV85a2ln?oc=5",
-      "snippet": "AI ambition outpaces data readiness in tax and finance functions, EY study finds | EY - Global EY",
-      "published": "2026-11-11T15:15:17+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-13T15:36:28.900764+00:00"
-    },
-    {
-      "id": "b90791911055",
-      "title": "Measuring the true capacity of AI seats",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnB3T0hEN2d1RG40ek93ZC0tWUlfR3ZpczFjc2FIQXdyckFXeko0OUhIcHQ5RUtyREhoS05QQmQzeWZZaF90SzNLVTZuM2xhRUM4VWFlVFBjSGhxSV9uWk9rMldtal8zdDByakdRd21FVjFvdW1WQWNKY1hYejVTRFB6MUJidw?oc=5",
-      "snippet": "Measuring the true capacity of AI seats Accounting Today",
-      "published": "2026-11-11T14:00:00+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-11T15:37:24.939781+00:00"
-    },
-    {
-      "id": "1c6129b62b97",
-      "title": "PwC Africa reports 3.4% revenue growth to US$546 million as it scales AI deployment; announces leadership update",
-      "publisher": "Soko Directory",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQTFRQ2ZoM2JYWjhPeGljSGdVT0tsOVF2eDN1Vm1zb0RGYUdjWmJHX2FKMmNmejBaeTZrbnJ0STdDeElWa2JUa1RRT1JoV21rcU85UUdNQnc1Y2lxMmdUeG1MT1BkUkg2dG9wMTR5V2lrQ29PeHl5WUU0R1ZHV0ZBT1ZWYU5ZU2huUzMxTHVPeTBHa1EwVUpsYVQ5NDl1b0E1NWpyQ0dpdGNXcjJ4TEw3MXhjTnhiWXhwNVVVWUFTWFJnYlZFelZCMko5ZDVuUWVCZ0sxQkp3OFd4ckNG0gHiAUFVX3lxTE9JWUg0MmlReEtJcXpqV0N0MnJiUXdyb3M5ZVJXR3hmckRrVXVBblE3aXQ2RXF0bGFwUEs0LXp4bUNzd2RvY205NjcyV2VoUnpIMDhNcWY5Rm9RN1R0VEtldjBtczBBM3JxaEl5Z0xOdjlGMXBNZklRMGVhanNVVng0U2haYWcyeW13czZOeDBDanhVemQtUXhqSEhwbDZXRmpUM255TkFFSnpLWlRHMFdnT05qV21DU0k2TTZfQnR3b1kxR2ZkV2tnUlNWcXZOZk9kSnlZVC1JNVp0NlhoMEM2aVE?oc=5",
-      "snippet": "PwC Africa reports 3.4% revenue growth to US$546 million as it scales AI deployment; announces leadership update Soko Directory",
-      "published": "2026-11-11T13:20:47+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-14T15:26:46.508444+00:00"
-    },
-    {
-      "id": "9663c8d7db59",
-      "title": "PwC Satic CTO Dr Vinoliah Martin shares why workforce attitude trumps technical skills in AI adoption",
-      "publisher": "CIO South Africa",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ1UxRTVYbGMwWnlaQjUtOFNyb3l4VFJyMVhXWWh0MDV1S1FqZC1SR2FVLVNDTjVXREl0aTNrZEpsd1NUQkV6OVczOGtwT19wZXM1RzZSeXhZRVYzZFpnSm9YeXdxeHVWVG1rVXFqU1hlSGxKQkRZUXZDUUVaaGVacU9CV0xJTkVHYzJlV1dpell4RE1VcGx1a1hpMHlFbjRiMVo0THF6V1NmTFZmc2o5Q0tmR2dwY2Y3WnhYcEhoRE9KQXMtd2lhN2tLRnc?oc=5",
-      "snippet": "PwC Satic CTO Dr Vinoliah Martin shares why workforce attitude trumps technical skills in AI adoption CIO South Africa",
-      "published": "2026-11-11T10:03:59+00:00",
-      "themes": [
-        "Firm tools",
-        "Skills & careers"
-      ],
-      "first_seen": "2026-11-14T15:26:46.508444+00:00"
-    },
-    {
-      "id": "0f358593df65",
-      "title": "Demystifying AI costs: an accounting perspective",
-      "publisher": "KPMG International",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKLUM2NU50dk8zMzRTVjNXWU5wUDFncl9LeGo0ZTl3LW0tVktuYW5ua1FMX25Ec2JrYW9GaVdhMnRTSWdZaGRkZHpXWXNCRG42ZWdnMC03LTUwSUpGUUdPTWdDSWxCUDBuWWw3a0wwMW5MWVpN?oc=5",
-      "snippet": "Demystifying AI costs: an accounting perspective KPMG International",
-      "published": "2026-11-11T10:01:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-11T15:37:24.939781+00:00"
-    },
-    {
-      "id": "dd41e4e66547",
-      "title": "Supply chain disruption remains standout threat to consumer and retail growth as CEOs sharpen AI execution",
-      "publisher": "KPMG International",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ0RzN3M1bndXZXRxeXRaVzlfVFpXbU9rNWxLWXF3MTVHS3M1dVZWeUpBQlZPY09Xai1TVWNxU3ZRUkt1RjAtX3B0aFBGUlZFemhDMDFaeFQtMVl0YkZzT3A1eUZ5RFFhdzVlZnMzc2tnOXVGUGJxd0tPalJWU294MWl2T2hsbmFRa1U0TmlPaUV0Yjg1MnBCc2JHSzdMMDU4WG5CUWpacVdscF9jblN0X0ZUQ09uRXEzUmdaUThwMDRNSW5VZzlmN1liTmhIQ28?oc=5",
-      "snippet": "Supply chain disruption remains standout threat to consumer and retail growth as CEOs sharpen AI execution KPMG International",
-      "published": "2026-11-11T09:00:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-11T15:37:24.939781+00:00"
-    },
-    {
-      "id": "1c156c2a8206",
-      "title": "AI lifts PwC Africa revenue 3.4pc to Sh70.5bn as firm expands technology investment",
-      "publisher": "Capital FM Africa",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQXy16blJ2bl9PdE13UDJxMTJ5cVVWN1JRSlZpN0dyZEFvWXMzWjVELXdJS2p0RkEzMjZ1WWVjaUVXUjgwQlVpQS1vVkRscjNwa3hqUXQwbVBVenNyRHRwZUJNeWtxcVQ4RW9hekZHLW1qNjJheHVhU3VwZjdEblZEMjExM1RxMGpCa3F2VUxCVWttaXdsNHMtaW1rZFZ3WGcwYlRxRVlodTluNUI2YXc?oc=5",
-      "snippet": "AI lifts PwC Africa revenue 3.4pc to Sh70.5bn as firm expands technology investment Capital FM Africa",
-      "published": "2026-11-11T08:36:26+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-11T15:37:24.939781+00:00"
-    },
-    {
-      "id": "99381d341c11",
-      "title": "KPMG Launches Trusted AI Centre of Excellence in Singapore",
-      "publisher": "Singapore Economic Development Board (EDB)",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZHNIbnZaM29ZOWs1d3ZGSDZoWkxSUDBsa2dnLUZvVHlpdk93NzgyRzRTd0ZmOVJsdWRjUlQzclM0VXZhaTlsMlZiZkRJMDFET3NaeVk0TU16RGUtY2xxTWxpZkZDY1BiV2tFd0w4Wm5lcWpJb01fZUF4YVkxRzFoeEtGWl8xZUtmaE1EdVZoU2c5LVdIQlVpV3ZIR3hJQUVB?oc=5",
-      "snippet": "KPMG Launches Trusted AI Centre of Excellence in Singapore Singapore Economic Development Board (EDB)",
-      "published": "2026-11-11T08:00:00+00:00",
-      "themes": [
-        "Firm tools",
-        "Regulation & standards"
-      ],
-      "first_seen": "2026-11-17T22:44:48.901798+00:00"
-    },
-    {
-      "id": "947f3f3e7fc5",
-      "title": "AI now Ireland\u2019s top cyber concern",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUzdfZnM1azBSSGh1dkZjbU9zbWQ3UWdXSU9lWVJ2U0h2eXRtSFhrOG1LdW1PNXlGUWNkVnNEV2NpZUU3b1RPRlZaQkpXNHJTVHZWZVhUOU1VVklNSzJIOGlpMEhIX3VkWWtja0Y4Tm1iSUs4X2FMbUhzU1hka3NoYQ?oc=5",
-      "snippet": "AI now Ireland\u2019s top cyber concern EY",
-      "published": "2026-11-11T07:52:34+00:00",
-      "themes": [
-        "Firm tools",
-        "Risk & controls"
-      ],
-      "first_seen": "2026-11-12T15:46:43.455638+00:00"
     }
   ]
 }
