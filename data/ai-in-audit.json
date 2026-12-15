@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-14T05:24:06.705891+00:00",
+  "updated": "2026-12-15T11:46:20.094170+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -10,32 +10,323 @@
   ],
   "recap": {
     "written_by": "ai",
-    "quick_take": "Today's news is light on hard detail: a Big Four firm names AI-focused leaders, EY discusses how AI shapes work, and a Korean institute ties AI to audit reform.",
+    "quick_take": "AI agents are spreading across US companies faster than the controls around them, and the Big Four are rethinking how early-career staff learn. Control and governance questions are becoming audit territory.",
     "standouts": [
       {
-        "id": "b7ed44ca0260",
-        "title": "AI won't decide what work becomes. We will",
+        "id": "8947bce1028f",
+        "title": "KPMG finds gaps in autonomous AI controls at US companies",
+        "publisher": "International Accounting Bulletin",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ3ZoRmpKTnBSMk9hMHZOWHFVX2w0aXBZeHFDQnlRdGt3OGtwaGp2NGZ0TVlPT3Vac2J6N2k4TFhrdF9zWXV1Um1MOVIybkFvV2EzU05IN1VrOEg0VU80bzROSWZ3UERqXzBzRHp6cVhwSVdVRWYxZ0pQTnR6RFNDdnZGLU9TRHJERWZKZTM2SHRwZkoxUjhVQnpqUlFjX0ZkZ0lWdjl1X1NLdWlLaEhqOA?oc=5",
+        "why": "KPMG finds control gaps around autonomous AI at US companies, which are the risks you may be asked to test and discuss in interviews."
+      },
+      {
+        "id": "02184a9ad2d7",
+        "title": "Let them fly the plane: How AI simulations can rebuild the early-career talent pipeline",
+        "publisher": "KPMG International",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGdVpkUThTVXU1Q29VbnlsX1ZNdmJtVF9QdUJDS29jNEtQQUF5c1pxYXlNLW1JcVRJMjJ3UmwxaEk4Ujd2bmdBcnZMZThfbGFIUzV0YVRXQjIxWUlLelc2emVhQnBWZTJjMTJRNy00NGlYZ1VHSVE?oc=5",
+        "why": "KPMG argues AI simulations can rebuild the early-career pipeline, a signal of how junior training and first-year work may change."
+      },
+      {
+        "id": "2b30a8b542a3",
+        "title": "How secure AI governance gives organizations room to innovate",
         "publisher": "EY",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRzB2Y2pIdk9aQTY0THpIOTNscklQS2hTYmdNQ0haVG1XU3hpN1dIdldsSXd3SHVyNHl0ZVN1TXViYjl0LUlSSkpMcjB6UVBxNzJZOEVEU2licEh3RDdzYmltSFVyWFBkUDlZTjNUNFlWQmZpRndEOUhnZWw1U2pIZXlSOA?oc=5",
-        "why": "EY's piece on how people, not AI, will decide what work becomes is useful for interview talk about how your role may evolve."
-      },
-      {
-        "id": "f2f7e418addb",
-        "title": "South Korea's Accounting Institute Pushes Three Reforms and Better Audits With AI",
-        "publisher": "\ub9e4\uc77c\uacbd\uc81c",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kbzh6c1JWaEVDV2J4MEh0RkhMSkRmZUcwc2VDVy12eDA5ZXhKdk9Ha3F3T3N0SXZqTEhHQkFrOHJxTENYWG9kc1kxT0VnMHRfZXFSdEpUeEk0dWto?oc=5",
-        "why": "A national accounting institute linking AI to audit quality reforms hints at where regulators and standard-setters may push the profession."
-      },
-      {
-        "id": "36576a9fdd4b",
-        "title": "Deloitte Anjin's New Leadership Expands Expertise in AI, M&A, Global Tax and Cybersecurity",
-        "publisher": "\ub9e4\uc77c\uacbd\uc81c",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uVXZzbmlWaHlNVXZNamg2eU1NYV9RRjB3a2FyNEhVWkZ1eVBhS05TOVR4OVZNMFZWeXVkX1QybHBfWGYtSEU5MzJ1SjN0WGRNRnZBc2tkTXBEaXpE?oc=5",
-        "why": "Deloitte Anjin adding AI and cybersecurity expertise to its leadership shows firms treating AI and tech risk as core audit capabilities."
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZGpKaWZTX0R0LUhNajhyR0NiY082ZTVQU2hNTFRUcjdtT1g0bXNfT0kzdTE2QXRvYUJFSlh2dElVYkw5a0NLa3gtcXhZMmhJRU1TOTA5RDhsVzdCX19kZmR5UXE0RndKNkN6NkF2SHVmOU03djN0dXo0Sm41eDVyMVRzRFpoZ0tDcU5pWEFPNFY2RklBeXdsc1BFdmMxRGFQZWFSVHR1SWI?oc=5",
+        "why": "EY ties secure AI governance to room to innovate, showing the framework language clients and audit teams will use."
       }
     ]
   },
   "stories": [
+    {
+      "id": "8947bce1028f",
+      "title": "KPMG finds gaps in autonomous AI controls at US companies",
+      "publisher": "International Accounting Bulletin",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ3ZoRmpKTnBSMk9hMHZOWHFVX2w0aXBZeHFDQnlRdGt3OGtwaGp2NGZ0TVlPT3Vac2J6N2k4TFhrdF9zWXV1Um1MOVIybkFvV2EzU05IN1VrOEg0VU80bzROSWZ3UERqXzBzRHp6cVhwSVdVRWYxZ0pQTnR6RFNDdnZGLU9TRHJERWZKZTM2SHRwZkoxUjhVQnpqUlFjX0ZkZ0lWdjl1X1NLdWlLaEhqOA?oc=5",
+      "snippet": "KPMG finds gaps in autonomous AI controls at US companies International Accounting Bulletin",
+      "published": "2026-12-15T11:01:15+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "2eecbaeae54d",
+      "title": "Nearly half of US businesses now use AI agents, KPMG finds",
+      "publisher": "Accountancy Today",
+      "seen_in": [
+        "KPMG",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNlkzNjI3QkZCZENHZ2xfRHBsYnlDdHJDMVdvTnhPQnpaSWU0YUo4UUlOTmZ5dGhHQzBWb01RcHZ4VkFYZjAzXzVzR1RLeGVCbzM5Z0tzWmtRVm9ILWh3bHE2enM5WmtaVXZCendOY09DMUxzYldBUzJJcXVWT1JTRW1UX1lxOUs2U2p5Y2hBNFl1MWpVZ0RBX05Hcy1uQk1nMmtIRjV6Zw?oc=5",
+      "snippet": "Nearly half of US businesses now use AI agents, KPMG finds Accountancy Today",
+      "published": "2026-12-15T10:36:36+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "fc71398bde6d",
+      "title": "Agentic AI Blueprint for Insurance",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU2lPMGI4VTdkSUN4YUpfUmVrVDRSZGNveDFidTE5MFJpejNNZ3UxQWUySF9UNUF4aGdzZDl5Y1pWWnlRR2RtMVFWQnFIVUhidFdvZ2JmSlRXd0lCQnJmZTQxYU5JTlU5RXJYajFGV2d0d3ZJSG82aW5DX3NIc1RSMVBOQUpTX3p6TEVrMVdQOFpLU1JHek1NWkhmTVYzb0JsZEIwNGxDY1gyZw?oc=5",
+      "snippet": "Agentic AI Blueprint for Insurance Deloitte",
+      "published": "2026-12-15T08:56:12+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "8bb33680d80c",
+      "title": "AI for Swiss electricity utilities: How to increase net EBIT",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWmc3VkswdS00c0hwWUo3RGwyb0RMcUR3LWJ6N2lxNUJ3X3UzSE0wWXpETHNuZ2tCNElyQ0dvOUJqVWItQkUzVVZFM0tnbkkxZGpVWDFwdWt6NDJ5cVJFUENyZDB5aGppWXU4bEJLTHQwM3EwUlVfOVFjQUF2MnhpSTFzdzdIOUZPT0Q5YTJuLWxZRXA2UzVBV213M3BaRlZXMmdwdGZZZk4xVGNsQVZQdnlXS3psSUFIUnJHUFdPZ3ZuNG5WYjlmZlc2WFFoZ2EzX08ydkVkdS00dVc5MGRiRzJYTGJySVdMV2t6eFZ3bVBTczY2?oc=5",
+      "snippet": "AI for Swiss electricity utilities: How to increase net EBIT Deloitte",
+      "published": "2026-12-15T07:49:00+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "84869e763063",
+      "title": "Giving banking a human voice: Unicaja\u2019s move to conversational AI",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRTRXN0duR0dKRjJwQUJDaDA3MHZvUThjdDdhZkFvazNzN19zSTM4VnJDcjlkNm9KMWdaSFYtMFFyMzBibnVsTWs3blYxTmJDVGZEVHkzdE9fdXo1VFJxcnZET3pXRDNHNkJsRF9PZV9ndVBabDQwbUpyNHZjcllxMmN2eHpOWkRXdEJES0MyYzE0MUU?oc=5",
+      "snippet": "Giving banking a human voice: Unicaja\u2019s move to conversational AI Deloitte",
+      "published": "2026-12-15T07:36:43+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "c1e4ac9c4693",
+      "title": "Deloitte beats out five to win U.S. Air Force Advanced Intelligent Medical Evaluation System (AIMES) support task.",
+      "publisher": "OrangeSlices AI",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWEhxMTVnUGdpblhFNXRVYzNFWldRLXJkVWZsZlRONk5vdWwxaHAzWENZLUQyUGFPd0QyR1lYbU5vX2RNM0ZWU3J3QXRQeUVaTE1uSmpjei1raUFDV1cxalR3cmo3MzhYWnJXV2t4Z1pzV3pFMm5SS3Bzcnk3elRpeDFjNXhqNzFfekJPcDZKNWJqc2JIbGE2QkY5Y2dWaU0yVDBzajhHQm8tVktBVzhPVm1DaHctNlpGcmlTUVEySVdjYjRqazdQQTM2Wnh2TUlE?oc=5",
+      "snippet": "Deloitte beats out five to win U.S. Air Force Advanced Intelligent Medical Evaluation System (AIMES) support task. OrangeSlices AI",
+      "published": "2026-12-15T04:00:10+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "c644556e6dab",
+      "title": "How AI is transforming SaaS: A CIO guide",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVTdtbUdOcXB0akdRbVNRTjBuUmpUTXZZTG1ta1czc1k4dXZQTHlKZlRsbERXbDA4TndyV1JLQURnamhMSzgxUmw3NkY3MmJBVzdXWGI2ZXAyeUNVMG12T3VJTE5HNDYwNDdYZk5Ub2NBRm12M1BueXB1UmFod01QVDlhUGxiNGRLSXFPLVZVSXh1eXdoN19kTVdLSHc5aURXam1R?oc=5",
+      "snippet": "How AI is transforming SaaS: A CIO guide EY",
+      "published": "2026-12-15T03:52:31+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "fa3868124988",
+      "title": "From Strategy to Alignment: Building a CAS Plan Your Whole Team Owns in the Age of AI",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXc3ZlFjb0N5TjVnV3c5VXk0TVhZWEpiSk8tcmhTU2dxOWZsYld1bEJvLUo2ZVFzZG1ScnZPLXdVZnJQcUoyZ05HSjhWSG1DVVdqYkxBOVIzeS01YkpHRU9iN1FXVmIxb0M3Sy1oczJDNzV4UE03UVEtYjRJQUo1cW54V29PQUtsX016a05hS2VxQTdKTXZRNDZuRmp1UmxSeTgxcmVzWk5uY1FXRThGT3Y4aWJyeWdPaTY2UW52MGF3bXI3aUhpUGZjTUxhbXVNWkI5aA?oc=5",
+      "snippet": "From Strategy to Alignment: Building a CAS Plan Your Whole Team Owns in the Age of AI CPA Practice Advisor",
+      "published": "2026-12-15T00:24:36+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "06558819ba13",
+      "title": "Middle East AI Infrastructure Advantage 2026",
+      "publisher": "PwC",
+      "seen_in": [
+        "PwC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSXktX3BFNnNpMXdiY24wcGZLZEV5TUN0UzN2d0J0U01JUnptaHk0VE9lY0pfOHFMRUlqcmVFdGwzQU9qSF9yUXJFQW5MX25DNlhtQVYxdWpFVXJjNndsTTBxcnhYMDhCOEx0MW84cVBXelpBZ2tyNW1wcVp4WFNWMkVwN2tqeXhzelBBOFFGZU5mZmtSOV9OeHZUSmkyZw?oc=5",
+      "snippet": "Middle East AI Infrastructure Advantage 2026 PwC",
+      "published": "2026-12-14T23:43:04+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "ea002009f167",
+      "title": "Five lessons from Forward Deployed Engineering on building AI agents that last",
+      "publisher": "PwC",
+      "seen_in": [
+        "PwC"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa18zRm5aZlBDeUxaZlBmeWlSb25Yemc3OTJKd2hVR0taelk4Z2s5QlNGUDB4eU5tMUJCUXVXU1B5MmZ5bkxYbUZOQk5BRWM5bHFWdVFVeHNzbXU1ckZ3T1NkVlExZndMWXpVWUkzaURzMXBrWUZYZDlicXdBMXFRVHpkS0NscG1WR2JXYm5zV2JBWTFUQ29pM1EyNVBOOENyOFl5X1R3dk1iZGJIaU9ZZw?oc=5",
+      "snippet": "Five lessons from Forward Deployed Engineering on building AI agents that last PwC",
+      "published": "2026-12-14T23:41:43+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "1a95808a6727",
+      "title": "Powering progress: Building an AI-ready data centre blueprint",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ0tkM2dVSWFHVmZuSE9pamp4YXZLUTJrN09lYVhESnQySG1FbE1KRXM1eURpNFlseFBMNDhRUlJLMy1ycV9LdlZ4UHhkRTFib2ptOHNjU2w5aTczYmZ2clBIUktxZDRTY24tYmdjWDk2a1FEUEZ3cU5uUmpsUURibUQ0YW5vaUNDUWxWc3ZQRjFOUjZyYnlMWDc4bFBsQjRzaUVCa3RaMlcyaUNxdGJXaWhFRi1WRFpmYVhDUGM3SXhsYlA2c3VOUGY1bw?oc=5",
+      "snippet": "Powering progress: Building an AI-ready data centre blueprint Deloitte",
+      "published": "2026-12-14T23:11:47+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "d05c63bf9ec3",
+      "title": "Elevance Names O'Donnell Accounting Chief as Firms Adopt AI",
+      "publisher": "cwibc.co.id",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WNVVJTm1KblkzNHNHNGYyWGp6TjBxYXRrVUxOSVVET0Z5YmZxQllpUE9pMUZyNGdXMHNmZVpsemdUcFRoWG1VcnlqbHh6elotbktRdDhMbGtrY2VkWGZKaU0tcW1RXzQ?oc=5",
+      "snippet": "Elevance Names O'Donnell Accounting Chief as Firms Adopt AI cwibc.co.id",
+      "published": "2026-12-14T21:59:00+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "da1c64bf335d",
+      "title": "KPMG Survey: Fewer Than Half of Public Companies Using AI Agents Have Tested Whether They Can Stop Them",
+      "publisher": "kpmg.com",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQODN6MjV1T3dJZEctaUNfWmVqQ1k3UTJkN3hJR0RvcGcyTFRDZzNaOFBLc3hDSGVabXhCZFZFSlA5V2tHb3JBdjhfQXRlSTRoblI4djNkZFFNWDhoREVlN0RGVFAzVUZyWk5yblBwLWpzLS0wb3h4YmMxZVlTTEEzY01sTExqT2xJME9KRmdSb1VPN2Y4MW1MaFc5YS12MWRUNmhMOGgweTItZ2dMTW9HeVBZbW5IRWxzOGg4QUFsbGFLX1R4OFlfaw?oc=5",
+      "snippet": "KPMG Survey: Fewer Than Half of Public Companies Using AI Agents Have Tested Whether They Can Stop Them kpmg.com",
+      "published": "2026-12-14T21:01:49+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "3bdeb12227d5",
+      "title": "The AI Handcuff\u2014An Emerging Talent and Governance Issue for Organizations",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLWFicmRIMUgxdVNuTmFzT0I4TGFxdkRVZFg5VU1XZlAzRGZRamdjUk1DdzhXZktFQk9YTVVaZy1td3MxVm1rVDAyamZxVF9MTWN4SFRDQlkyOE8zZ2hjUG9MZjNCYVI5R0xRMVpINU1VNHRBNkduaUxKeGpSeU9DUUlRd1VidU91SHFHQWFxYkVrQTQ0MHQ1enh2NHY2V0pkdEpMdWxhQlZPeVZuZlZYTjZQODBFNmVPdENmdC1fY3lRZHVtYWc?oc=5",
+      "snippet": "The AI Handcuff\u2014An Emerging Talent and Governance Issue for Organizations CPA Practice Advisor",
+      "published": "2026-12-14T17:28:08+00:00",
+      "themes": [
+        "Risk & controls",
+        "Skills & careers"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "b27e8e03d451",
+      "title": "Secure AI adoption: Keeping control of your data",
+      "publisher": "kpmg.com",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZmlNSzQ4Ty1NMmVZcHdTcEpUR29LMjBBOTNMQ25tU0V5M29BLXRTN3RvN1hwV1NwbUNqZjZTVGJ0aWZjeDZPNGNYRWNHdjdHZ3FsdzNycE5JUm1ycHlXLXFESGFuRHZRdDl6TUVZM1dGTGxKd1J5OTBRRGR5YXlZeHJhdXVCaGU3Wmw5QTBENmd4d1JiUTIzVThkX2hJdnBsVjI5aQ?oc=5",
+      "snippet": "Secure AI adoption: Keeping control of your data kpmg.com",
+      "published": "2026-12-14T15:59:03+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "2b30a8b542a3",
+      "title": "How secure AI governance gives organizations room to innovate",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZGpKaWZTX0R0LUhNajhyR0NiY082ZTVQU2hNTFRUcjdtT1g0bXNfT0kzdTE2QXRvYUJFSlh2dElVYkw5a0NLa3gtcXhZMmhJRU1TOTA5RDhsVzdCX19kZmR5UXE0RndKNkN6NkF2SHVmOU03djN0dXo0Sm41eDVyMVRzRFpoZ0tDcU5pWEFPNFY2RklBeXdsc1BFdmMxRGFQZWFSVHR1SWI?oc=5",
+      "snippet": "How secure AI governance gives organizations room to innovate EY",
+      "published": "2026-12-14T14:16:43+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "02184a9ad2d7",
+      "title": "Let them fly the plane: How AI simulations can rebuild the early-career talent pipeline",
+      "publisher": "KPMG International",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGdVpkUThTVXU1Q29VbnlsX1ZNdmJtVF9QdUJDS29jNEtQQUF5c1pxYXlNLW1JcVRJMjJ3UmwxaEk4Ujd2bmdBcnZMZThfbGFIUzV0YVRXQjIxWUlLelc2emVhQnBWZTJjMTJRNy00NGlYZ1VHSVE?oc=5",
+      "snippet": "Let them fly the plane: How AI simulations can rebuild the early-career talent pipeline KPMG International",
+      "published": "2026-12-14T12:52:37+00:00",
+      "themes": [
+        "Firm tools",
+        "Skills & careers"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "ccf2bba89b3a",
+      "title": "More than half of NHS workers have used GenAI at work, Deloitte research finds",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORGZIYTA2TU8wbWZsXzVuemV1MW5aRlRiRHNpeGxzN2ZueHhUWnExV1cxbVlkbTI5WWROeTlxZ0loY0ZYOXlUMGItaEVMY05xOU55QlZJNDRaT0d2OWZ3VFZUUmNsSFItMS1sbnVfS2IwQUh5TUJJMHpCSDVIU281MlZ5WVB1eS1nVUVwTHNfV2JkVjdTUE9od2RZUnVJQUIyWUZiS25NMFFmQkp2eDFPa3pHSDFkRjZmLUFqbm5ndFdBMXVRb0M2dHRR?oc=5",
+      "snippet": "More than half of NHS workers have used GenAI at work, Deloitte research finds Deloitte",
+      "published": "2026-12-14T06:41:09+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "501e1a65944e",
+      "title": "AI Threatens Traditional Code Audit Business as Hylo Suffers $9.86M Attack",
+      "publisher": "KuCoin",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUmhfSndZUDI2MUJBeG0tbTdCZHQyNXpHeFc5WU96NzNQSHRpTGJLbVdpcHBJRDlNQUFDSmpDWFVRaVVuNmRUdHJvRGVLX19zZ2pibmNpUlZEYmJ6dU9nRnVuNWVGcmdMcUR3UVNvcGpYZm1LTXFvampEX3d3dzhOTHl2NWQwZmJpV3gtSFZ1SHlLc3RMcVBRS0lVbXRSQVRZUl9HQ1V6S2ZUblE?oc=5",
+      "snippet": "AI Threatens Traditional Code Audit Business as Hylo Suffers $9.86M Attack KuCoin",
+      "published": "2026-12-14T06:07:26+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
     {
       "id": "36576a9fdd4b",
       "title": "Deloitte Anjin's New Leadership Expands Expertise in AI, M&A, Global Tax and Cybersecurity",
@@ -239,6 +530,21 @@
         "Risk & controls"
       ],
       "first_seen": "2026-12-12T07:20:36.562617+00:00"
+    },
+    {
+      "id": "51d2173c4b3a",
+      "title": "Scaling AI personalization with small language models",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdTdWZE1rbXVzNllFVWhTUHhPOXZ2eURmNmNIWVBoWngzTVJvWXVXTktQTWstanEyeU5jb2daWXMtYkswak42R2dRTVk3aExlbHZaZmFITmxya1dzeDRIS1FPWUhVUjlBNmctZGthN2tic2E3MklTVnN0aUZoNzdYWndMby1QaERzdWJ0TFR6X1pQSkkzNG9OdHF5RERzeGNuNE9UU2hhU3JnR3hBd040WjJjSUhtR1FuWVJN?oc=5",
+      "snippet": "Scaling AI personalization with small language models EY",
+      "published": "2026-12-11T11:32:45+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
     },
     {
       "id": "93ff4edd92ae",
@@ -967,6 +1273,21 @@
       "first_seen": "2026-12-09T01:05:39.218886+00:00"
     },
     {
+      "id": "515d8c4faffc",
+      "title": "European CFOs are increasingly interested in adopting artificial intelligence \u2013 Deloitte study",
+      "publisher": "Business Review",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQncxRktMa011dFBOQzhYM0djSGxWYWpSbHZ5d0lmUnM2dW0yMDg2TTNnSm1HbDNROEViQjNQSGVmelVheFFQWG0xU0dYUW8wOC1DalhyWWk1SDlYS1o1OEgwdmxyZUNkTTRPRk9PWFNWbXBwdTB4bTBfSWg3MzFid2cwS0F0SWx6TllvajVyY2xMZEdBZ0hVQXRsZDVpbWdJVUNaV25XQlVDbTFNeVJkdVBEZXpKVzNiSFRRTkNKRnhMcW5yUHZnYkEyOE9GQk0?oc=5",
+      "snippet": "European CFOs are increasingly interested in adopting artificial intelligence \u2013 Deloitte study Business Review",
+      "published": "2026-12-08T20:09:02+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
       "id": "f278cc4c70f1",
       "title": "Byron Opens AI 1040 Preparation to CPA Firms Before Tax Season",
       "publisher": "CPA Practice Advisor",
@@ -1072,6 +1393,22 @@
         "Risk & controls"
       ],
       "first_seen": "2026-12-09T01:05:39.218886+00:00"
+    },
+    {
+      "id": "9804a1bba041",
+      "title": "Fieldguide Brings a New Experience to SOX Control Testing and Extends Agentic AI to Tax Engagements",
+      "publisher": "Business Wire",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUlZZUXA0TDdMdkJ0ZEJmcHQyVndraGJTbWVpZmU4YTU5Wnp5SWdINEdTTzNYTVVxeDM5MTF5R1pSdTJQaWJqN2RpTVlkR3lvSjRxTVpuNVlmM1ppNW5WWVl5RFpValhyQkc3R2RualVybC1tMWRoMzJHeGxoUElFTGVfT2EwV2VDQXUtd2l0N2FOQ281WlF6UlpCVTA4ZHF4ZVJLOTVaOHQtajNIZk9RSlRlZ1htVzZWZ3EzWDQya2FKeVNoc2RqNXE1VkVSV0FDaXdjdHBWZERseG5TQWh0QmxncHgycExLM1cxNw?oc=5",
+      "snippet": "Fieldguide Brings a New Experience to SOX Control Testing and Extends Agentic AI to Tax Engagements Business Wire",
+      "published": "2026-12-08T13:00:00+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-15T11:46:20.094170+00:00"
     },
     {
       "id": "86e084c2ea36",
@@ -6601,21 +6938,6 @@
         "Other"
       ],
       "first_seen": "2026-11-16T16:30:35.201579+00:00"
-    },
-    {
-      "id": "e7dddb6e7c96",
-      "title": "The Future of Tax: Finance, Digitalisation and Artificial Intelligence",
-      "publisher": "kpmg.com",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU1pscEcwMlZtVklOaGdPYnZJM2NrdTE0VUtTa24tQVVLa05pMHdtUWFTSjFLU3JsaFR4eWs4WUxjdEhRNGhNMUF2T3RJOVlLVmxxRzM4aHlYSlNRTTNlLWh4aEJ4UlF0ZnNKbEFEV05hNGdtZUpZVVN0V1ZQQUxkVV9XeEtUQXJLcjZURjA2R2U3MjRGbklidUVJSndsSVpqamVKZVpyazZLRTd6RW56MzVUcHlLbXF1TEVJX3VudnV3SElKRHBVdVk4a2hjWEIxT2dBRzg0OA?oc=5",
-      "snippet": "The Future of Tax: Finance, Digitalisation and Artificial Intelligence kpmg.com",
-      "published": "2026-11-14T16:18:40+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-15T15:27:56.622753+00:00"
     }
   ]
 }
