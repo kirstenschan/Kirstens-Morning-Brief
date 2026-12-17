@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-16T22:27:13.216651+00:00",
+  "updated": "2026-12-17T19:28:58.593204+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -10,32 +10,261 @@
   ],
   "recap": {
     "written_by": "ai",
-    "quick_take": "Agentic AI is moving into mid-tier assurance work, while industry and government voices push for trust and AI-readiness in audit. Much of the rest today is vendor and alliance news.",
+    "quick_take": "Today's headlines point to AI governance moving into formal audit and assurance, while firms debate whether AI means faster staff or more staff. Details are thin, so treat most as signals.",
     "standouts": [
       {
-        "id": "e123d464260b",
-        "title": "SNZweig Selects Fieldguide to Expand Capacity in Its Assurance Practice with Agentic AI",
-        "publisher": "Business Wire",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcUhvV29PNlJ0ZlRsMlo3THlGSkRTWHh2OGwwSUM0SVh0NUFLcGJhWDAwWERVRmU0aFFyQldpZ2ZKQWdUVkEwcHZsTnVnR1dSbVJWUFV6S003dkh5RkVKRjlTbl9ONTZQbndwZXVzRFdINkxvWlRhQ1J3bzgwM0MydXU2Vk15V3YxZkZfaUZORXN3bUJ3S0VwQjBieWdMVWV4RTQyWTQ2dGdLS3pRZm5RY2FUd25fNi1nZ1RadUI5WHoybTg4RkhIZlN5R2VIenMxbFRzMDJDZndvRzFY?oc=5",
-        "why": "A firm is adopting agentic AI (Fieldguide) to expand assurance capacity, which hints at how staff-level audit work may change."
+        "id": "85c68e50a487",
+        "title": "SOC 2 draft brings AI governance into enterprise security audits",
+        "publisher": "AI News",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORVZYM1NKSWZzNi1IMW9FdW0yNWtEU1dqc2NKS1QtdlYzbDRpRWh4M3ZWZHo0ckg3NkQ5SVRIYUV5bHZ6Rm1rRW9tanR5bGpLb3FvSHk2UFlSMnFmOXZ6eWxoZFlVY09hOWMyS3dnUl9BVFdUQ19aTE1oY2JSZGllUmt0X3ktc0J6RFJaeFF6NG43V3hJY2c?oc=5",
+        "why": "A SOC 2 draft adds AI governance to security audits, signaling new assurance work and controls knowledge worth learning early."
       },
       {
-        "id": "7854527163f3",
-        "title": "Audit Technology Leader Oath Verified and Six Other Companies Form Coalition to Build Trust in AI for Finance",
-        "publisher": "StreetInsider",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRDlvWG9OTmpCUThJZmZucnRJUFY1aEdzcWtMbUJQT3dlZnNhNE54QWQyVkhLSU0xYnk2R0trZnVEbWRuaGF1dEdmWEEtQlN3T3VsMlRIeDVpUl9BZjI2S09jamhQZ0pEQ3l1OTZHOE9lNGw5SGVlRS14RGVQZy1meGI2NDQtR1p6NFl3S0kxaWZDOU5UcUdHMllVYmxQZ0w3UEliOVRFRml0cTZwaTQ4NzhCQkdBWUR0bng3T0ptU3pwMldsM2M2bmlfOEhnQm1tX0VyM05zX0JyWmxpSEc3aDZfb0loTTBSSlJudjMwdmthcHFGMXlr?oc=5",
-        "why": "Oath Verified and six other companies formed a coalition on trust in AI for finance, a theme tied to controls and assurance over AI."
+        "id": "33ad5084b903",
+        "title": "Faster hands or more hands? What AI really changes for accounting firms",
+        "publisher": "CPA Practice Advisor",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVlFGd3hBZEY3TVJkM2xzU2FpSzRyem9SanRLMWJZMlNKdGxMYzM1dnBISWxOcnkwQ0VraVJDX1VkTGxtQXM2UkNsUWNWNDlwOTlmR1I1R0l3eUhoblI4M3ZhSUtzOGdCUnRld0tHa3UtdVBURElOcndJRkhXdFU5NldvNC16MGlnVFJIT2FxS3AzbElwbkhzMndLdi1qcVZzTERfVHZRNUx5SVYwQkpGWHp1dVZieWo2VVNVTWZtVEJqdw?oc=5",
+        "why": "Asks whether AI makes accountants faster or adds capacity, which bears on junior roles and a good interview talking point."
       },
       {
-        "id": "6c8c18e11a01",
-        "title": "AI-Readiness Crucial To Catch Book Manipulation Early: FM Sitharaman Pitches Global Scale For India's Auditors",
-        "publisher": "NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOR3F6SXlGbVJlZTE4QTBFSWZoVk5hYk1YdDhnRDFBYUtzV3pVR1JjLU1BcGppaDR3YlJoZDVmYXpaLTNLMXRqMHh1b3pNVF8tVDVrZ2MwTkxaclZycUJHbzdCN2FmR0EtekdCN3dhY3FnT215MEstcmc3UXF6REt1NGtpd1VJdTZDOWlpTWtuV3M4NXFwek9mdTE5YWdXVFUtR0duajBhME56Y0Nha25kUGVBVzdyWFpaa0YxZTRBbDBINHVsaGV4dGxqRXJRWUp3SXpsU2RFQWVvcjYtMmtmaWV4ekQ1TW9oa0VPeFF3TzB0M1BaQTEwMjlNWG1Zd9IBhgJBVV95cUxNb2N5bFpIQ29MNHJsYnlmcWpQSl9iZ0dDY1RCVkx4dXBKTDF5QWtBcnNhd2FJcFZzX0FFRnBFUU1EOHZLb2dLa1RYZFpmUXM2bzJRLW9iV3ZVV1ZvWkU3QnBubk5WVS1vYjFLRDBoei04S28yaFBSUEN4T2hITDBpNDRWdURMRDRUZURJZ0d1Q1djdnFSQkVBMVRQaDRTNzJtZUkwWkFqYjduZmhqc2lYYlJWSjA4ZEZIZjl3OXBKaGMzSDV4cFlxZkdCZHEtMVAzSzR0R3ZQZ3VzTGtpVm5PVXcwdEtYVXRqOWdmZXR5RXVvQUdROGgyRC1ReExrY1VCSUJZbXV3?oc=5",
-        "why": "India's finance minister says auditors need AI-readiness to catch book manipulation early, a sign of rising expectations for auditors."
+        "id": "d3afff8500a4",
+        "title": "EY announces alliance with Workiva to help CFOs accelerate AI transformation with trust and control",
+        "publisher": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeTYyWGZtQ2lmclhyamF1M2VmdWwyQW5LSDVlay12bVhNeFBjQlU1b2lfYXo3eE5wSW1pUk5XMUFLN0pfRE0ydVFBYlktcWNKLW1rVEpkVXIwRTRHd1ZyWnRuQ0U2VlNzbGQxU0dCZC1TbTUzNllNV2tjSzlaMTR1ZzlNMGFmWXh4VV9xS1o2WGxDY2QzVWQ1VzJ2RWwzcXlGOW04MlN4T09DZUpkRE9PdEtZeTVCNndLRG5UTjBzTEhSdWlyS29sUFRqbGpPb0JLMVhMZEtrMDNGWVFreTRocHFRejR0R3VLM0dVTlNTMTBTdw?oc=5",
+        "why": "EY's Workiva alliance pitches AI with trust and control, showing how a Big Four firm frames AI tooling and governance."
       }
     ]
   },
   "stories": [
+    {
+      "id": "ccf4f82248b9",
+      "title": "Audit Firms Expand Financial and AI Reporting Standards",
+      "publisher": "Demokratis.co.id",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rX1AxaUc4MDBxUmwxY1hWQ1NrRnpNdzRPNEg5X25McW9Pc0xMZ1NLVkJ2V1Q2WHg4UlJhTUFFWUotbV9yTldpYzlIMU1lM01UQW0tRzhUVjVDc3JrMi1lTDBmek9KY2lLUTFUdjJZbGIwWnp5?oc=5",
+      "snippet": "Audit Firms Expand Financial and AI Reporting Standards Demokratis.co.id",
+      "published": "2026-12-17T19:01:00+00:00",
+      "themes": [
+        "Regulation & standards"
+      ],
+      "first_seen": "2026-12-17T19:28:58.593204+00:00"
+    },
+    {
+      "id": "cb006fafa599",
+      "title": "Audit Firms Expand Governance and AI Capabilities",
+      "publisher": "cwibc.co.id",
+      "seen_in": [
+        "PCAOB",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lcG9PNVJ2bzVGMHIzcEd1enM4WU9Yc1RfamI1VTBYb2NjU2p6YjY4SVZzV1k5ZkR4YzZQek9LY1puZUdhdF9iT1owUHlfYnFsX3hiU2RIbVV0MVR3R2NFVjd3?oc=5",
+      "snippet": "Audit Firms Expand Governance and AI Capabilities cwibc.co.id",
+      "published": "2026-12-17T18:50:00+00:00",
+      "themes": [
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-17T19:28:58.593204+00:00"
+    },
+    {
+      "id": "33ad5084b903",
+      "title": "Faster hands or more hands? What AI really changes for accounting firms",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVlFGd3hBZEY3TVJkM2xzU2FpSzRyem9SanRLMWJZMlNKdGxMYzM1dnBISWxOcnkwQ0VraVJDX1VkTGxtQXM2UkNsUWNWNDlwOTlmR1I1R0l3eUhoblI4M3ZhSUtzOGdCUnRld0tHa3UtdVBURElOcndJRkhXdFU5NldvNC16MGlnVFJIT2FxS3AzbElwbkhzMndLdi1qcVZzTERfVHZRNUx5SVYwQkpGWHp1dVZieWo2VVNVTWZtVEJqdw?oc=5",
+      "snippet": "Faster hands or more hands? What AI really changes for accounting firms CPA Practice Advisor",
+      "published": "2026-12-17T18:27:08+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-17T19:28:58.593204+00:00"
+    },
+    {
+      "id": "88efc401020c",
+      "title": "Tax Season AI Should Show Its Work Before It Touches a Return",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVFJNUl96cWdtWEduUFpyV09QeUhIek42RXJqdDNOYTFuM0JDMXliMmJzN1dNYUJvQkE3U1NCdFl6b0ZXS0lZWmpra1hrVTJ2RmQxNHZnYUN6RTVDZ3B0WGZ3MVAyb1oxSGtWOG8ydFA1dk9JWFhYZ3NJWFpBdWhubEdvNENOZmRFTmgycjVIUmt5NkJRdlZVSU01RDBEX0ZiSmtiUmJoaXdkelFyVmp5ZEVmMVc3dw?oc=5",
+      "snippet": "Tax Season AI Should Show Its Work Before It Touches a Return CPA Practice Advisor",
+      "published": "2026-12-17T18:11:31+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-17T19:28:58.593204+00:00"
+    },
+    {
+      "id": "adf46fd82e26",
+      "title": "Taxbit Demonstrates Real-World Enterprise AI Adoption With Amazon Web Services",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVFhxbDNUQkk4YTg5OHlQWFctd3lzbkdlRDhNWl9HR29EcHFwZVdTLXczY3Awb0NqVFU2b0VjUWRSb1pRbHRMZXhUcFBxMkFhY0JKX2dkeVdWenZRS2Qzb09wNFBxSkRpWVBCQVhsc3ZMVUhjZXFXbElYRWU4T3BET2hQM0tYREJQVDNIRzM1czEtQzVuU3dFanlxejk0UTZkZ0NIaC1GcExPM1drdG90S2Myd2xIbXg2MkFldk1TdGFDOEhKNldhaWMyOFA?oc=5",
+      "snippet": "Taxbit Demonstrates Real-World Enterprise AI Adoption With Amazon Web Services CPA Practice Advisor",
+      "published": "2026-12-17T18:06:32+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-17T19:28:58.593204+00:00"
+    },
+    {
+      "id": "2d29d108fd17",
+      "title": "AI and data centres: What industrial companies should be planning now",
+      "publisher": "kpmg.com",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTlZ0bnd0U3ZVUXhVeGlYVDBYek1CejItampvaVZXNlNDalRGd2w1MkQ4WDN5NjNETURwV3N4Smtsbm5mRHFFUkRCdDl4eFI1NE5Sck9nSzZ3UVZPcXM1YUhDWXlTX21OazBTSnZkTHVWVVFXR3dvQjlscV9sWjRVU25BYWdFYzlna1phSDJYNmlwekM1NHdlZDZYdGJUcXNuSF9fcHpYbkhCa3VvanQ5YVJaN2ltTXRhd1FCcnBpLW9MVkV1VjQzTDZtWXVMX0p1THc?oc=5",
+      "snippet": "AI and data centres: What industrial companies should be planning now kpmg.com",
+      "published": "2026-12-17T14:37:00+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-17T19:28:58.593204+00:00"
+    },
+    {
+      "id": "d3afff8500a4",
+      "title": "EY announces alliance with Workiva to help CFOs accelerate AI transformation with trust and control",
+      "publisher": "TradingView",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeTYyWGZtQ2lmclhyamF1M2VmdWwyQW5LSDVlay12bVhNeFBjQlU1b2lfYXo3eE5wSW1pUk5XMUFLN0pfRE0ydVFBYlktcWNKLW1rVEpkVXIwRTRHd1ZyWnRuQ0U2VlNzbGQxU0dCZC1TbTUzNllNV2tjSzlaMTR1ZzlNMGFmWXh4VV9xS1o2WGxDY2QzVWQ1VzJ2RWwzcXlGOW04MlN4T09DZUpkRE9PdEtZeTVCNndLRG5UTjBzTEhSdWlyS29sUFRqbGpPb0JLMVhMZEtrMDNGWVFreTRocHFRejR0R3VLM0dVTlNTMTBTdw?oc=5",
+      "snippet": "EY announces alliance with Workiva to help CFOs accelerate AI transformation with trust and control TradingView",
+      "published": "2026-12-17T14:00:00+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-17T19:28:58.593204+00:00"
+    },
+    {
+      "id": "5ef2923af4e4",
+      "title": "KPMG: AI Security Matters When 89% of CEOs Fear Cyber Risk",
+      "publisher": "AI Magazine",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUm4tN0JpTGd0eHJDdFU0YW1NUTV1NTdkRUFVR1BVVEZCeVQ2cXA4V2dacnZsem9jdzBOemxzTFlhRkRTWk9Gbkl3anp3T0phVUNtR2gwamdrSkpJaXd1OG8tNVJJNGpTQmdhVTExeUN4LS1lMU9tSWdjUmtWVHo5VTM2Ykhrcjl2Q3ZVZVBjZTZpQjFEdDRuYzVzbnNfWWJ4R1YwVTltUWVvTzl5ZlUwTVZPbmljQQ?oc=5",
+      "snippet": "KPMG: AI Security Matters When 89% of CEOs Fear Cyber Risk AI Magazine",
+      "published": "2026-12-17T11:38:20+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-17T19:28:58.593204+00:00"
+    },
+    {
+      "id": "46ba431f81c2",
+      "title": "Nirmala Sitharaman Urges Indian Accounting Firms To Expand Globally, Invest In AI",
+      "publisher": "Free Press Journal",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMGkyMUhWeWE2RmF3NHFiOEFGVFJ3Zmpncm5qYkxjNjBnSXdpaFlZMFlGT21ISl82XzRFMktLUzN4VUNCZms0ODJpT0tldFVCWGxjeFN1Wm1ZZzRYRENPd0E0S2FibmJyNlk0MndlaXRqYWRacUZpTzRvR2hVUEVYU21ZOHByRFpqY203ampnNTg2N1hHQkdINEZVV3F5aF9VYlJmVVFXRkpGUFVqMnl5T0FsVUhQelJDelkxWl9R0gHDAUFVX3lxTE53NmNFNnZiOUdRZDBaWnl6X0ptX0s1ZUlCd3hsNXRqMTNUdmhZdzBtRWRTRFMtWGh3UkVta2ktUllGVk03bGNTR2tuSnBkVWJiN1dCSjNBWFRuSHNDUl9XbndmQnB5NllPM1V1WHFicl9RcVY4RWdRZm9TQ0E2NlRoTDlwOUNRakZLQWFuTWFheUlMWTdOcU9vbDRhUHg5Q00wSWZ4bHZ0QVJwb2g5WEhjNWNQZTgtQ2ttcTd3S1JhRkdKQQ?oc=5",
+      "snippet": "Nirmala Sitharaman Urges Indian Accounting Firms To Expand Globally, Invest In AI Free Press Journal",
+      "published": "2026-12-17T11:09:21+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-17T19:28:58.593204+00:00"
+    },
+    {
+      "id": "85c68e50a487",
+      "title": "SOC 2 draft brings AI governance into enterprise security audits",
+      "publisher": "AI News",
+      "seen_in": [
+        "AICPA"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORVZYM1NKSWZzNi1IMW9FdW0yNWtEU1dqc2NKS1QtdlYzbDRpRWh4M3ZWZHo0ckg3NkQ5SVRIYUV5bHZ6Rm1rRW9tanR5bGpLb3FvSHk2UFlSMnFmOXZ6eWxoZFlVY09hOWMyS3dnUl9BVFdUQ19aTE1oY2JSZGllUmt0X3ktc0J6RFJaeFF6NG43V3hJY2c?oc=5",
+      "snippet": "SOC 2 draft brings AI governance into enterprise security audits AI News",
+      "published": "2026-12-17T09:11:11+00:00",
+      "themes": [
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-17T19:28:58.593204+00:00"
+    },
+    {
+      "id": "c0dc24610aa2",
+      "title": "Scaling with confidence: enterprise AI strategy for financial services",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMjhyUVpSMDZvU2gwenNVTmUzU3B1LTZ1T2VJY3ZXZTlPR1NzTWswRnNjOXJaX01VSWJiRU9sck5xTUZKRUNEWm5QMDF5TS1RYV9Hd1cyOVQyeTAxQU5JY3JNRllPUjNueWxXQkJlZGdYZ0xCeE9IVEczSzdQMEt3cHpENzNwZGw5Q252Sk9WU3VrM2RtaUszejBVUlJhSFBCaFZyS0Vn?oc=5",
+      "snippet": "Scaling with confidence: enterprise AI strategy for financial services EY",
+      "published": "2026-12-17T08:56:40+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-17T19:28:58.593204+00:00"
+    },
+    {
+      "id": "0ee9c68ec59f",
+      "title": "Rewriting the Ledger: Adapting Accounting Practices in the Era of Agentic Software Development",
+      "publisher": "kpmg.com",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTTA0c05SOE16YjhYd1J2a0QxOFVVLTlXMzB0VF9vd09MQnN1dGVUVTFjVm5SVkRJbUNaTGxZRTFIZmU3VEtLWTJUSER6a0Z5c0xLRXBuNTJGNlNmb0tCV3Qzcl9aVmtpQVN2ZTM0NGtSRkdSQW83b183dnZpYzJoMUVqa0V2MjlzQXlYZDA3OFM?oc=5",
+      "snippet": "Rewriting the Ledger: Adapting Accounting Practices in the Era of Agentic Software Development kpmg.com",
+      "published": "2026-12-17T05:24:15+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-17T19:28:58.593204+00:00"
+    },
+    {
+      "id": "a242a7a64a5e",
+      "title": "AI and consumer health in Ireland",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wSm9sV3V3WjNlYUh3M3I4eEtNNUdyOWpraHc5dkczektHejFjVk5NTnFpN2t3Ym52d3Q0ZWFaRm45RFFiT1R0a05GbzFaSFZZUExJZjJkcVVVN3VsVkdxY3puZFV5ZzljMllHWkRjMWlZWjZaTTNOS21COWR2TUk?oc=5",
+      "snippet": "AI and consumer health in Ireland EY",
+      "published": "2026-12-17T04:36:02+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-17T19:28:58.593204+00:00"
+    },
+    {
+      "id": "94110919374c",
+      "title": "Five 2027 Prediction Every Accounting Firm Should Plan For as AI Reshapes Compliance in Financial Services",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVmdvTURhbnNQZHdHYk0yREJ4eGxET0ZqYk1VRVdDU2ZZZFZ6YUJRMVM5Q1VnMnRfQWE3ZTlRakdxcWZQZG9vN0hvMElURWF6ZEtVT1M2bXpxOGt1QXFzamZyb1VuQ0NHSDRBSi1JS0ZqMUluQTc2MnpvbjVRMS1EaGNZSF9ucmkyWG94ZkVhU2hyR0Y4OHhSd2RUSy0xbW53ZG1KOXdTU1hPaXBMODFYaU5OTHJtZk1WQWd4bndtVE13T0RULTJhQ054amg1eVB1MS1Odk41N2tPSGVGOU13MDAtbkMybFZwZjN0bFozWnRpZw?oc=5",
+      "snippet": "Five 2027 Prediction Every Accounting Firm Should Plan For as AI Reshapes Compliance in Financial Services CPA Practice Advisor",
+      "published": "2026-12-17T00:53:25+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-17T19:28:58.593204+00:00"
+    },
+    {
+      "id": "ef705b9c8fec",
+      "title": "Agentic GBS in Australia: why now",
+      "publisher": "kpmg.com",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdVBLOGJVWnFHbkRaMnlERllQTmp3bm14alAwckpvV2V6bk5hOVVLaEdTR3prZWlVWUVMR3dtczhYYk9WSkp2RzNSMnlMOHhfaFREeFByMjBwWUJic3YxYk1KN3RQVHJCaGhfVFgyRUlfYTdVQWNfOGx2TDM4YjBuQkRoeENRVzVGRlJZSEczM2NqRmRrWWFCVw?oc=5",
+      "snippet": "Agentic GBS in Australia: why now kpmg.com",
+      "published": "2026-12-16T23:03:11+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-17T19:28:58.593204+00:00"
+    },
     {
       "id": "b8ea971ccf24",
       "title": "OneStream and Deloitte France Forge Strategic Alliance to Drive AI-Powered Finance Transformation",
@@ -65,6 +294,21 @@
         "Firm tools"
       ],
       "first_seen": "2026-12-16T22:27:13.216651+00:00"
+    },
+    {
+      "id": "28ae9c0f4bf1",
+      "title": "How can AI drive genuine business transformation?",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xVGhkUHhWWFVxdWtkTHZpZDhkd1gzSGV0V0Jad3FpcElxbzMtc0t2YURWaDhYWXVXYXJ2aXpITTA5VEV1T2FZUkpLcm5QXzdmaDd0enFyVGRmZ0w0NzczN2dIRzNGNngtZWZsM3lqcnllUUlxZG1YR1lYTQ?oc=5",
+      "snippet": "How can AI drive genuine business transformation? EY",
+      "published": "2026-12-16T18:44:54+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-17T19:28:58.593204+00:00"
     },
     {
       "id": "64a27d54e519",
@@ -818,6 +1062,22 @@
         "Skills & careers"
       ],
       "first_seen": "2026-12-15T11:46:20.094170+00:00"
+    },
+    {
+      "id": "7cfd43ebc4cb",
+      "title": "Irish CEOs put growth first, backing partnerships and AI, as access to skills emerges as the next test",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTctYUoxU3JtcXVDQXg4ZFA1VUlzQnJzQlk4YU1WUDdEWjdzU3J3UDVaY3Fzb2tBLXdlMXB6aXBKSlZ1NVc5aFRBbG44eEV1dDFrejR2UldHaC05RjJIa05tUi1rNjdrbGVDa2pfdE9iLTNhRnBrYkpyZDhEdjl4NzVyQW8wTmhDY1AwM0hSek1ocm5hV3ltSFZjSWRKZw?oc=5",
+      "snippet": "Irish CEOs put growth first, backing partnerships and AI, as access to skills emerges as the next test EY",
+      "published": "2026-12-14T11:50:57+00:00",
+      "themes": [
+        "Firm tools",
+        "Skills & careers"
+      ],
+      "first_seen": "2026-12-17T19:28:58.593204+00:00"
     },
     {
       "id": "aa7b2fbf0e46",
@@ -7062,172 +7322,6 @@
         "Firm tools"
       ],
       "first_seen": "2026-11-17T22:44:48.901798+00:00"
-    },
-    {
-      "id": "5e2501c2e106",
-      "title": "Thomson Reuters Brings CoCounsel Agentic AI to the Tax and Compliance Products Professionals Trust",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY0RuUG93cUhqQnBtM0RpWEhnZEstQ2xvV3hsSklJMUFtTFZDS0M1VHhGQllKVjNoVlJlYXl2YnZscTY0VUNGaVpHSktteWRvejVBNm5WaVJTYjlxUTgtcmIzMHNhUG1uV3NGVzZHak5OQ0FnV1YtRFJRQmRXRmlMWVlNSE1KQml4NXRjT0h2TFZYcTZnSGRicThVUnJlR19VRDZ2ZkcwdkJJRWV2X2VWVG1RX0d0ZVBFTlFyYjdRZzYwcF8waUg1OVBNSFNjb2lIOUhSSGNTbmZtUklEb1FHVkVxU3ZCTmM?oc=5",
-      "snippet": "Thomson Reuters Brings CoCounsel Agentic AI to the Tax and Compliance Products Professionals Trust CPA Practice Advisor",
-      "published": "2026-11-17T18:42:08+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-17T22:44:48.901798+00:00"
-    },
-    {
-      "id": "ccc5e942555d",
-      "title": "Thomson Reuters Expands CoCounsel Agentic AI to Tax and Compliance Products",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY0RuUG93cUhqQnBtM0RpWEhnZEstQ2xvV3hsSklJMUFtTFZDS0M1VHhGQllKVjNoVlJlYXl2YnZscTY0VUNGaVpHSktteWRvejVBNm5WaVJTYjlxUTgtcmIzMHNhUG1uV3NGVzZHak5OQ0FnV1YtRFJRQmRXRmlMWVlNSE1KQml4NXRjT0h2TFZYcTZnSGRicThVUnJlR19VRDZ2ZkcwdkJJRWV2X2VWVG1RX0d0ZVBFTlFyYjdRZzYwcF8waUg1OVBNSFNjb2lIOUhSSGNTbmZtUklEb1FHVkVxU3ZCTmM?oc=5",
-      "snippet": "Thomson Reuters Expands CoCounsel Agentic AI to Tax and Compliance Products CPA Practice Advisor",
-      "published": "2026-11-17T18:42:08+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-22T20:54:05.648331+00:00"
-    },
-    {
-      "id": "912310c0dcc6",
-      "title": "Microsoft launches AI transparency initiative with Accenture, Adobe, KPMG, Mastercard, and Volvo Cars",
-      "publisher": "Crypto Briefing",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnMjR1UzRvTVpYMGdsa01mVUp2VloxdXlfRFhPQUdIYTFFY2RRR0V0cmtRTE1odG9mc3djdkVpSTJuRV9SdG5HWG1IVVgydFJiRXgxdVhSUTFjWjljb3hvaU00RDJNWGRhZHoxRzJfdFVVWmNvRk4ta1VHZw?oc=5",
-      "snippet": "Microsoft launches AI transparency initiative with Accenture, Adobe, KPMG, Mastercard, and Volvo Cars Crypto Briefing",
-      "published": "2026-11-17T18:32:05+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-17T22:44:48.901798+00:00"
-    },
-    {
-      "id": "76b777746a9d",
-      "title": "AI is changing the work. How is it changing what matters?",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oU2trakJCVFlkNmdhV1huSldyXzQ1b0dnR01kTW9DS201Vk1fQmRjOTlkTXBscHA1MlhSV0YzR1UySmluUEZvS0p6TElXUERfWHhnWVFhQjFjX2Jqcm9JSlZDS0tHRkZMYzNOcQ?oc=5",
-      "snippet": "AI is changing the work. How is it changing what matters? EY",
-      "published": "2026-11-17T17:32:16+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-17T22:44:48.901798+00:00"
-    },
-    {
-      "id": "6cecda97dbea",
-      "title": "Deloitte Switzerland continues to invest heavily in AI transformation despite tough economic climate",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQUxxLVZsUjNSei0zTVlfLW9abjJGQWlQdlJMemx4enJHUUtWb0owTFFNZ1NCZWJGcWVaZE16ZU9tdk1DNG02Ym5FTWFYeWxabXcxdHA5NFNpdkljcGI5VmtWWFBWOERzYmdIQ1pfektlcWUxbXZtakZjYWVwM2NSQTNVSDNiM2o1MEI0RE9Hc3RaNnQ5TXJVT0wyNzdrbnptTlNmYjBvMkV1SUF1WHlaY3RBSWxGR05HaXpicUNKblRZTFdJWWNLc3Fjbmp5aDRXOVVYNkpPZDRGZ2I3QnNtQ003ejRjLWpD?oc=5",
-      "snippet": "Deloitte Switzerland continues to invest heavily in AI transformation despite tough economic climate Deloitte",
-      "published": "2026-11-17T16:28:39+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-17T22:44:48.901798+00:00"
-    },
-    {
-      "id": "c3fda86c3dc9",
-      "title": "IRS finalizes rules for 401(k), 403(b) automatic enrollment",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVnZBM19WLWdFZXRWbEItVkpLLURNTjY1UEpDQW1DVFFpRE1maUlvQklHYUM2N1FRUkVxWlQwMEtsc1FBSWN0dDRRaTJyUXljT1UtbEYyTTViZXh1TmdzSG50Z2VSN2h0X050NXFQX3lRRjdncWg2SEhiUVVUT3J2UXMxZUJXLXpEcjBndHRhNA?oc=5",
-      "snippet": "IRS finalizes rules for 401(k), 403(b) automatic enrollment Accounting Today",
-      "published": "2026-11-17T15:24:00+00:00",
-      "themes": [
-        "Regulation & standards"
-      ],
-      "first_seen": "2026-11-17T22:44:48.901798+00:00"
-    },
-    {
-      "id": "ad5f12524dd7",
-      "title": "From AI investment to trusted end user adoption and measurable impact in banking",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPb3lxalpEOGN3a1N3dlY1VGlkUEdMMkhSakU5YzJkcXlNVUZJMllsakExaDBPYm9HdXMzaEJZVWlXRTNLQkc0aTFhdmhUa2Fkb2V2MXRkU0Rqck1meThRNGRQbmp2eUMxUXNwQkVzUGFRRzVXSEFpVURhZXo3NXJLQXFSREs1Vll4d2VWeUtkZXpXVU1XRnc?oc=5",
-      "snippet": "From AI investment to trusted end user adoption and measurable impact in banking Deloitte",
-      "published": "2026-11-17T13:25:14+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-18T22:26:19.981848+00:00"
-    },
-    {
-      "id": "414ea22fc612",
-      "title": "KPMG Unveils Next Era of AI-Enabled, Human-Assured Audit with U.S. Launch of KPMG Clara intelligence (KCi)",
-      "publisher": "kpmg.com",
-      "seen_in": [
-        "KPMG",
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSjZtbkNESnJqTkVvVDlNLVJXMGdKa253YnJaN0ZhWFpqSTBJNGpGckhqV3ZMdmgzS2xFeXFhalM4VzAxc1pvM3Vtd1FWckZsRHEtVFZpVElfMWZQbG5udUFScjQzVUl6SW0yTzhGQzZ0Q0NYaDdVY0daWV9XNVZZOGFsUWxpRS0wby1feDdSdHZJM2VXZm50dFAxSjRBei1UYU9YZ3VkRVFOaExrazFmTGkwTHR4THgtVElEVXk1ZGdFcHhuRlZVZXI3SXpJcEltWkE?oc=5",
-      "snippet": "KPMG Unveils Next Era of AI-Enabled, Human-Assured Audit with U.S. Launch of KPMG Clara intelligence (KCi) kpmg.com",
-      "published": "2026-11-17T12:04:17+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-17T22:44:48.901798+00:00"
-    },
-    {
-      "id": "d2cd52db47b1",
-      "title": "Inside the Pillar Two Tax AI Assistant From PwC and Harvey",
-      "publisher": "Harvey",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1adnV0Si15cy1jNDU5Q1hzRERxckMtY1ZVaVpKWEY0Qm5wMUJHVmJqaTNOMy10WWwyd2NEX1prX0hvUkZhelA4a2lCS3VRQzJoTmxRc0x6VGd3aHlkMG94R3E2TFFsbHNhemVVLTN6TTNlVWdFRHhEVXJHeTBTN2s?oc=5",
-      "snippet": "Inside the Pillar Two Tax AI Assistant From PwC and Harvey Harvey",
-      "published": "2026-11-17T10:56:11+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-24T01:57:54.019768+00:00"
-    },
-    {
-      "id": "fbc4d7780c80",
-      "title": "FRC issues AI and technology auditor independence guidance",
-      "publisher": "Accountancy Today",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeHpxOVlIdWl3b08xakxWVEZPdEpNeFBjWkRIOGZXX3JkYWt5MHk2SmIzY3RvSVdVTFBqMUhsR3J4emZKTWx6eHgtMTdsRkVZUG1yTmpBcWRhUjl4ZVRwQ1pEcTllbFhfeFlTTUdZUjcyblU0UDgtWVhUb2VkdWY2RG9KTDBpRUIwYThRRmNlMlFtT2lJeHowTTZ3?oc=5",
-      "snippet": "FRC issues AI and technology auditor independence guidance Accountancy Today",
-      "published": "2026-11-17T10:48:00+00:00",
-      "themes": [
-        "Regulation & standards"
-      ],
-      "first_seen": "2026-11-17T22:44:48.901798+00:00"
-    },
-    {
-      "id": "28921a24a9a9",
-      "title": "Pentagon Fails 9th Audit: EY $990M, AI Reconciliation",
-      "publisher": "explainx.ai",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLUJqQzRMdS01M0RJbG5nTEhueDI0MWpCa0tXNVNRZzI3VHN3S1pSdXJrTm9MREFFM0hrRW9EUkhYUXpjckVZeHpJeUh2TmkxeTZ1VUJoUVZLdWxudGxqQVZPUDA1alByUktaUUhEX0UzejAwQ3RCVzEtS3RHdk4wa3ZSNzdnSm1rbk5vNFh1SVo?oc=5",
-      "snippet": "Pentagon Fails 9th Audit: EY $990M, AI Reconciliation explainx.ai",
-      "published": "2026-11-17T00:00:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-19T22:31:43.166526+00:00"
     }
   ]
 }
