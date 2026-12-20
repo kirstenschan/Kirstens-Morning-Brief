@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-19T18:58:24.780971+00:00",
+  "updated": "2026-12-20T18:58:28.980834+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -10,32 +10,33 @@
   ],
   "recap": {
     "written_by": "ai",
-    "quick_take": "Regulators are reacting to AI, and firms are wrestling with what it means for junior roles. Entry-level auditors should build AI fluency alongside core audit skills.",
+    "quick_take": "A thin news day: only one story bears on AI in audit, a firm-tools move by EY. The other, an auditor change at SOAR AI, doesn't appear to be about AI in audit.",
     "standouts": [
       {
-        "id": "3c83cdd5827f",
-        "title": "Friday Footnotes: AI Makes PCAOB Push Out Rare Year-End Guidance; BDO Admits It Messed Up Its Own Numbers | 12.18.26",
-        "publisher": "Going Concern",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaGZmbTVhc0txbzRNYVRrbE15WmdQd2VEaEUzc1ZNaHF6cmlVQzg0dDZDb2N1SGlKakxmSGRWbkp2aFdiOWxBY2lfaTdZMGltY2lOQlR6UnJVZFFNUkxlR0cwaUJIM05CWDE3TWNXMzVYMXI4TEZDMUZMYU4xMkZHTDFRNHdMXzh0WmZlMXhTVy1oVGZKNU9ZeGdYaDB2ODdjR0RHMEZILWt4V1JXUUhqMFZEZUVBa3B5UkV5bUtrLXM1SFdhZWxCUTBSbWI1MGZoZzFyczRMSVM0Zw?oc=5",
-        "why": "Per the headline, AI prompted the PCAOB to issue rare year-end guidance, a regulator signal worth knowing for interviews and busy season."
-      },
-      {
-        "id": "c7c0cd281aaf",
-        "title": "The Big Four's Pyramid Problem: What Happens When AI Removes the Bottom?",
-        "publisher": "https://www.big4news.com/",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nSGtVRmZCUjF5aFRfSmNrTnZnaHFfcXMtQ1BsTDNWMUIxaEU5ai1UZHA3WUFaWTlXekRsVm5uOFZCd1dpOUtmYzJtT0FhYzNGdGdrb3d6bGJCS0lEcll0c3M1WTFyREJWUC1HMzd3?oc=5",
-        "why": "Asks what happens to the Big Four staffing pyramid if AI removes entry-level work, which bears directly on your first-job duties and career path."
-      },
-      {
-        "id": "c25b3d6dd94c",
-        "title": "AI-Readiness Crucial To Catch Book Manipulation Early: FM Pitches Global Scale For India's Auditors",
-        "publisher": "NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOR3F6SXlGbVJlZTE4QTBFSWZoVk5hYk1YdDhnRDFBYUtzV3pVR1JjLU1BcGppaDR3YlJoZDVmYXpaLTNLMXRqMHh1b3pNVF8tVDVrZ2MwTkxaclZycUJHbzdCN2FmR0EtekdCN3dhY3FnT215MEstcmc3UXF6REt1NGtpd1VJdTZDOWlpTWtuV3M4NXFwek9mdTE5YWdXVFUtR0duajBhME56Y0Nha25kUGVBVzdyWFpaa0YxZTRBbDBINHVsaGV4dGxqRXJRWUp3SXpsU2RFQWVvcjYtMmtmaWV4ekQ1TW9oa0VPeFF3TzB0M1BaQTEwMjlNWG1Zd9IBhgJBVV95cUxNb2N5bFpIQ29MNHJsYnlmcWpQSl9iZ0dDY1RCVkx4dXBKTDF5QWtBcnNhd2FJcFZzX0FFRnBFUU1EOHZLb2dLa1RYZFpmUXM2bzJRLW9iV3ZVV1ZvWkU3QnBubk5WVS1vYjFLRDBoei04S28yaFBSUEN4T2hITDBpNDRWdURMRDRUZURJZ0d1Q1djdnFSQkVBMVRQaDRTNzJtZUkwWkFqYjduZmhqc2lYYlJWSjA4ZEZIZjl3OXBKaGMzSDV4cFlxZkdCZHEtMVAzSzR0R3ZQZ3VzTGtpVm5PVXcwdEtYVXRqOWdmZXR5RXVvQUdROGgyRC1ReExrY1VCSUJZbXV3?oc=5",
-        "why": "India's finance minister says AI-readiness is key to catching book manipulation early, showing AI skills are becoming an expectation for auditors globally."
+        "id": "6fa99c3a260e",
+        "title": "EY and Workiva Unite to Solve the CFO's AI Trust Problem",
+        "publisher": "futurumgroup.com",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPek5iWk1TTml2bmVGNElURzhuaVJWcmtQZHVtTUFtRjNFTmVScVRNZU96bklOcV9CeExOZ3pTRFdOalhCYThndThNQ1RhUWVVTkpKb1UwWVR0bmxSLUdGNDcxLTg3dmpsam50UDUzZGxxWlY4OFVqbTNjbU1JbGRuZEVEc2dvSTlTdWxBYmlzT3RINkxp?oc=5",
+        "why": "EY is teaming with Workiva to address CFOs' AI trust concerns, a firm-tools signal you can cite when discussing AI and trust in interviews."
       }
     ]
   },
   "stories": [
+    {
+      "id": "6fa99c3a260e",
+      "title": "EY and Workiva Unite to Solve the CFO's AI Trust Problem",
+      "publisher": "futurumgroup.com",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPek5iWk1TTml2bmVGNElURzhuaVJWcmtQZHVtTUFtRjNFTmVScVRNZU96bklOcV9CeExOZ3pTRFdOalhCYThndThNQ1RhUWVVTkpKb1UwWVR0bmxSLUdGNDcxLTg3dmpsam50UDUzZGxxWlY4OFVqbTNjbU1JbGRuZEVEc2dvSTlTdWxBYmlzT3RINkxp?oc=5",
+      "snippet": "EY and Workiva Unite to Solve the CFO's AI Trust Problem futurumgroup.com",
+      "published": "2026-12-20T12:09:02+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-20T18:58:28.980834+00:00"
+    },
     {
       "id": "2f3fa0f667b9",
       "title": "Global AI Outsourcing Strategy",
@@ -65,6 +66,21 @@
         "Firm tools"
       ],
       "first_seen": "2026-12-19T18:58:24.780971+00:00"
+    },
+    {
+      "id": "f2f343a4e271",
+      "title": "SOAR AI, Inc. Dismisses Independent Auditor and Re-Engages Elliott Davis",
+      "publisher": "Nasdaq",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2hZcHRDc0lSM21JQzdfVzRFajg3cDdncWIzLUthRjFFRkxXRVZ3REJWQ3FEQ0tERk9sRU1tbHFDNmFwRHdCUVBIQVhNemp1N2lBTkRNRjNyLTVqXzFZNlhPcHBVNkRpU1FKYkZsQjlPRlhPYkFET05MWklJek5fNHBIak50UlJia1RhMzM3cC1BaHpxX3lDTDZMcVRvZ3RLMi1Fcw?oc=5",
+      "snippet": "SOAR AI, Inc. Dismisses Independent Auditor and Re-Engages Elliott Davis Nasdaq",
+      "published": "2026-12-19T04:58:00+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-20T18:58:28.980834+00:00"
     },
     {
       "id": "290e4cb05c2e",
@@ -6170,361 +6186,6 @@
         "Risk & controls"
       ],
       "first_seen": "2026-11-20T22:04:14.110971+00:00"
-    },
-    {
-      "id": "88a372f0fd18",
-      "title": "Deloitte 2027 Manufacturing Outlook: AI Moves Beyond Pilots",
-      "publisher": "Manufacturing Digital",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOczQ1NWo0MER1R1AwRjBBbFp1cWo3UXZ0aWVZbmk2WE1LMVhuM0lMZVo2dHRhbDhHcTlSSE9XVl8ydHNrWTlxWW5ia1BxZXM3UlBhOUM5MGlqUDFDYUZ6N1RHOVZucTRtTVhkcmdPRmsyVHdUbUkxWEF4MXF1eURfN0J3TGZNWkhKcGhqQTN2R21pZm5wckdTcEFTY1g?oc=5",
-      "snippet": "Deloitte 2027 Manufacturing Outlook: AI Moves Beyond Pilots Manufacturing Digital",
-      "published": "2026-11-20T16:59:21+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-26T23:25:08.473299+00:00"
-    },
-    {
-      "id": "b10fd2f68981",
-      "title": "AT Think Meta\u2019s AI data center claims highlight a critical R&D credit issue",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSTJDczlld09YTDJJR1paQ0Q3WkNFNEN5eGI3QjVsbi03Z3lBSkhhaXYxclpxN1VIZmVuVTJsbkxUY3Qxc21HdFVkdXhtYnR6Rk5kTFpFQzNxYnFhVURrU2ZRYUVZUUQwV0JnNjBsd25CMHh5SWhyaHdrMXVlZzhwM1lyeERiSXMtUnVSaXpwOUN0SHp2cjJXZlkxX0FDTTdORnVCa3BXUTQ?oc=5",
-      "snippet": "AT Think Meta\u2019s AI data center claims highlight a critical R&D credit issue Accounting Today",
-      "published": "2026-11-20T15:44:58+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-24T23:42:27.526195+00:00"
-    },
-    {
-      "id": "fa3f236f30c1",
-      "title": "Meta's AI data center claims highlight a critical R&D credit issue",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSTJDczlld09YTDJJR1paQ0Q3WkNFNEN5eGI3QjVsbi03Z3lBSkhhaXYxclpxN1VIZmVuVTJsbkxUY3Qxc21HdFVkdXhtYnR6Rk5kTFpFQzNxYnFhVURrU2ZRYUVZUUQwV0JnNjBsd25CMHh5SWhyaHdrMXVlZzhwM1lyeERiSXMtUnVSaXpwOUN0SHp2cjJXZlkxX0FDTTdORnVCa3BXUTQ?oc=5",
-      "snippet": "Meta's AI data center claims highlight a critical R&D credit issue Accounting Today",
-      "published": "2026-11-20T15:44:00+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-20T22:04:14.110971+00:00"
-    },
-    {
-      "id": "a6bc83130e9d",
-      "title": "AI is accelerating arrival of Q-Day",
-      "publisher": "PwC",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXp0dEZlLUdjb0oxZjFsbGd4VmdOYWlIVkQ5R1dCR1hvNklQTUxJZ0FvT2NYV3AzZ1g3QzhVZ2VINTREd1ZiZURqSkJMQU9GTGd0MHRJd1JUZWMzb2ZWUTY5bW9CalF5cEFfbkZyVVpTa0ZaQzdJSGRPZnNZMlh2WGNxbEMtSjJXaVd6dVRTZ2xQNDc3SFFRVkN4WVBJZnd0cnRzNktpNDZpM3lwc0E?oc=5",
-      "snippet": "AI is accelerating arrival of Q-Day PwC",
-      "published": "2026-11-20T15:23:16+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-20T22:04:14.110971+00:00"
-    },
-    {
-      "id": "c2a49bb27e79",
-      "title": "AI literacy: The next core CPA competency?",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today",
-        "AICPA"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVExXY1dibEJ4NnVRdmdjTm80SHpWQUFnMm54ZGZUNEVuODRKSjlSbnBWQnM5Y2FXVFh4UG5yY29paHVGZl9LQTBhZ2taZWhzY08wcHk5MFZNU254MkRJLXVaSGZCa0wyZE0waVhJd2pTZHpfS3BKNGk2akoyVkphVlBpbDJOQW8?oc=5",
-      "snippet": "AI literacy: The next core CPA competency? Accounting Today",
-      "published": "2026-11-20T14:35:00+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-20T22:04:14.110971+00:00"
-    },
-    {
-      "id": "38be9a6970e8",
-      "title": "AT Think AI literacy: The next core CPA competency?",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "General",
-        "AICPA",
-        "Deloitte",
-        "Accounting Today"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVExXY1dibEJ4NnVRdmdjTm80SHpWQUFnMm54ZGZUNEVuODRKSjlSbnBWQnM5Y2FXVFh4UG5yY29paHVGZl9LQTBhZ2taZWhzY08wcHk5MFZNU254MkRJLXVaSGZCa0wyZE0waVhJd2pTZHpfS3BKNGk2akoyVkphVlBpbDJOQW8?oc=5",
-      "snippet": "AT Think AI literacy: The next core CPA competency? Accounting Today",
-      "published": "2026-11-20T14:35:00+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "60fe17045cbb",
-      "title": "Your firm's AI keys reach client data. Put them in your WISP",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjV4dG05YXdfNUloUVA5WlJfMXg4anRzZi1BYzhSeVNJbTd6SGlDLUxUakw3bVVLNThEYURvOFZmcHlqZjVaa2YzdGVNTlF6TmxpTjh0VmNDbUtVcHF0emhRdzVkOWJjNlFQXzN1TWxId01pby1nQVRJcTRBdTFlbVN4NHZ2elBsa1BtdXFVNnZRazhqOVZfbEh1T01qMW8?oc=5",
-      "snippet": "Your firm's AI keys reach client data. Put them in your WISP Accounting Today",
-      "published": "2026-11-20T14:00:00+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-20T22:04:14.110971+00:00"
-    },
-    {
-      "id": "a56fd8664a91",
-      "title": "AT Think Your firm\u2019s AI keys reach client data. Put them in your WISP",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWjV4dG05YXdfNUloUVA5WlJfMXg4anRzZi1BYzhSeVNJbTd6SGlDLUxUakw3bVVLNThEYURvOFZmcHlqZjVaa2YzdGVNTlF6TmxpTjh0VmNDbUtVcHF0emhRdzVkOWJjNlFQXzN1TWxId01pby1nQVRJcTRBdTFlbVN4NHZ2elBsa1BtdXFVNnZRazhqOVZfbEh1T01qMW8?oc=5",
-      "snippet": "AT Think Your firm\u2019s AI keys reach client data. Put them in your WISP Accounting Today",
-      "published": "2026-11-20T14:00:00+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-24T23:42:27.526195+00:00"
-    },
-    {
-      "id": "0cecd4aac473",
-      "title": "KPMG says just 1% of surveyed insurance CEOs have seen measurable AI returns",
-      "publisher": "Superpower Daily",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT3VrWGI0amIwMF9yZ1NUUm1xdUVoTUhLTmNjb25NNllWMGNEdWhIVW92eGpGV1Q4d1ZnX19HdGcxRnBNMXRDQ01uUGRKQmJBcFkxS3NhRnhZNFd6UWg4d3FubUJUdVhFYmFxWk5iN3doeFpBdmk4TlkwZ0MzNFJGT3dCZnNaUVB0WmFmT0ZydWZpam4weTl2b1AwUmtsV3ZSNUxhRXcyVEE1NHdKakE?oc=5",
-      "snippet": "KPMG says just 1% of surveyed insurance CEOs have seen measurable AI returns Superpower Daily",
-      "published": "2026-11-20T12:58:56+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-24T01:57:54.019768+00:00"
-    },
-    {
-      "id": "b7d513cc152a",
-      "title": "Artificial Intelligence (AI) enabled Compliance: rethinking the function",
-      "publisher": "kpmg.com",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNENjMGpJR2lnVWxEUlU1MnZIa2dGMUdYbVBIT2VxcVl3cGozV3IwWGFTYmZxSDB1ajZOdlJfdFZ1cENSVEpqNndydE9ZMWY4Vl9mS3FTSXJzUXM3aXBRRmFidzVTUGtlcGJBUEZqNnF3V3NnU2o4Q3VCTlczQzlfY3pPdjEzSzhOVUM2U2NJcUZrQjBjNUVhcXU1UGh2TWNlcGdraHpPSWszWTA?oc=5",
-      "snippet": "Artificial Intelligence (AI) enabled Compliance: rethinking the function kpmg.com",
-      "published": "2026-11-20T12:26:02+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-24T01:57:54.019768+00:00"
-    },
-    {
-      "id": "2d3db9bf7a92",
-      "title": "KPMG uses AI to run audit for FTSE client outperforming humans",
-      "publisher": "Business & Accountancy Daily",
-      "seen_in": [
-        "KPMG",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPemJUb2JHSHpldk8td3NjOXBfWEYyenRxTjRLcWFpTWhYRERUbXd0b1lJR1FWck1TRE0wZTZsTHJlbkdFZjNCalRka0pNenhsSG1DVXMzR3RibW9VaXhpbGdwMlZyaW9aLVlObjhEeF85LVJwdlRtb213SUFIMTA1ZnUycUhfWHMxUmtNeDVoODg?oc=5",
-      "snippet": "KPMG uses AI to run audit for FTSE client outperforming humans Business & Accountancy Daily",
-      "published": "2026-11-20T12:21:47+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-20T22:04:14.110971+00:00"
-    },
-    {
-      "id": "3fee71189bd0",
-      "title": "Insurance CEOs forecast stronger earnings as AI investment returns remain limited, KPMG reports",
-      "publisher": "Reinsurance News",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT25fOTVva2dWTzg0dVR0SWxyeUZqZ081bTNIanZjWS1rcHlfUHlhamZsWnNmYVdidE5ONzBZRnh3d0hnRmpESHhoWGI0VGJnWFpRV29TZFFISExkOFVDczJLcTlzMVRqQU1JOVJiT1lyNHlXYTFaWTI5Zk5CX1lIbGJsQVIxOTNOZ1RVM0NSbmJfeC02ZE15WVd0OURDQjF6TWZHQkp1eXVhTGVyZlZJc1JRYXpCY0ZpOVIxYm9yNjhJUQ?oc=5",
-      "snippet": "Insurance CEOs forecast stronger earnings as AI investment returns remain limited, KPMG reports Reinsurance News",
-      "published": "2026-11-20T12:04:34+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-24T01:57:54.019768+00:00"
-    },
-    {
-      "id": "fa72bb91ac83",
-      "title": "Gayatri Highways appoints Deloitte for forensic audit review",
-      "publisher": "Multibagg AI",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS2JueDNSV1dDUk5yaDBKUnh5NU9vTlRicHNWMFhLbTkwY0MwMHpvYUxwaV9NNXBsV0FNSFdRZ0NLazltaWJydDUxS1Z5Zm13Z0tTQXJFNHJ3ajB0eks2V3I3TTNHQU5WZDlXMmdtYS1ta0RFNy1MZkFpUlpqS1YwTm02OWlteFNvcExqbUxDWTBiMXZ3OS1RX2tfY2U5WHdweEFXQXhFa21tOVVRWnhJOGM2eExVVmExRFowNFVPaUdiX3Nx?oc=5",
-      "snippet": "Gayatri Highways appoints Deloitte for forensic audit review Multibagg AI",
-      "published": "2026-11-20T12:02:03+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-24T01:57:54.019768+00:00"
-    },
-    {
-      "id": "8867df55b368",
-      "title": "KPMG's KCi AI agents cut up to 3.5 weeks from some audits",
-      "publisher": "MarketScale",
-      "seen_in": [
-        "KPMG",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZUFoZHAyUENhVmRRQWEybDVVNWVGcGR4MHhPYU1tTVBZemtTRERzYjAxeGRqNzIwS2ZUczk5aG9FOVVZRTdPOFMzeVFfQXpiNkthR2tLRm5zdDB1a1dNWHVFLXJPbUVBXy01NlNSazRYYV9FbU0tbDF2bGFEWW1yMm43R1pqVkV4dFYtTHRTMC03X2d2YjNxb0xkeTZnVC1yYmRzdWU1NlRkSjNOclp6cEQ5c3Y?oc=5",
-      "snippet": "KPMG's KCi AI agents cut up to 3.5 weeks from some audits MarketScale",
-      "published": "2026-11-20T11:13:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-22T20:54:05.648331+00:00"
-    },
-    {
-      "id": "68526496ad66",
-      "title": "Why CalCPA is Investing in People Skills in the Age of AI",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRElvdnlVQUwwWFZZSV9mR2Z1NlpvRGItdS1iYm5UZDdUd3JLSDdhYVozMU14d2FGZjQ1aDUwNm01ajg0OVB4aGdGelFlQ0puUk1LcHA4N1pNTVJGbXRLaEtLY01Yd2l3MXdQZGNTYXhsdmloQ1RhU0JJZTJwclBnSzZheDQtZkRjYVlSZVpRRjgwdVRPY256MUUteHZCQzFKblktYmlnSEZrNHJmZXRHNQ?oc=5",
-      "snippet": "Why CalCPA is Investing in People Skills in the Age of AI CPA Practice Advisor",
-      "published": "2026-11-20T08:44:05+00:00",
-      "themes": [
-        "Firm tools",
-        "Skills & careers"
-      ],
-      "first_seen": "2026-11-20T22:04:14.110971+00:00"
-    },
-    {
-      "id": "ac553e8ff3ed",
-      "title": "Shield Named to Deloitte Technology Fast 500 Again as Regulated Firms Demand Audit-Ready, Governed AI",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "Deloitte",
-        "CPA Practice Advisor",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUGdPTW10UDhoM1d6bjljMkFqUVdsZi03aVozaHFYSFVqbTFjOEREaVNaUzQ1NTA5QVRfR0VJVlMydVFaeWZJWGltY3N1LTlXTnphRFBmVmkyUlQ4TVRBWWsyN0ptcEFpQWxWOWJ4cWNIbTV1WWkxb0dwYXVEZVlQQjNrR2xqRWItZk52YVV2bFNYOElISUlpbGc4MlAtUzQ1TEsxUkFFeHl1VFZpMGZnLWxLelNKeFNRS2QxcURpYjhHbzN6eTlOZ2FhOEwwaHBQcjNpNFVHaF9jTUlmcTE3czFFQlpSRXVNd1E?oc=5",
-      "snippet": "Shield Named to Deloitte Technology Fast 500 Again as Regulated Firms Demand Audit-Ready, Governed AI CPA Practice Advisor",
-      "published": "2026-11-20T04:18:35+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-20T22:04:14.110971+00:00"
-    },
-    {
-      "id": "4c85e981a519",
-      "title": "Aspiring accountants face tougher odds as AI reshapes hiring, shakes confidence in CPA exam",
-      "publisher": "The Korea Times",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVUlfVW5YcTdtT2hZVDF0VHF5RWJ0ZEJnREs4MDB1ZXYyRE9CeUJTTE1qZzNlaGlGUVlRRzdUY2NLSlY2a0dKMDJXNnNVcGRGbUc3bjNQMkFjbWh4ZUh3NXJiUkZYVWd3dWttUHpONUVKWC04YktJeVdtSDFzV1Z0NHlJZUJrMkhQX0dFTzVQZFl4X1VHOWR5enRlU2dBY3B5MVliNFd0Z1VZaHVQdjBlUnk0ODhLLXRQRkZyTDJZSVdwS0txcGpjZEJCYmxld1dIRDNxcl9VclNqNGJ2WENRLWZXSVFKdFQt0gHuAUFVX3lxTE41OWVsUnZJUGk5VzF1MkJXRzA2UDRvdzQ4YkdfNVViTVA4bWVMY1Jab0ZyTmFQQTQ4UmllVFF5QXhIbFh2WW4xQkVRRXBMcDFzc3oxa2RXSmV6SDVCN1N0WDNfTzRORTEzcUlJSTM5cE9kUFl3azgwRWJvY1dZSzQtZGt5MzNlbkxiT05DREJBTFpRUUdRa2M1djc5Y3l3eV9YbDh1Y1dDaDNqQnBQdlh0a3RnODlrSXlyamNmMXlWbTE4dVRYSkx3dFREekdKM0czbU1ZVGM5ajFwVHF1QUNIZWxVZVhXZXdFRFZMNFE?oc=5",
-      "snippet": "Aspiring accountants face tougher odds as AI reshapes hiring, shakes confidence in CPA exam The Korea Times",
-      "published": "2026-11-20T03:00:04+00:00",
-      "themes": [
-        "Skills & careers"
-      ],
-      "first_seen": "2026-11-20T22:04:14.110971+00:00"
-    },
-    {
-      "id": "160c9b9c4ba6",
-      "title": "Transformative AI and the implications for Tax and Legal",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3psU092ZHVYbGdSdWF4c1d3cWhBZHcwVVhwbE5IdVZhaHp2M3hESmVmOGJ5MGJ0YUZmczdKOFVyM3ZpQzRzUW13V0l2MTU1V0cxa3IwNEJMbVZ4SmJjTUx5NGJWanFvTFkyX0VmU1loald0QV8wSk1XTnZBOE0zLXV5V21CaXd3Ynp5NG1paXlYQ3NvdmU2SW9uWHo?oc=5",
-      "snippet": "Transformative AI and the implications for Tax and Legal Deloitte",
-      "published": "2026-11-20T02:09:41+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-20T22:04:14.110971+00:00"
-    },
-    {
-      "id": "c22b52aea8ca",
-      "title": "AI for Tax and Audit Professionals: CoCounsel Updates",
-      "publisher": "Thomson Reuters tax",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVGtENHQ0Rmp3NkV5VV8xMzRDOFV1Rkc1ektaZnA2LV9KMDNOV2djeE5sYjdEYjBzWG9XZ3Y0YXhVLUwxeWZyVlM3YXdPTEVmX0cycWRMYmZmUjdzcGdkZXRfbDZ3bWZJLUNoUmNYbVZGREx0S09MNUJOd3VaSTR5VHgzMVQxMnJ4Qlh0dkI1SUpYcWxjdmFRbzVidy1DN1ZGbkU0ZmlMWEJPajF6aWRSb3hEUWRZVzI5czJxdDNVdmZ1QlZyNVNSbDBCNTBWaWxzYW1vSjFJb0VwZmti?oc=5",
-      "snippet": "AI for Tax and Audit Professionals: CoCounsel Updates Thomson Reuters tax",
-      "published": "2026-11-20T01:16:03+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-22T20:54:05.648331+00:00"
-    },
-    {
-      "id": "e271e86a599a",
-      "title": "Samil PwC: \"Public Agency Project Expenses Need Continuous AI Review\"",
-      "publisher": "\uc544\uc2dc\uc544\uacbd\uc81c",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBWRVVLZk9FV0k1OFlmWnVnUlJNLUUwQ3lnZFhISGViY2I0OEpmVHF3aDUyUjB5TUk5Y1RiRFVad1NtUDRUc3pldElFSVZ3Zmc0Ni12X203eDZwckpidFlDaloyXzk?oc=5",
-      "snippet": "Samil PwC: \"Public Agency Project Expenses Need Continuous AI Review\" \uc544\uc2dc\uc544\uacbd\uc81c",
-      "published": "2026-11-19T23:55:17+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-20T22:04:14.110971+00:00"
-    },
-    {
-      "id": "cf0030bdee1f",
-      "title": "Dram Oil Deloitte Negligence Suit: Ghana Court Resumes $187M Claim",
-      "publisher": "Wansom AI",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSVE2VUk1dnY2R1ZTSUtidHRNSWhVb2hSdTNPQ3J2OVZFM0pTS21GM3N5XzdsMmZ2NHBWNEhyLW5yejVJOWpMZ3d6aHRPRm95dmIwZmI1TFdTTkpTdE0tMDdFLXZkNDVpTHZLYjZkTWZTdHdrbHZ4RkdLRzJnd2phZnBSa3AwQlktNmtfVVgyaUQwT0JPc2ZZR3VlTEFSM1BYZGlXendvSXdNWEtyTjEwN21GVE5VNTVmckUwcnBiVFFZSzQ?oc=5",
-      "snippet": "Dram Oil Deloitte Negligence Suit: Ghana Court Resumes $187M Claim Wansom AI",
-      "published": "2026-11-19T23:03:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-24T01:57:54.019768+00:00"
-    },
-    {
-      "id": "fd1154f1b4aa",
-      "title": "KPMG survey: 91% say proprietary data matters more to software value than access to a leading AI model",
-      "publisher": "kpmg.com",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNmYyVzRMY19PUUdNVmNiUm5PQ1Y4Rm5RWV83c09NWmZNOVFyRmxMRC1uM1lGVEUxZmlnbFM2QWNBeVZFODJlbmFGVnFaaFRVLUtKN1ktM3BZS0R1TUVLMXQ3alItN2N3a3g2a3hiOWNDQ01Ka3BkQ3Nsa3pVOFV1SExYZWI5QnpsSUE1Z081Smp0LWZib3V3WmVpSmgwbkdzS1NiTjVqMEZmd1E2UWlaSExNOGhzSlFHQjRZYUhOalhlbGlFZ2pWOG9QS1E?oc=5",
-      "snippet": "KPMG survey: 91% say proprietary data matters more to software value than access to a leading AI model kpmg.com",
-      "published": "2026-11-19T20:28:30+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-24T01:57:54.019768+00:00"
-    },
-    {
-      "id": "40cb6c29b614",
-      "title": "Three lines of defense in the age of agentic AI",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeXN6aENaZi1HSWNWU2J5T2xXeU02YXcyQ0pzTnZMSjVBbC1zd1Q5QXBZNGdDd2Y5WlZ6OTAxUkNTVHVzVTlzaDhpZmI4UzBKOVVrN24tUVlGUlQ1QnFVTzZPSjdyUkZwWmZmSWwwUzg0b0NlT2NLQ2dudEhVaWtXNVpfZ2tsX0tiX2swQ0lnN1R3OWdTWXZael93UEp5LUVxdVpwYUR1SnlHOThMTkpKNjFEcEg?oc=5",
-      "snippet": "Three lines of defense in the age of agentic AI EY",
-      "published": "2026-11-19T19:14:16+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-19T22:31:43.166526+00:00"
     }
   ]
 }
