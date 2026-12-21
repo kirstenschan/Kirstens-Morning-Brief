@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-20T18:58:28.980834+00:00",
+  "updated": "2026-12-21T22:19:08.745659+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -10,18 +10,142 @@
   ],
   "recap": {
     "written_by": "ai",
-    "quick_take": "A thin news day: only one story bears on AI in audit, a firm-tools move by EY. The other, an auditor change at SOAR AI, doesn't appear to be about AI in audit.",
+    "quick_take": "Standard-setters and regulators are expected to tighten oversight of AI in audit, while Big Four firms train staff and face scrutiny over how they use AI themselves.",
     "standouts": [
       {
-        "id": "6fa99c3a260e",
-        "title": "EY and Workiva Unite to Solve the CFO's AI Trust Problem",
-        "publisher": "futurumgroup.com",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPek5iWk1TTml2bmVGNElURzhuaVJWcmtQZHVtTUFtRjNFTmVScVRNZU96bklOcV9CeExOZ3pTRFdOalhCYThndThNQ1RhUWVVTkpKb1UwWVR0bmxSLUdGNDcxLTg3dmpsam50UDUzZGxxWlY4OFVqbTNjbU1JbGRuZEVEc2dvSTlTdWxBYmlzT3RINkxp?oc=5",
-        "why": "EY is teaming with Workiva to address CFOs' AI trust concerns, a firm-tools signal you can cite when discussing AI and trust in interviews."
+        "id": "8973e8baeae6",
+        "title": "Efforts to tame AI in audit and assurance to accelerate in 2027",
+        "publisher": "Accounting Today",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeVJuclBBNV9ZRlpGUUlsb3dNS1R3a3lZY1Vjak4wM1dpUlBwMHB6RW53eFY3OUdNQjRXQlBzMG1vVTBJR0o5V1MzVWZtY2VXT3NhSHNxOFBDd2trV3MwY0x4SlRaUFVpR1lPTGtlQXZpMUIwSnBubUQzTVBnZDBFNDBPVFVidVpuMi1TUDVSYjZHMnd1T0YtYm1mTllvSXR3S2c?oc=5",
+        "why": "Signals that rules and oversight for AI in audit and assurance are set to speed up in 2027, which will shape the work you'll be trained to do."
+      },
+      {
+        "id": "d803f061fbf2",
+        "title": "World's fourth-largest audit firm in controversy after getting AI to write a report on 'AI benefits'",
+        "publisher": "TechPana",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGJUUlBZYkN5RFR0LW5KVDFoWkpiMFppbGt5czM2WjJ3b0VzdC1jdnBTa204dGV3NGFMTGZzTU1hVmRYeWJyZzYyMU5pRXZEc2hWdzUtS1dZRXFfdkdNVHBNUDEyQ0FhR2xqeEM0dlhiRG1zam9LZ0RSV3VXUUJMOTE5Q05Mb3BuMDA0NHhKNA?oc=5",
+        "why": "A top-four firm faced controversy for using AI to write its own report on AI benefits, a useful example of the quality and credibility risks interviewers may raise."
+      },
+      {
+        "id": "04ec5e809d1d",
+        "title": "KPMG trains audit professionals at its offices in Spain in artificial intelligence",
+        "publisher": "Dem\u00f3crata",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFltQzZNUHp6NVJidEdPa19yZUcyZllRZVk5X3RpWGoxNm5UdV9CQWRQbjhGMnNMbkNNV2JuNE5veFByUHhFVVh2bWdVUVZUM1J5ZkpxZWFYZWZBUElHTjRWVVU5SjU5V2VfVjVBVlJfRXZ0Yk1HX2xuMmJqSEl2Y3NldV9BRXJ5YzIzem12Ml9ObHVSNFBKcmdnck50UTlTS1FySE5pa043dHZrR2NXRktQVHpURGhkcnpN0gHAAUFVX3lxTE1sVVpKRlg0VWxZNlRwQTJGMHVEdEZaTmRSNzJ1LUFQdk9fY3FMc0hnSExFbHU4U29zTDNKM1VVMmthcldQRjZBOFI0MXJqZHdqaVo4XzJobUZ6OFlBQ292VlZmNXVfT194TEJoYk1zblB6TF9tc3hleHJDdEVKTGRyNlZVQndKUFVqYjRNdUF2ckVnYXJoRzRHU0hKRGdsVWR2cUU3U3NJVzh2VDVNRDVXUDcySWNXM2c4eFV1NWxUYw?oc=5",
+        "why": "KPMG Spain is training its audit professionals in AI, showing that AI fluency is becoming a baseline skill for new auditors."
       }
     ]
   },
   "stories": [
+    {
+      "id": "6f604b257843",
+      "title": "Is the Cloud Still Hazy for Accounting Firms? A Decade Later, AI Is the New Fog",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZC0wQzVJbVBTSUEzbXlfNkRpclRaaG1kTzdWMUJCZFZYcWJheExZdXlHbkUtWEJad0FDWEVuek45RlZnT3RBYzh2LVdhUDktTGZBckdjLUhzdWhON3JqSmZ1X1hqdXJGNmlxSEZKNkxHa2dnXzBNM3FTT1dlc3ZDQjAyWmg0RmxQdWRfenRJNlpXV3d5RnU1alFvM1p2T0RMRVNZZzJ6dDJzeS1PRWpUU0R2TEpoZkZzdWdFWXFnSVlad1oyVzZRc0xHYw?oc=5",
+      "snippet": "Is the Cloud Still Hazy for Accounting Firms? A Decade Later, AI Is the New Fog CPA Practice Advisor",
+      "published": "2026-12-21T19:30:33+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-21T22:19:08.745659+00:00"
+    },
+    {
+      "id": "8973e8baeae6",
+      "title": "Efforts to tame AI in audit and assurance to accelerate in 2027",
+      "publisher": "Accounting Today",
+      "seen_in": [
+        "PCAOB",
+        "AICPA",
+        "Accounting Today",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeVJuclBBNV9ZRlpGUUlsb3dNS1R3a3lZY1Vjak4wM1dpUlBwMHB6RW53eFY3OUdNQjRXQlBzMG1vVTBJR0o5V1MzVWZtY2VXT3NhSHNxOFBDd2trV3MwY0x4SlRaUFVpR1lPTGtlQXZpMUIwSnBubUQzTVBnZDBFNDBPVFVidVpuMi1TUDVSYjZHMnd1T0YtYm1mTllvSXR3S2c?oc=5",
+      "snippet": "Efforts to tame AI in audit and assurance to accelerate in 2027 Accounting Today",
+      "published": "2026-12-21T14:39:07+00:00",
+      "themes": [
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-21T22:19:08.745659+00:00"
+    },
+    {
+      "id": "d2c034a21784",
+      "title": "How interconnected risk and AI are reshaping the insurance CRO agenda",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSGFyQkJRVW1xcEMycGhnRGdZRUFWRlNCRFRUVFFIQzBVbm1hcTRQTTlrYms1ZHBZeFg5Q25oaEZQV0xsRFZvMmNuRmNQMEdETjhkZUJNZjZIOHp3anE0eGk0eUdTV2dRY2pNXzM4dDZBM0JsUmlEc3NZM05hajlWc2JRUTc5YXJGNTZQZWVKbDB3ODhUcy1FSy0zNzRWc1hNVkt1SGphNXNyemNfX0ZHRVZlNA?oc=5",
+      "snippet": "How interconnected risk and AI are reshaping the insurance CRO agenda EY",
+      "published": "2026-12-21T12:32:39+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-21T22:19:08.745659+00:00"
+    },
+    {
+      "id": "04ec5e809d1d",
+      "title": "KPMG trains audit professionals at its offices in Spain in artificial intelligence",
+      "publisher": "Dem\u00f3crata",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFltQzZNUHp6NVJidEdPa19yZUcyZllRZVk5X3RpWGoxNm5UdV9CQWRQbjhGMnNMbkNNV2JuNE5veFByUHhFVVh2bWdVUVZUM1J5ZkpxZWFYZWZBUElHTjRWVVU5SjU5V2VfVjVBVlJfRXZ0Yk1HX2xuMmJqSEl2Y3NldV9BRXJ5YzIzem12Ml9ObHVSNFBKcmdnck50UTlTS1FySE5pa043dHZrR2NXRktQVHpURGhkcnpN0gHAAUFVX3lxTE1sVVpKRlg0VWxZNlRwQTJGMHVEdEZaTmRSNzJ1LUFQdk9fY3FMc0hnSExFbHU4U29zTDNKM1VVMmthcldQRjZBOFI0MXJqZHdqaVo4XzJobUZ6OFlBQ292VlZmNXVfT194TEJoYk1zblB6TF9tc3hleHJDdEVKTGRyNlZVQndKUFVqYjRNdUF2ckVnYXJoRzRHU0hKRGdsVWR2cUU3U3NJVzh2VDVNRDVXUDcySWNXM2c4eFV1NWxUYw?oc=5",
+      "snippet": "KPMG trains audit professionals at its offices in Spain in artificial intelligence Dem\u00f3crata",
+      "published": "2026-12-21T12:16:35+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-21T22:19:08.745659+00:00"
+    },
+    {
+      "id": "27c876e56b82",
+      "title": "Advancing Healthcare Workforce Productivity Through AI-Enabled Solutions",
+      "publisher": "kpmg.com",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQnkycFM2QmViTE9xM1BueGppeG9xOG5BVlZMejhTcW5reUNpTXRmMC1lT3hLQkF0eWhoeXVvSXFfRU1aQXp5dm9CaWw0dU0zNVZneVMxMjZ6OXFsOUR3Vkl0SXp4Tmp0bVMxMU9laUxTT3g1NGI2MDRGd0RQNzMySDMwMWVhTWtHeGh0a2Fmc3NkN0d0UV9DMUlvWkFSNVJndWwwNS1YZDFoVnItYkNRWHRmRklBd2FT?oc=5",
+      "snippet": "Advancing Healthcare Workforce Productivity Through AI-Enabled Solutions kpmg.com",
+      "published": "2026-12-21T05:30:51+00:00",
+      "themes": [
+        "Firm tools",
+        "Skills & careers"
+      ],
+      "first_seen": "2026-12-21T22:19:08.745659+00:00"
+    },
+    {
+      "id": "89102dfe7833",
+      "title": "Deloitte India launches NVIDIA-powered digital twin for AI data centres",
+      "publisher": "TechGig",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWUdaQ2RBSklNMVJ5WGdMQ1h5WDd3NW1lb1RmNElsLVF5V1Z0ZUxFSm9lMllKY2dVMVlMcmJYLThVdkthZS1RQ2NaUEk5WFpSdDA0NFBqWXpfaUdkTU1GNm41TGlzWHAzcERNOE12bFI3YjhNYmRuaHhWM0VfN05GN29aV05WWGxZcjdJVlVCMzd5WS1mTzlsaU42eWJFWE1XTW9pdUMwcW1fZ3FNUEpZLU1nb20xc2hLZkFkNmFLTXZfdzV2Z2fSAcsBQVVfeXFMTk1Ea2V1THNDWU8yNFRlZzA2T1JERGZBdmNvdVRCb2tMSHJ5ZjM5RkNiZ3l6alRNTDZxeDlVT0dldnlaWHZaNDRYOXNkQW9UcnA2cWgtUmNjSjFnSlZuSHRVMUdwS1FrUUsxZmpoY1RlT3hYQ2dialhvb2pYcHNlbDE3V0Y5VE00czVjYVRndzR5dzJvUGZVbHJ3NmFRSGdyRkZLSWFkSkZWQzlmLUctYi0yMmE2TERhUGpGa09TLTF3R0ZZdU16Rlh6T28?oc=5",
+      "snippet": "Deloitte India launches NVIDIA-powered digital twin for AI data centres TechGig",
+      "published": "2026-12-21T04:53:07+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-21T22:19:08.745659+00:00"
+    },
+    {
+      "id": "eb4f4282cfd6",
+      "title": "How CFOs Can Free Senior Finance Talent From the 'Human Middleware' Trap and Turn AI Into Measurable ROI",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQS3pMYjdrY1BlempwS19hSjlfTmlGOGhXWmp5WF9qUWpDMER2dWNKOThEVjNzTVJjRENSQTEwTDZnWnhhbHE3WmVHMDl3aHVwUFZmaG5Bc2FwSFlYZFhfVDJWdlpscVVzU1RSWXQzcGZqc1JnaXY1dDRWbUxndHJabGtkM20xWF94cWtKMm1VTWJSQVhhUmZ5bkpfbElKRnF3dHMyUU0tRkQ0c0FTWG9YQ0REZHhZQTZLR3ZOY0VkanhleGdub0s5ZVhycy1uQ3FHalhfcW5wMUhuU0Y0TWJiUk0yVDlFdy1Hck1Hcw?oc=5",
+      "snippet": "How CFOs Can Free Senior Finance Talent From the 'Human Middleware' Trap and Turn AI Into Measurable ROI CPA Practice Advisor",
+      "published": "2026-12-20T23:22:47+00:00",
+      "themes": [
+        "Skills & careers"
+      ],
+      "first_seen": "2026-12-21T22:19:08.745659+00:00"
+    },
     {
       "id": "6fa99c3a260e",
       "title": "EY and Workiva Unite to Solve the CFO's AI Trust Problem",
@@ -36,6 +160,21 @@
         "Firm tools"
       ],
       "first_seen": "2026-12-20T18:58:28.980834+00:00"
+    },
+    {
+      "id": "d803f061fbf2",
+      "title": "World's fourth-largest audit firm in controversy after getting AI to write a report on 'AI benefits'",
+      "publisher": "TechPana",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGJUUlBZYkN5RFR0LW5KVDFoWkpiMFppbGt5czM2WjJ3b0VzdC1jdnBTa204dGV3NGFMTGZzTU1hVmRYeWJyZzYyMU5pRXZEc2hWdzUtS1dZRXFfdkdNVHBNUDEyQ0FhR2xqeEM0dlhiRG1zam9LZ0RSV3VXUUJMOTE5Q05Mb3BuMDA0NHhKNA?oc=5",
+      "snippet": "World's fourth-largest audit firm in controversy after getting AI to write a report on 'AI benefits' TechPana",
+      "published": "2026-12-19T10:36:49+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-21T22:19:08.745659+00:00"
     },
     {
       "id": "2f3fa0f667b9",
@@ -81,6 +220,21 @@
         "Other"
       ],
       "first_seen": "2026-12-20T18:58:28.980834+00:00"
+    },
+    {
+      "id": "4437d4c0a964",
+      "title": "Deloitte beats out four to win $11M Air Force Materiel Command (AFMC) SCRM Assessment task on SCRIPTS",
+      "publisher": "OrangeSlices AI",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeGtERUJwWVV6b0loT2plZVh2TjVhS3JJZnJaY2ltNGthUnZSTE9wVGhwZHI1ZEJkNXE4dVZlY0dValNzTURGRE5mSEZCQ3VLUWVaWDg4ZDB3b0xKVnE2dVdFVGstLTFCMk5aRkFTM3FRczFDclJZUEF5OTVkRDEyT2ZOVUFHUFhmYUVEQS0wS3c1amgtT2tGY1RmVjVTSW8yei1kc2l2QmRpYnpUSkJxVnp3TFVxNUlQaTdSYzlKbzNkSlk?oc=5",
+      "snippet": "Deloitte beats out four to win $11M Air Force Materiel Command (AFMC) SCRM Assessment task on SCRIPTS OrangeSlices AI",
+      "published": "2026-12-19T04:31:11+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-21T22:19:08.745659+00:00"
     },
     {
       "id": "290e4cb05c2e",
@@ -846,6 +1000,21 @@
       "first_seen": "2026-12-16T22:27:13.216651+00:00"
     },
     {
+      "id": "40cb6c29b614",
+      "title": "Three lines of defense in the age of agentic AI",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSjhIMU1aa2pmRVBzZHN0Zy0yMnJGVmd3T2J3S183ZWh0SHVmRms0elF3UDVUZml3b0N2MnlodUVXVzZNdlY0ZUU1YWg3WVB0Y3hUSk1kVnVGWkduRHZRX3N2QXYtS3R3VHJGaXhUb3RiZ0w5RTMyWUh1VjdYMDdiQkwtQmJzZnZDM3EtUHo4QkQ3V2w5aVFxRGRvV0R0XzlKelFuUjMzZjBDc3BOVVV6UllwTlc?oc=5",
+      "snippet": "Three lines of defense in the age of agentic AI EY",
+      "published": "2026-12-16T10:26:42+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-21T22:19:08.745659+00:00"
+    },
+    {
       "id": "8668f16a5e9d",
       "title": "More than one-third of investors first consult with AI before a major financial decision",
       "publisher": "PwC",
@@ -875,6 +1044,21 @@
         "Risk & controls"
       ],
       "first_seen": "2026-12-16T07:15:11.916119+00:00"
+    },
+    {
+      "id": "160c9b9c4ba6",
+      "title": "Transformative AI and the implications for Tax and Legal",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNWxiRi1hUGdEQmFpcXlpWWkteUhHNWxIcHo1bHFhSEFfaldpMmFlQkpFc0ZoZ09WMVJsZlE2cW5oVFdPUzhnWmtuM1ViN1Q2V3NhZTc5aXV2OVYxTVJBR1FUOVRycFR4SnVuMk16ek1LRFdoRUJaSnpsOXF1WFRRdU1qNC1TREdUbElUeUFkeFlYMm9pMHl3Y3RZUW4?oc=5",
+      "snippet": "Transformative AI and the implications for Tax and Legal Deloitte",
+      "published": "2026-12-16T04:07:08+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-21T22:19:08.745659+00:00"
     },
     {
       "id": "13d9a7956c71",
@@ -6065,127 +6249,6 @@
         "Other"
       ],
       "first_seen": "2026-11-22T20:54:05.648331+00:00"
-    },
-    {
-      "id": "354ae2f8cb49",
-      "title": "No More \"Fox Guarding the Henhouse\": Microsoft Joins Adobe, Mastercard, and KPMG to Launch \"AI Transparency Initiative\"",
-      "publisher": "Mashdigi",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObkV1enEtNXhWWHF0ODVhY0ZfWDVDU3lwTThmQjZSODdPRE9WcmVPYTg2SUxpTXZaWGxMd1Y5Y081NllsLUtvV19HOERuNi1WUGFoVkNSMGVKTk01TjlrSWpsWXBZRmlSRDRuRnA2T2VuR2ZNODctbkF5SnI0Z1ppZFBDY1Zma0FJNmRr?oc=5",
-      "snippet": "No More \"Fox Guarding the Henhouse\": Microsoft Joins Adobe, Mastercard, and KPMG to Launch \"AI Transparency Initiative\" Mashdigi",
-      "published": "2026-11-21T15:12:35+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-24T01:57:54.019768+00:00"
-    },
-    {
-      "id": "d1aac90dbe13",
-      "title": "How retail will need to adapt for different agentic futures",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcDVTLVNRX1FoSkhBbi1OQ21SYnJycnBqT2ExSmRLdXhyRk9rdi1ZOUpQR3RhcTlPUDVNM19qZkthUC04N0tnRTZhdHJVNjdCdlFtTk5CZHp4THBpZEhkNVBPQTRQSThKMTR5eXhtSmI5VVhSTF9odUlDNVZEQzREM3JyUWtOcms3UFFBR3ctam5lLTVLUFlYWlB3MThtV25HeGc?oc=5",
-      "snippet": "How retail will need to adapt for different agentic futures EY",
-      "published": "2026-11-21T07:54:37+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-24T01:57:54.019768+00:00"
-    },
-    {
-      "id": "ffeccf06001e",
-      "title": "From AI Adoption to Enterprise Value with Agentic AI",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa055dTJzT2ZGZHNxVnFydTFFOHVadDJrcGZEczNtSDJUN0FValhZNWlfR1A3cGVCbkNMemJMWk1ucHZxNXltZEMwcjRWOWZTUW0yNnRBb2ZpazZNcFVIVEtsQkZoRy1KcEF3NkRydFNoWFdVQjZzdkp0ckdWbmt0anJoOXhkaXBncUtYekN1TmcxOXRHOU5FcFlrcS02YXVG?oc=5",
-      "snippet": "From AI Adoption to Enterprise Value with Agentic AI EY",
-      "published": "2026-11-21T07:54:34+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-21T20:42:57.820660+00:00"
-    },
-    {
-      "id": "3353db40b99a",
-      "title": "Five ways banks turn GCCs into AI value engines",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM29UR0FLLVJWT2FKMjRNNC0yZEZMazE0X0RUUkdYQXpCNC1YWXQxVWpmX0REOUljVjVyaURFQUxjUEFVVldUQWN6eXZpeU9kb0xQRVhFdlRXZ1pQTHJpNWEtdkhfdnV3cy1LMVVVZzdObTg4UURGUkZkLVA4bFJmQlhHSi0wX1hOdzZ4VVEyUWRYLTF5Rl9ZS1lNVmdKQThFbExZay1nMWwyYWFWR3U3YnU3LUd6anp3eWViSjFVUQ?oc=5",
-      "snippet": "Five ways banks turn GCCs into AI value engines EY",
-      "published": "2026-11-21T07:54:32+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-22T20:54:05.648331+00:00"
-    },
-    {
-      "id": "b35407053828",
-      "title": "How insurers can scale AI amid diverging regulations",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb3pSYmtlUzRzVUNUQ194a2t2VVV4dTRVekNhUzFWZTFiNUFWQl95ZERmcTFGS1E5ZmRUa3A3aWY0YkxHbGVOcWxsOElhNnk3azZwWlFQcW9qdlVSRGk2X05JZ05peWRHWmMxMUw5U2hQN2RWYzFpSVZzcWpHVlNHbGhrQ2NYdnBrTDFNMzRKNHlEZ1R1Z2U5RDlB?oc=5",
-      "snippet": "How insurers can scale AI amid diverging regulations EY",
-      "published": "2026-11-21T03:19:56+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-27T23:06:12.147667+00:00"
-    },
-    {
-      "id": "f153c3c5c479",
-      "title": "AI strategy for growth and competitive advantage",
-      "publisher": "PwC",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42Uk90TFh4Z1ItRHZMai1VWTF0elJYX0ZZWV95Z3hFMXFNTVJoc1cxVWdkb0JYaXNoRHBlVV93eXg1ancyUFpDX0puNk1Dd2d3X1RPMzFfSnVTZ0lCLXRJZUxfbktma3N1aGg4ZWZIQVZqeG9VMm1KNA?oc=5",
-      "snippet": "AI strategy for growth and competitive advantage PwC",
-      "published": "2026-11-21T01:09:46+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "0167010ca5c4",
-      "title": "How AI jobs are reshaping customer demand and business growth",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Ib2JhcVp2Yi1TM2s5ZVdxNDFieWFTb0pSemVhSGVWQnQ3QW9rOUU1UWE2a0RBdE1lREx3TFZUV21TSVZaRTg1N29CVTR2SEV0SlhMQ2NDMjRyV2RLeHphZWdXRlpxVmhCa0t4S2FXYmdCZmVjN19QTHZ3?oc=5",
-      "snippet": "How AI jobs are reshaping customer demand and business growth EY",
-      "published": "2026-11-20T22:26:35+00:00",
-      "themes": [
-        "Firm tools",
-        "Skills & careers"
-      ],
-      "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "176770b3fe8b",
-      "title": "How AI Risks Can Affect Accounting Firms\u2019 E&O Insurance",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdmpkRnJBLWozUDUwdWtoOGJJOUZIQVR1NWRxMERqdzllR3ZWeGdWYUR4T3doVmxQM1RCWUViakljV3IwUkdJM3lQeHdqeVVLSjd4TmlDWDNDcWkzUkEyN2VjazctRlBYU1pxc2ZGTEI1bFhfS2hJTWVhbE9BZExBMTNHclNDTkNLX0RrWkhfUEtEdkRtcHlmdHJRZkRGY2lYMlgxc1JuNkswQ1k?oc=5",
-      "snippet": "How AI Risks Can Affect Accounting Firms\u2019 E&O Insurance CPA Practice Advisor",
-      "published": "2026-11-20T19:30:29+00:00",
-      "themes": [
-        "Risk & controls"
-      ],
-      "first_seen": "2026-11-20T22:04:14.110971+00:00"
     }
   ]
 }
