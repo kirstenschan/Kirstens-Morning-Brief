@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-21T22:19:08.745659+00:00",
+  "updated": "2026-12-22T20:38:28.561874+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -10,32 +10,108 @@
   ],
   "recap": {
     "written_by": "ai",
-    "quick_take": "Standard-setters and regulators are expected to tighten oversight of AI in audit, while Big Four firms train staff and face scrutiny over how they use AI themselves.",
+    "quick_take": "Today's news is light on regulators, but it shows AI agents moving into real accounting work and raises open questions about who is accountable when they get it wrong.",
     "standouts": [
       {
-        "id": "8973e8baeae6",
-        "title": "Efforts to tame AI in audit and assurance to accelerate in 2027",
-        "publisher": "Accounting Today",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeVJuclBBNV9ZRlpGUUlsb3dNS1R3a3lZY1Vjak4wM1dpUlBwMHB6RW53eFY3OUdNQjRXQlBzMG1vVTBJR0o5V1MzVWZtY2VXT3NhSHNxOFBDd2trV3MwY0x4SlRaUFVpR1lPTGtlQXZpMUIwSnBubUQzTVBnZDBFNDBPVFVidVpuMi1TUDVSYjZHMnd1T0YtYm1mTllvSXR3S2c?oc=5",
-        "why": "Signals that rules and oversight for AI in audit and assurance are set to speed up in 2027, which will shape the work you'll be trained to do."
+        "id": "c84f955e853b",
+        "title": "When AI acts on its own, who is responsible for mistakes?",
+        "publisher": "Deloitte",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ1BSSEVFZVBuc0gwNGd1a3VVTFRNTnNVT0hrRlI3UVd0LUZwSjktUnBpMVVQR09rZ0JhbG9VeENOSXJpSU1tMzFSV0s2SWg0MlgwWGg3Z2JxMDhlS2wySkRkVDdKa2NJNHdOQmswSjVaa0RHOE5paFlaM196SjdSamdpVF8xbEF6QnVRek4wRQ?oc=5",
+        "why": "Accountability for autonomous AI errors is central to audit risk and controls, and it's a strong topic to raise in interviews."
       },
       {
-        "id": "d803f061fbf2",
-        "title": "World's fourth-largest audit firm in controversy after getting AI to write a report on 'AI benefits'",
-        "publisher": "TechPana",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTGJUUlBZYkN5RFR0LW5KVDFoWkpiMFppbGt5czM2WjJ3b0VzdC1jdnBTa204dGV3NGFMTGZzTU1hVmRYeWJyZzYyMU5pRXZEc2hWdzUtS1dZRXFfdkdNVHBNUDEyQ0FhR2xqeEM0dlhiRG1zam9LZ0RSV3VXUUJMOTE5Q05Mb3BuMDA0NHhKNA?oc=5",
-        "why": "A top-four firm faced controversy for using AI to write its own report on AI benefits, a useful example of the quality and credibility risks interviewers may raise."
+        "id": "20333082fdac",
+        "title": "Morgan Stanley says its AI agent processed 18,000 accounting mismatches in its first month",
+        "publisher": "Superpower Daily",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ1dCRlNsT0dnMHIySGUyX0U3Q3dBSy1rVlJuMFRsMjNkdXNlTm01RVBvRlNwOFloMWdGOVZfT0lBOFlOTjVGVHlPT0xvUnNKMk9rcEw1TnFkb0JJeFRpOGduMW1MM1paWU1NdzlSZEpJaWFPeXFvVnN4WkJ1enFxUUxZVXRtUFA2cC1fWDBMWFAyOEFlNi0yc2hoYmM0NVN2UGRVNjRKNEdRN29zQmkybUFOaXR2VnZpbjJ6YVBNZnpndw?oc=5",
+        "why": "A concrete example of an AI agent handling 18,000 accounting mismatches shows the reconciliation work you may be auditing or once did as a junior."
       },
       {
-        "id": "04ec5e809d1d",
-        "title": "KPMG trains audit professionals at its offices in Spain in artificial intelligence",
-        "publisher": "Dem\u00f3crata",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFltQzZNUHp6NVJidEdPa19yZUcyZllRZVk5X3RpWGoxNm5UdV9CQWRQbjhGMnNMbkNNV2JuNE5veFByUHhFVVh2bWdVUVZUM1J5ZkpxZWFYZWZBUElHTjRWVVU5SjU5V2VfVjVBVlJfRXZ0Yk1HX2xuMmJqSEl2Y3NldV9BRXJ5YzIzem12Ml9ObHVSNFBKcmdnck50UTlTS1FySE5pa043dHZrR2NXRktQVHpURGhkcnpN0gHAAUFVX3lxTE1sVVpKRlg0VWxZNlRwQTJGMHVEdEZaTmRSNzJ1LUFQdk9fY3FMc0hnSExFbHU4U29zTDNKM1VVMmthcldQRjZBOFI0MXJqZHdqaVo4XzJobUZ6OFlBQ292VlZmNXVfT194TEJoYk1zblB6TF9tc3hleHJDdEVKTGRyNlZVQndKUFVqYjRNdUF2ckVnYXJoRzRHU0hKRGdsVWR2cUU3U3NJVzh2VDVNRDVXUDcySWNXM2c4eFV1NWxUYw?oc=5",
-        "why": "KPMG Spain is training its audit professionals in AI, showing that AI fluency is becoming a baseline skill for new auditors."
+        "id": "9cf7b397cce6",
+        "title": "Digits Brings Agentic Accounting to Students, Professors",
+        "publisher": "CPA Practice Advisor",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVFgxY0h5TkFHRTlkU3d3c2NiV0doMU5pM1JmQWxEbVAzNjlHb19iU1ZrYVgySHRDdXU2cUFrZjMxLXNZallRS0Q2dnNEU1U0VmxBZEtXcm1PaTd4alh5QjExdVdud1k1U1FtTkw2V3pMWm5rYXdha0otOTlidTJLTWgwMm1SYmZpQV84Q0Y4ZGk2TjVVdHE0Qmp2SWdKdVlzcXh5SlJyU0dsMzN5QWc?oc=5",
+        "why": "Agentic accounting tools are reaching students and professors, so firms may soon expect you to arrive already familiar with them."
       }
     ]
   },
   "stories": [
+    {
+      "id": "9cf7b397cce6",
+      "title": "Digits Brings Agentic Accounting to Students, Professors",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVFgxY0h5TkFHRTlkU3d3c2NiV0doMU5pM1JmQWxEbVAzNjlHb19iU1ZrYVgySHRDdXU2cUFrZjMxLXNZallRS0Q2dnNEU1U0VmxBZEtXcm1PaTd4alh5QjExdVdud1k1U1FtTkw2V3pMWm5rYXdha0otOTlidTJLTWgwMm1SYmZpQV84Q0Y4ZGk2TjVVdHE0Qmp2SWdKdVlzcXh5SlJyU0dsMzN5QWc?oc=5",
+      "snippet": "Digits Brings Agentic Accounting to Students, Professors CPA Practice Advisor",
+      "published": "2026-12-22T19:13:16+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-22T20:38:28.561874+00:00"
+    },
+    {
+      "id": "091bf748ae2b",
+      "title": "Your CAS Technology Stack in the Age of AI",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUFdSNXcycFNJUnpBbzVWclBReWtKQi10X2VrTDBJRHR3UTYyQ1QxeXpDZVc2am5DX2pTdklsbG9VcTdoTU1lM0hDTzZSV0NWdXR3bEpEWjFZREJhVFpLSVpXNVg0VExYVUZDVEtER1pPR1lHQWpxOVVvNkFiazMtOXliaTR2SkozU2VNZEFCTG5Ec1lPUzZVZ1hDYXY?oc=5",
+      "snippet": "Your CAS Technology Stack in the Age of AI CPA Practice Advisor",
+      "published": "2026-12-22T15:12:28+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-22T20:38:28.561874+00:00"
+    },
+    {
+      "id": "79aa92c7d0a0",
+      "title": "Companies spending $1 on AI for every $156 on human workers",
+      "publisher": "Accounting Today",
+      "seen_in": [
+        "Accounting Today",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMF9TQ2JVM3otclRpLTVWcGVPTXN1bWVyU2tIS1NWdWR0X05kUl9WYjdmQ2I0bGZuRzg5d1A0Tnl4NWVqZkxpWFgxSUltTldEaUxpd0xBWGdWTEZSWmRZOGU1QXo1RUZCLWF3WGtJUUpLdFNDSXM1cV9YSlN5RnlMSG0xTjlYSWJNRVh3dk8zYzlsZ3Z0NWFtTWR3?oc=5",
+      "snippet": "Companies spending $1 on AI for every $156 on human workers Accounting Today",
+      "published": "2026-12-22T14:00:00+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-22T20:38:28.561874+00:00"
+    },
+    {
+      "id": "b3a14b43d96a",
+      "title": "Why I Wrote a Book About the Psychology of AI Adoption",
+      "publisher": "International Accounting Bulletin",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSE82UEJ2bHdOcmEwdC13ODJEdk9QVy1wREstVDZTbjhNSEQ1UnA4c2Nsa3VtVkdLRzJ5b1JiQVpsZVFSaDd1RDBEcWlvbmpKSWhiU2RXV1ktTlRvdFNOV21ub0w2SjhfRm1TWmRrX284UHNGOEoyb0IxN1dLckpPNWtERGpRMHd3OWFJcVdPOGI?oc=5",
+      "snippet": "Why I Wrote a Book About the Psychology of AI Adoption International Accounting Bulletin",
+      "published": "2026-12-22T08:00:13+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-22T20:38:28.561874+00:00"
+    },
+    {
+      "id": "735ef3214764",
+      "title": "The Five Questions Every Investor Should Ask Their Financial Advisor About AI",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUTVGcEp3OGNxem9fUFN1ay1UUXpVZDdkV1ZNYmpGRHRPS2xYMkNuNGY4ZThNVGpJYlFUS1hZOXMyeFRabmxVelY4RUliRnkySXltdnpmcXVBVmp1TUFSR3RyOTRrTEtMekMyQ2xhUGVTX0pXeU5qU3M5V3Z2VlRKdGlBRFA5NlBCUWd2UHpOVjZNUUNXTDdzOFZ5ZThfRnNSMTVCZEIwdGpIeDJ4bGFtWmx2VVJ4OGY3VEJyWjdsUzN6eXY2YlNDSU1Kcw?oc=5",
+      "snippet": "The Five Questions Every Investor Should Ask Their Financial Advisor About AI CPA Practice Advisor",
+      "published": "2026-12-21T23:58:48+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-22T20:38:28.561874+00:00"
+    },
     {
       "id": "6f604b257843",
       "title": "Is the Cloud Still Hazy for Accounting Firms? A Decade Later, AI Is the New Fog",
@@ -271,7 +347,8 @@
       "title": "Friday Footnotes: AI Makes PCAOB Push Out Rare Year-End Guidance; BDO Admits It Messed Up Its Own Numbers | 12.18.26",
       "publisher": "Going Concern",
       "seen_in": [
-        "PCAOB"
+        "PCAOB",
+        "General"
       ],
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaGZmbTVhc0txbzRNYVRrbE15WmdQd2VEaEUzc1ZNaHF6cmlVQzg0dDZDb2N1SGlKakxmSGRWbkp2aFdiOWxBY2lfaTdZMGltY2lOQlR6UnJVZFFNUkxlR0cwaUJIM05CWDE3TWNXMzVYMXI4TEZDMUZMYU4xMkZHTDFRNHdMXzh0WmZlMXhTVy1oVGZKNU9ZeGdYaDB2ODdjR0RHMEZILWt4V1JXUUhqMFZEZUVBa3B5UkV5bUtrLXM1SFdhZWxCUTBSbWI1MGZoZzFyczRMSVM0Zw?oc=5",
       "snippet": "Friday Footnotes: AI Makes PCAOB Push Out Rare Year-End Guidance; BDO Admits It Messed Up Its Own Numbers | 12.18.26 Going Concern",
@@ -326,6 +403,21 @@
         "Risk & controls"
       ],
       "first_seen": "2026-12-18T19:23:37.556235+00:00"
+    },
+    {
+      "id": "20333082fdac",
+      "title": "Morgan Stanley says its AI agent processed 18,000 accounting mismatches in its first month",
+      "publisher": "Superpower Daily",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ1dCRlNsT0dnMHIySGUyX0U3Q3dBSy1rVlJuMFRsMjNkdXNlTm01RVBvRlNwOFloMWdGOVZfT0lBOFlOTjVGVHlPT0xvUnNKMk9rcEw1TnFkb0JJeFRpOGduMW1MM1paWU1NdzlSZEpJaWFPeXFvVnN4WkJ1enFxUUxZVXRtUFA2cC1fWDBMWFAyOEFlNi0yc2hoYmM0NVN2UGRVNjRKNEdRN29zQmkybUFOaXR2VnZpbjJ6YVBNZnpndw?oc=5",
+      "snippet": "Morgan Stanley says its AI agent processed 18,000 accounting mismatches in its first month Superpower Daily",
+      "published": "2026-12-18T18:40:19+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-22T20:38:28.561874+00:00"
     },
     {
       "id": "c4aa1d8aaaae",
@@ -388,6 +480,21 @@
         "Firm tools"
       ],
       "first_seen": "2026-12-18T19:23:37.556235+00:00"
+    },
+    {
+      "id": "c84f955e853b",
+      "title": "When AI acts on its own, who is responsible for mistakes?",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ1BSSEVFZVBuc0gwNGd1a3VVTFRNTnNVT0hrRlI3UVd0LUZwSjktUnBpMVVQR09rZ0JhbG9VeENOSXJpSU1tMzFSV0s2SWg0MlgwWGg3Z2JxMDhlS2wySkRkVDdKa2NJNHdOQmswSjVaa0RHOE5paFlaM196SjdSamdpVF8xbEF6QnVRek4wRQ?oc=5",
+      "snippet": "When AI acts on its own, who is responsible for mistakes? Deloitte",
+      "published": "2026-12-18T08:00:00+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-22T20:38:28.561874+00:00"
     },
     {
       "id": "c866846f9bfa",
@@ -770,6 +877,21 @@
         "Firm tools"
       ],
       "first_seen": "2026-12-17T19:28:58.593204+00:00"
+    },
+    {
+      "id": "d5928ae47dea",
+      "title": "Businesses within the Technology, Telecoms and Media industries lead on GenAI workplace adoption",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRmRnaUZVM0N3ZDJvZjBzXy1kVEp2QjRkRGVCem1ocnZLZjBGcldWOEhqQ0ljQUpGSVBvR2ZxX0tEY3d5bXN0bTE1aU5uQUhGa3o3YUVNWFczQ2ZEUlNVeC1sLWNzbzlob01XVk42ZW9HTEI4bFk5M3o4azVOZGhEanRYLTQ5S2RvdzVpSU9QMWtMdEdDWUVzYUU1NUJPZDZCQTJHWC1ZWm9JZmpuUTZoblc2Sms0SVdUWWJtbw?oc=5",
+      "snippet": "Businesses within the Technology, Telecoms and Media industries lead on GenAI workplace adoption Deloitte",
+      "published": "2026-12-16T22:30:11+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-22T20:38:28.561874+00:00"
     },
     {
       "id": "b8ea971ccf24",
@@ -6204,51 +6326,6 @@
         "Firm tools"
       ],
       "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "428085373752",
-      "title": "AI Erodes Junior Roles in Legal, Accounting Fields",
-      "publisher": "\uc870\uc120\uc77c\ubcf4",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1lwaUZ1UFg3ZHlwb1loYXRVbTRzLXNkeXVtX1JfcEt1V01nRHBNTnNZV0lwNl9saVBOckpVN0pnMlJJLXZ1MXIzanowZzB3dThoQ0VpRW9FQlZSdzItTGpSS3lyOTEtRkZjdWlnSUJFTHR0STdYV2FIVXVUQnZ6WkVrOU1YRlJs?oc=5",
-      "snippet": "AI Erodes Junior Roles in Legal, Accounting Fields \uc870\uc120\uc77c\ubcf4",
-      "published": "2026-11-22T15:51:13+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-22T20:54:05.648331+00:00"
-    },
-    {
-      "id": "3fd46b86d0e3",
-      "title": "Survey Finds AI Use Widespread Among US Accountants",
-      "publisher": "Wisevoter",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbWdPQ3diNnl1OXY0MUtVVUFvQjYwa2ZWSWxnc1RKTVoxcHoxcFJPR0lQRld3NzZYemZvVDhnaTJhQUpXS0JKRFlKSHcwXzJNWF85QVlvWjd0MmM5NnFrMGRWMnp3ekF6X0M4MHBnbzFtMzB6Q0J2TTMzVEkyUnYxSw?oc=5",
-      "snippet": "Survey Finds AI Use Widespread Among US Accountants Wisevoter",
-      "published": "2026-11-22T10:23:54+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-22T20:54:05.648331+00:00"
-    },
-    {
-      "id": "e078536d8abe",
-      "title": "Accounting firms are racing to use AI. Most still lack the infrastructure to make it work, according to a new report.",
-      "publisher": "Business Insider",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRmQ5N0RUTkhsM3NJS2VLVGdIaEh2TkpVdUlJWERvMFVXbDJVR2I3RVg4akZNc0J2S19XQmVmeUpQZnljQ2h4Z2R3UUlnXzF2WnZhMHlVSXU4T1FTeDY3OHhaQml0VW9ScWlzVG81elVhOGdlbGswdkM3cVY5U1JxR1QzNmNyUGFFNnBsVXNNRWgwUFJ2aDEwYVYyVkpnQQ?oc=5",
-      "snippet": "Accounting firms are racing to use AI. Most still lack the infrastructure to make it work, according to a new report. Business Insider",
-      "published": "2026-11-22T09:45:00+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-22T20:54:05.648331+00:00"
     }
   ]
 }
