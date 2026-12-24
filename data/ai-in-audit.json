@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-23T20:21:20.941314+00:00",
+  "updated": "2026-12-24T20:24:35.215494+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -9,39 +9,148 @@
     "Other"
   ],
   "recap": {
-    "written_by": "ai",
-    "quick_take": "Regulators are weighing AI's effect on audit quality while big firms rework their audit processes and entry-level roles. Expect these topics to come up in interviews.",
+    "written_by": "rules",
+    "quick_take": "10 new AI in Audit stories since yesterday.",
     "standouts": [
       {
-        "id": "8150925352c0",
-        "title": "SEC-PCAOB conference takeaways: AI\u2019s impact, audit quality, and materiality in financial disclosures",
-        "publisher": "Journal of Accountancy",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZjMweG1BZ2loUWMzTnVIejZFR2FFN0h6SHhnQTk5YUo1LUpTbkdKa1IweEExeUhaR3lIWjZNM0pVdGh2dW9iQ3dsYXNzWjVLbUtMUi1IdnFKSGxnQzlNSDhEVW0zVkhDdGp6Y04xOXpJUFd5TmZkakZGSTBlWDlyVGxMVTh0aXp4X3J6cHlzRDJIM1dDd21PYjlXcXVlU3Y0ZGtqVjh0cjhYVmp0ekJRSW8teXc0Z1JZWFJTdHRheXNpUVBqS2dTa2hTUVRwd3VIUWl6QVRlSXBBdmoxVHRIcGw1V2U?oc=5",
-        "why": "SEC and PCAOB officials discussed AI's impact on audit quality and materiality, which shows where oversight and exam expectations are heading."
+        "id": "69b3c2a9520d",
+        "title": "Your Client\u2019s AI Tool is Now an Audit Question",
+        "publisher": "CPA Practice Advisor",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUllKdmJiaGoxTGluUmtjWnMxVDUtNW1rUko0UlduOHBGdkhzUl9jRnNEUG0xNlFDQVl1al9UZlk4N2FOU19YcXZRZ0I4ZVhCN1BPYzdhRHkyZlRiQnRWWlltMFlEaWt1V1lVWHFRLWhUNFh4WjRMb2t6Qjd6NkcwTGx1V01ZT09nOVZEN1NxOXNJTXNGRkhlNHRwcGxWUU1u?oc=5",
+        "why": "Themes: Firm tools"
       },
       {
-        "id": "37c27a896340",
-        "title": "How AI Is Changing KPMG\u2019s Auditing Process",
-        "publisher": "WSJ",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZE0xMnJMNVJMVU5EM0I5NHRSbWR0WDNqSXB6NW5LOWxVV1VGWEhjUDJUZDdNQzdnaV9od2VVNldLYzRHR1FnMjhEZFVwb1ZyaWx6WnBKRk5zdVVKeFBfc0xBQXhMR1BPMS02VWVYbWQ5X2ZZRmVtZWZfZGxYbW4wdHUzV1lKam04eEE?oc=5",
-        "why": "WSJ reports on how AI is changing KPMG's audit process, a concrete example of Big Four tools you may use and can discuss in interviews."
+        "id": "d0b6db210bb3",
+        "title": "KPMG Norway picks Oslo's Crunched, a $6.5M YC startup, for AI audit work",
+        "publisher": "Dealroom",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZzlMdVFlVUlYa2UwYjMyZHVhdDFtMUtWUnVzb3J2bVh0R2I1dU5CZ0pIaDNDSnAwbkVfU2RIeXRIZkFVRllYMGIzSE1haktqVjYtRFhsZWZWQ1lsODNsRE41MFZnYWNMUFZDVFdwR2ZGV1NXZEQxMXJsSGIwdnk5T1pQeDRwY2RpWGYwaFd0R00ybGhpUWdULXNWN0Nld204amstLWZn?oc=5",
+        "why": "Themes: Firm tools"
       },
       {
-        "id": "b4e7ee7ca106",
-        "title": "AI Seniorization of Entry-Level Jobs: PwC 35% vs -10%",
-        "publisher": "explainx.ai",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMnQwNlliaE1UTWZBdGk4bmhKamZXb210SnNYd08yRF9zZ0FjMWJRM3JxSVJzX2VweEpYMWY3SVdzRXRPVHpuc2JOSzBBc3hnZExuMW53LUlLU0lySnJfN2x3dlpPcEhnaU1MQl9mcS0xcm9SQl9idS1RelFZQ3dmN2dtVUotQlR2cVNNT00wSll2czFETVFDSE54VDlIUlM4LVRmc2lGYnY0ZDBfWWdyLVpocUs1UW5KckdZOVQzdHVhYUJMVEZzdzJFWQ?oc=5",
-        "why": "The headline points to AI 'seniorizing' entry-level jobs at PwC, which bears on what juniors will do and which skills to build."
+        "id": "7d200bebef44",
+        "title": "South African AI startup takes its accounting tool to Canada",
+        "publisher": "TechCabal",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXRmNEhINkY4eHFlcDRHbGYzQ2NZRWd0b0ZkNE9jTDdDbC1sdGZ6dktwczFyMUJkZW9LZFplRlM4dlg5ZVpmRmZWWFhtNzJDUFVLRFZzR01hYnBMZHdjZ0xvb3BtaF9XeHJUOHFxTlJmWTZsN0JYb3FXMFRGZll5cw?oc=5",
+        "why": "Themes: Firm tools"
       }
     ]
   },
   "stories": [
     {
+      "id": "41001e31ee18",
+      "title": "How AI-native CPA firms are rebuilding the modern audit process",
+      "publisher": "The Business Journals",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY01KR2Z2aldBZC1yMDczbUFXcEJiNVQ0Sk1PYl9tcmlzejRmOUlOaWRBektTcGpFX1paM3BXZVY1M21lRHBZQk12a0doMGRtUnZnOGMtTkdNa3hjZUN6bW9zcW1BVW9lbjFWXzZEOUhPOEhkOVRNTGVWM0ZKY0pMcnVLNDQ3QjBmbkFqOWtfRTBoaUFQakxIN0JyYlNzWmk4SmpyWQ?oc=5",
+      "snippet": "How AI-native CPA firms are rebuilding the modern audit process The Business Journals",
+      "published": "2026-12-24T14:51:00+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-24T20:24:35.215494+00:00"
+    },
+    {
+      "id": "7d200bebef44",
+      "title": "South African AI startup takes its accounting tool to Canada",
+      "publisher": "TechCabal",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXRmNEhINkY4eHFlcDRHbGYzQ2NZRWd0b0ZkNE9jTDdDbC1sdGZ6dktwczFyMUJkZW9LZFplRlM4dlg5ZVpmRmZWWFhtNzJDUFVLRFZzR01hYnBMZHdjZ0xvb3BtaF9XeHJUOHFxTlJmWTZsN0JYb3FXMFRGZll5cw?oc=5",
+      "snippet": "South African AI startup takes its accounting tool to Canada TechCabal",
+      "published": "2026-12-24T11:38:22+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-24T20:24:35.215494+00:00"
+    },
+    {
+      "id": "d0b6db210bb3",
+      "title": "KPMG Norway picks Oslo's Crunched, a $6.5M YC startup, for AI audit work",
+      "publisher": "Dealroom",
+      "seen_in": [
+        "EY",
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZzlMdVFlVUlYa2UwYjMyZHVhdDFtMUtWUnVzb3J2bVh0R2I1dU5CZ0pIaDNDSnAwbkVfU2RIeXRIZkFVRllYMGIzSE1haktqVjYtRFhsZWZWQ1lsODNsRE41MFZnYWNMUFZDVFdwR2ZGV1NXZEQxMXJsSGIwdnk5T1pQeDRwY2RpWGYwaFd0R00ybGhpUWdULXNWN0Nld204amstLWZn?oc=5",
+      "snippet": "KPMG Norway picks Oslo's Crunched, a $6.5M YC startup, for AI audit work Dealroom",
+      "published": "2026-12-24T09:53:20+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-24T20:24:35.215494+00:00"
+    },
+    {
+      "id": "a129c7e43ad9",
+      "title": "Full AI audits could undermine trust in audit firms and their reports, warns Grant Thornton",
+      "publisher": "Compliance Week",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWGJocXRfaEsyU0dFYktVVU9jdFJxaVkwR2E1Y0t3dXJDczRGWU02ZGEtak1SSF9nMDR0Y01GalM1RzEwZ2ZPNmhuQ1ZBblNnb0N0eHRqYVM0cndHWFdNNXFsWjVTMFY4N1FkVmpMUi1reHBOV1FIUWNzcVI4ZGJVek9EXzZrOVZkMU1ldkMxRjVIeVhwQlRObXg1bnU0RExRR3BMSkduLXh2dHZ3NEQxY0ZpdjZ3cEdsZ1hLRHFhakhfdE5IcDNnQnVoU3JFWWFIZ21ka0t6cGRGQQ?oc=5",
+      "snippet": "Full AI audits could undermine trust in audit firms and their reports, warns Grant Thornton Compliance Week",
+      "published": "2026-12-23T23:58:29+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-24T20:24:35.215494+00:00"
+    },
+    {
+      "id": "0ff739fb65c4",
+      "title": "What Your Written Security Plan Should Say About AI",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeUptdHZYWkQ4NldUWUQtQ1dhZW5KbU9oUDJtZUlCd2VjOWl4RW5oM3J6VW94TW1DYVdfUW1pVjhZVVpEdzlUY3NqNEh5U3BBajBtZk5JME90dmlLSTdOc21vb0h2VkFKalNaXzY1ZUk3OGVMMi1vbmgtLW1mRjVTRkwzR2pxbUxnMmFtU1NzQlhia2R6NlNIaDBHeWdQUThUNFJ1RjlIM2E?oc=5",
+      "snippet": "What Your Written Security Plan Should Say About AI CPA Practice Advisor",
+      "published": "2026-12-23T23:50:06+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-24T20:24:35.215494+00:00"
+    },
+    {
+      "id": "7a00f196aa46",
+      "title": "The Hidden Cost of Document Automation: How Accounting Firms Can Avoid Unbillable Review Hours",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdVZZR1ZvNklDN1JFZlZzUFBNWkdPUEpXVV9OZjlhTDhSeEd5dTFmeDIyOFBGb1JPVUNqdEJEc0JwTFQyR2tJaWJZWmpQbURpeU1Yc21sSXdZeVAtYUU4T3cyTUo0RWVfeHpjR2FNVmFlUmFPMkcyZmxvRUJHRkgyUGhpbEdQNWZaNWRVZ1RhMmlKc1J1bUNmUGRNdTE0TjZwTERka3l1dDM5cmN6Z0J6cXkyY3F4Nm5hd25tdDB3MGtaU0tJMDJfRU1YRTFPNHY1cWp1d2VDVlREYXRBSy05LQ?oc=5",
+      "snippet": "The Hidden Cost of Document Automation: How Accounting Firms Can Avoid Unbillable Review Hours CPA Practice Advisor",
+      "published": "2026-12-23T23:02:37+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-24T20:24:35.215494+00:00"
+    },
+    {
+      "id": "69b3c2a9520d",
+      "title": "Your Client\u2019s AI Tool is Now an Audit Question",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "PCAOB",
+        "CPA Practice Advisor",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUllKdmJiaGoxTGluUmtjWnMxVDUtNW1rUko0UlduOHBGdkhzUl9jRnNEUG0xNlFDQVl1al9UZlk4N2FOU19YcXZRZ0I4ZVhCN1BPYzdhRHkyZlRiQnRWWlltMFlEaWt1V1lVWHFRLWhUNFh4WjRMb2t6Qjd6NkcwTGx1V01ZT09nOVZEN1NxOXNJTXNGRkhlNHRwcGxWUU1u?oc=5",
+      "snippet": "Your Client\u2019s AI Tool is Now an Audit Question CPA Practice Advisor",
+      "published": "2026-12-23T21:47:20+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-24T20:24:35.215494+00:00"
+    },
+    {
       "id": "b227281d247e",
       "title": "Hub Group sinks 14% as Ernst & Young declines to stay on as auditor",
       "publisher": "MLQ.ai",
       "seen_in": [
-        "EY"
+        "EY",
+        "General"
       ],
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVlk0T3dQTDJqb3NKQTMyMk8yN2l4YWEydmJJY2VFVTh0UTJRYXEzVEZjbFUycUVOUC1SXzhnMmVCS1dlLUJBUS1EU3FyYkJWMnN1c2J1WXBtbXA2ZUp4VFRTbTNDQzVwZ3FBSENucFl5dUs3dlNHbVVBN1dreFJPSlpJTllvZU1ncjZOYVhR?oc=5",
       "snippet": "Hub Group sinks 14% as Ernst & Young declines to stay on as auditor MLQ.ai",
@@ -67,11 +176,57 @@
       "first_seen": "2026-12-23T20:21:20.941314+00:00"
     },
     {
+      "id": "a6545ab10555",
+      "title": "South Korea's Accounting Industry in 2026: Trainee Crisis, AI Shift, and Shorter Inspection Cycles Top the Year's 10 Biggest Stories",
+      "publisher": "BigGo Finance",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04cmZBWFF0bFJfbVBfdEtxeWVlLVBrQmFyanVaTG01RDNCc2M2Y0JxR2hQdXNmWnVaQ04yTmVwYU1qeFFybkxxNkQ5Ri1pbUV2VlBOUzBINFhMOTZjTzFySmE4V19tMnNZSEY1Wm9lSjFzQmRQckE?oc=5",
+      "snippet": "South Korea's Accounting Industry in 2026: Trainee Crisis, AI Shift, and Shorter Inspection Cycles Top the Year's 10 Biggest Stories BigGo Finance",
+      "published": "2026-12-23T15:35:00+00:00",
+      "themes": [
+        "Regulation & standards"
+      ],
+      "first_seen": "2026-12-24T20:24:35.215494+00:00"
+    },
+    {
+      "id": "3df99558e281",
+      "title": "CPA Trainee Placement Crisis, AI Shift, Shorter Inspection Cycle ... 10 Top Accounting Industry Stories of the Year",
+      "publisher": "\ub9e4\uc77c\uacbd\uc81c",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjSUlyVFhKb0psQWhpd0p6STJfTVFGZnZaYnVqZHRFSU56YlBBc09WV055LVJfREhGRWh3c3Y0ZFlpNThXckJCLWpTRFFWZ0E?oc=5",
+      "snippet": "CPA Trainee Placement Crisis, AI Shift, Shorter Inspection Cycle ... 10 Top Accounting Industry Stories of the Year \ub9e4\uc77c\uacbd\uc81c",
+      "published": "2026-12-23T15:17:47+00:00",
+      "themes": [
+        "Regulation & standards"
+      ],
+      "first_seen": "2026-12-24T20:24:35.215494+00:00"
+    },
+    {
+      "id": "09c5d5826677",
+      "title": "Free AI and Tech Audit Helps Small and Medium-Sized Businesses",
+      "publisher": "openPR.com",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGxoTFBlQmx0V3Q1UENtMXE2RHRSaFZpRGEwV0V4b3lhc243QTZ3MldPYzRCbExEa2RLd19fVVY0MFBHaENpZDU4ZE44d25GSGRaVjdWdUhtc1h4WWZJR2tXb1Vfd0ZkRXRSRUVrVVF2SGdHcE9NQmVsT0hlZ1VtZXYyZXdhYVdILWUzbGt2OXYySjFxRHptODR1WE5JbFE?oc=5",
+      "snippet": "Free AI and Tech Audit Helps Small and Medium-Sized Businesses openPR.com",
+      "published": "2026-12-23T14:59:50+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-24T20:24:35.215494+00:00"
+    },
+    {
       "id": "31e6c8670577",
       "title": "AT Think The hidden cost of cheap AI",
       "publisher": "Accounting Today",
       "seen_in": [
-        "Accounting Today"
+        "Accounting Today",
+        "General"
       ],
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpT210RG1QQmJmTFBtb3RIakdxdzdDN0ZaOFh5MXNoU1V6RlJja1FsWVpXQ1NuZ2lRVU1QNUFTTGpWSTdZVkFtSUQwQkZFQWZBWnA5S0Q0TmVSbExOYi0tZ0ZTaDZpbWhJeTl3TmFDRkVjWUpULUE?oc=5",
       "snippet": "AT Think The hidden cost of cheap AI Accounting Today",
@@ -86,7 +241,8 @@
       "title": "Few willing to trust AI agents to spend for them",
       "publisher": "Accounting Today",
       "seen_in": [
-        "Accounting Today"
+        "Accounting Today",
+        "General"
       ],
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWjBTX1dlQlhKTDF1bkhPSmQ3NlQ4NU5TdTAzWDRTbW1CUXIxUFQtdVQ4VWx6dDZfUnB6RlY1emxIVU5uYXNQdnpGTTNEVWkwS09YNkZDU25MLXNkR25QdkJ1bzBDRkxmaTdhbGw5V0lMUFNqM2VoUUlpcFBSR0dOeS1mdEhoZGNCYnctZw?oc=5",
       "snippet": "Few willing to trust AI agents to spend for them Accounting Today",
@@ -103,7 +259,8 @@
       "seen_in": [
         "PCAOB",
         "AICPA",
-        "Journal of Accountancy"
+        "Journal of Accountancy",
+        "General"
       ],
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZjMweG1BZ2loUWMzTnVIejZFR2FFN0h6SHhnQTk5YUo1LUpTbkdKa1IweEExeUhaR3lIWjZNM0pVdGh2dW9iQ3dsYXNzWjVLbUtMUi1IdnFKSGxnQzlNSDhEVW0zVkhDdGp6Y04xOXpJUFd5TmZkakZGSTBlWDlyVGxMVTh0aXp4X3J6cHlzRDJIM1dDd21PYjlXcXVlU3Y0ZGtqVjh0cjhYVmp0ekJRSW8teXc0Z1JZWFJTdHRheXNpUVBqS2dTa2hTUVRwd3VIUWl6QVRlSXBBdmoxVHRIcGw1V2U?oc=5",
       "snippet": "SEC-PCAOB conference takeaways: AI\u2019s impact, audit quality, and materiality in financial disclosures Journal of Accountancy",
@@ -118,7 +275,8 @@
       "title": "How AI Is Changing KPMG\u2019s Auditing Process",
       "publisher": "WSJ",
       "seen_in": [
-        "KPMG"
+        "KPMG",
+        "General"
       ],
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZE0xMnJMNVJMVU5EM0I5NHRSbWR0WDNqSXB6NW5LOWxVV1VGWEhjUDJUZDdNQzdnaV9od2VVNldLYzRHR1FnMjhEZFVwb1ZyaWx6WnBKRk5zdVVKeFBfc0xBQXhMR1BPMS02VWVYbWQ5X2ZZRmVtZWZfZGxYbW4wdHUzV1lKam04eEE?oc=5",
       "snippet": "How AI Is Changing KPMG\u2019s Auditing Process WSJ",
@@ -135,7 +293,8 @@
       "seen_in": [
         "Deloitte",
         "PwC",
-        "KPMG"
+        "KPMG",
+        "General"
       ],
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZQzJISUJXbGZlMHlseXFQSFV0QlFFRmZZWlBPOURKVE02WjdFU09ZbFVKYVh6S3JXSHhSdWM1Z1A2ODRpWnI0X3FfXzRmZ2ZyM2dKcnZYTTZzTWxBb1B3UmZEalRHUDNDRHhIaEk4UVVGaWRZ?oc=5",
       "snippet": "South Korea's Big Four Accounting Firms Look to AI as New Profit Maker Businesskorea",
@@ -165,7 +324,8 @@
       "title": "Accounting Sector's Top 10 News: Trainee Chaos and AI Shift",
       "publisher": "Seoul Economic Daily",
       "seen_in": [
-        "PwC"
+        "PwC",
+        "General"
       ],
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdElBS0dpUkFVdnpiNWdGdXlIbHBTZHBCTEhlSVQ4OE9lVGhkTEpIVy1STHNDb1paWTZRUGIybFliMmxlM0N3Slh5QWdkb2xoQXRmaHJ6allPTVhPY0t2Q3MzdXNhbVl0allyVDVzcU5VTGJKX2F5S3pSU3RwNFR4OUpSWGJ1OVdONXMxUUFrdDJtcEpIZGZ0OXdYWQ?oc=5",
       "snippet": "Accounting Sector's Top 10 News: Trainee Chaos and AI Shift Seoul Economic Daily",
@@ -610,7 +770,9 @@
       "title": "The Big Four's Pyramid Problem: What Happens When AI Removes the Bottom?",
       "publisher": "https://www.big4news.com/",
       "seen_in": [
-        "PwC"
+        "PwC",
+        "Deloitte",
+        "KPMG"
       ],
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nSGtVRmZCUjF5aFRfSmNrTnZnaHFfcXMtQ1BsTDNWMUIxaEU5ai1UZHA3WUFaWTlXekRsVm5uOFZCd1dpOUtmYzJtT0FhYzNGdGdrb3d6bGJCS0lEcll0c3M1WTFyREJWUC1HMzd3?oc=5",
       "snippet": "The Big Four's Pyramid Problem: What Happens When AI Removes the Bottom? https://www.big4news.com/",
@@ -6012,194 +6174,6 @@
         "Other"
       ],
       "first_seen": "2026-11-24T23:42:27.526195+00:00"
-    },
-    {
-      "id": "60d7b8f1a6ea",
-      "title": "97% of firms that use AI have people check at least some outputs",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX01SNHZ6VHFReUNQU0swZHFFdXNMenJqbER4YThiNjlic1YwTWlSNGtDOTJFcVZXVzlEQml6Z0k0MGRkZ3daVUM5QnZ6ejJXdElLYTZkejdydGo5MURDOC01QkRnclRtY01YRTh0NXAyMWctdFNKbE9NaDBVZE44Vk5hV21XSWNYSnZlbmdsOGNrZGxScDQtVWVXaVdYdTlCcEE?oc=5",
-      "snippet": "97% of firms that use AI have people check at least some outputs Accounting Today",
-      "published": "2026-11-24T19:21:27+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-24T23:42:27.526195+00:00"
-    },
-    {
-      "id": "8723a655143e",
-      "title": "Paradium.AI (PAAI) shareholders will vote on three directors, BDO as auditor and an advisory executive pay proposal.",
-      "publisher": "Stock Titan",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVlZfTlJvR282Slk5WGZZeHpZSDdrbFVudEdqVm1MYjBGZUpqT1hHbkVQcFdDTVo1OFB5V3FENEJFZV9vRHZqazBhT3FBc2t5bTRPckVLZ1pLSVlmXzlsOVdZTWN6em0zWFIwUEIwMUI1QUVTay1KcXdCaFljd09yckZ4UGs1NFRtSVdaZlBUOVNjaWgwZXNPU2JPSDJHaVpQTXl0ZGlMZVFOSkRUMzlod1Zn?oc=5",
-      "snippet": "Paradium.AI (PAAI) shareholders will vote on three directors, BDO as auditor and an advisory executive pay proposal. Stock Titan",
-      "published": "2026-11-24T13:40:22+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-27T23:06:12.147667+00:00"
-    },
-    {
-      "id": "809078f65dde",
-      "title": "KPMG and Salesforce launch joint whitepaper on AI-enabled customer experience at Salesforce Agentforce World Tour Dubai",
-      "publisher": "Zawya",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNcUdGczBTMGpNWVJ1eXJMUEtfRFJmYkFKbVE2T1FvMTFwc3NjSXlCcFJDN003UXA5b1hTVHRVMFhkTkkySlVVSUd5aDBfVlBKLTQ2THRlcTQ0dnZpSXp6S01yZ2pLeGJuY29jSjNVQ2dka0w4S3FLcFdYVUNsWm05WWdWZkh6QndKdFctRWNPUUpFZVozT1FTT3ZiSHpERS1BYlljUG9rM1dkempOWGJtSW1uY3FuLW1QRGRDOTJCU291M3QwN3JXVTJSWlZpR3E0cm1vb3ljVjVFc0tjRFpfdWpaQXFHeWtjMEx1LXI0R0VPZGhkbmtyOXFfbUZITkpLTTlpWlo1NHFIbmNJQnBEZg?oc=5",
-      "snippet": "KPMG and Salesforce launch joint whitepaper on AI-enabled customer experience at Salesforce Agentforce World Tour Dubai Zawya",
-      "published": "2026-11-24T13:32:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "f5ed17767298",
-      "title": "ChatGPT Accounting Plugin for bookkeeping automation",
-      "publisher": "Dynamic Business",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRzBNNDFWci1WNjhSQVNNQWxheGc5ajc5Und6Y0VEWHMwemRHSEhkam5YeE9JWFhwc2JZZUQxUXNwMFdHd3p3cEFEckJXY3c1Y3NXVkRZSE9sRXlNbzVGTVpWTThVcXpQSUpVZGdtZU9vRi1wc1hoZjJpLTJXWktkaml5dndjZ2dyOWtZbzZFWGpUNkZNSnRIQk9R?oc=5",
-      "snippet": "ChatGPT Accounting Plugin for bookkeeping automation Dynamic Business",
-      "published": "2026-11-24T11:19:44+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "ff99cbd17875",
-      "title": "Should the auditor or the AI go first? UK audit splits on agents",
-      "publisher": "Resultsense",
-      "seen_in": [
-        "PwC",
-        "KPMG",
-        "General",
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT0hxSjl1M0lzZy1aRDJFYnltSWtrN0d3dEQzeFJIMFZUN3h4d0pXQTRlYnBRenBRMmRjZDFad3lqaFd2SGFzMk9oUUVJc2VsSUhzOTFoQzFON05BUDliSnRwSjNuZ0tUSmNrNGxTV1AwTWNoQjludl9FTzFCUDNPSlVWeE1heDBlY2lQUXlR?oc=5",
-      "snippet": "Should the auditor or the AI go first? UK audit splits on agents Resultsense",
-      "published": "2026-11-24T10:43:30+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-24T23:42:27.526195+00:00"
-    },
-    {
-      "id": "e4654b54b975",
-      "title": "AI in the insurance sector: Why efficiency gains are just the beginning",
-      "publisher": "kpmg.com",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQREhRRVRFN2V5NmpvYTM5dTlmZkFNRUduOWtZZmRnRUR6VVc2cVhWNGwzS0xaOTJkbURqd2UzbkNDSk9TN0NyRHFjQ2Q3YW1sWTE4R3p0MXRlN0U2ZVJ0QU5KLUVpX2lnWnlKV2Yya05RMjZlZGduMVNsaTcyQlNYbWVPYmhDZ0VOMEw5SFJLUy1UVlA1ZGtOV1NWVm1NQUhv?oc=5",
-      "snippet": "AI in the insurance sector: Why efficiency gains are just the beginning kpmg.com",
-      "published": "2026-11-24T08:16:07+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "a86ac6c93c0c",
-      "title": "MYCPE ONE buys AI accounting platform AssureOne, serving 3,000+ firms",
-      "publisher": "Dealroom",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYVM3UDZYdGdqMHNlOVhEdGg5cGpNb2JQbEtVbkRrREZxNUlLZ0tPVGhsRlZzXzZ6Ykt1ZzhJZlh1ZzJRc3lOR204cHNWNW03MWpZdW1VSkRQUlJvY0x0b2ZnaEZ2QnpGRXQyQl9DeHhxTlMtdTljUDV5ajN2U1dtRHhUMlVvcGx4RXNmaUY1SmV2WldzYmNacmVqN1g0SUtTMHRZ?oc=5",
-      "snippet": "MYCPE ONE buys AI accounting platform AssureOne, serving 3,000+ firms Dealroom",
-      "published": "2026-11-24T07:16:53+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-24T23:42:27.526195+00:00"
-    },
-    {
-      "id": "bc4e53a8e705",
-      "title": "Tokenomics: Vendors trade rising AI costs for productivity",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMHU4OW5MMjR5cG5yc0ZNdW8wOWJXckVyOEVfLTRxOFg3eWF2ckVLVVhKdHFsOUJxNE1GY05MQU5YVHFHSkw0MXZrdjFMZWlHS2FsXzYxOUFpNXFwWndsdnpnNWFBTmF4SXZlWmdreVhLbWYyajRMUHFXZnkyZ2pmWnFyWXNiczRJMlZnUFhRRzV6RUVjZFphNHJR?oc=5",
-      "snippet": "Tokenomics: Vendors trade rising AI costs for productivity Accounting Today",
-      "published": "2026-11-23T22:21:08+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-24T01:57:54.019768+00:00"
-    },
-    {
-      "id": "d0fa4edaf6ec",
-      "title": "Accounting and Artificial Intelligence",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lTTJyMVJsV0lrZFVLVk9jTXZSemRMV0FJeEpmakI5Zzg5eFE2VTdkS3NnNXF6TjBSanVBLTFzX2ZNdDBuV3hiZEZmaG9haHd4U0ZZRHNqNEpfenBRQUdvcEprQWZPZU91ODRCeElxdFUtb2VaME1rZUR3?oc=5",
-      "snippet": "Accounting and Artificial Intelligence Accounting Today",
-      "published": "2026-11-23T22:21:08+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-24T23:42:27.526195+00:00"
-    },
-    {
-      "id": "fb45e3abe6c6",
-      "title": "AI's workforce collision",
-      "publisher": "kpmg.com",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jU1hhUERqZDcwU3dQTE8wT3MyY0MzNjlNQ0tTQTBtSmZlRG1IYTU5MEVxcGZjY2Q3SWtTZWVOWWNzb1ZIblVTVTU3SjdRMHpMTkFybjdEM2FaQU51NmZYS21TMlg5aERRUU54NXFWVQ?oc=5",
-      "snippet": "AI's workforce collision kpmg.com",
-      "published": "2026-11-23T21:48:09+00:00",
-      "themes": [
-        "Firm tools",
-        "Skills & careers"
-      ],
-      "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "f06632c77002",
-      "title": "MYCPE ONE Acquires AssureOne, AI-First Tech Platform for CPA and Accounting Firms",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOclZZOFExUjFKRzBzLVNfLXdVYXUzd3Z2WFVra1czVlBueTJ3SEJOSzh1ckdISUNzbzZza3hwM0F1ZF80LUNvYjRrcmxWYU9NeFlvdlkyV1pDTWFyZE8yaWhuamQzMmxNa2t5VGRZaEplaW5IcWdMWW53ZFd3Z3FDREpzSHNsZUtLNml3Q2Q5em1FRms4WTJtYmlsaTgwSV8wRGxjT0dvbnluZXBfZXQyQ0FFZXNtdWxxVWpOS0dhcHZHNWZZdVMtOGpncE5yMUk?oc=5",
-      "snippet": "MYCPE ONE Acquires AssureOne, AI-First Tech Platform for CPA and Accounting Firms CPA Practice Advisor",
-      "published": "2026-11-23T21:44:27+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-24T01:57:54.019768+00:00"
-    },
-    {
-      "id": "fd3e31790771",
-      "title": "AT Think What AI can and can\u2019t do for family office accounting",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLUhyRkVncTN0eUpabURtSHEtY1pSQ09ON0sySVBLdDZSY09LR2dVTjBBcThjWHpXanlWN2pUWTFhUXhaSk4wQ1BxY3k5bW43YkphSVNUbW1XSGJ2MHA1dUotYkI4TDRHTERPV3NXRWJQbHRyeDdTZDVDVjBfMEd0em11M3JoTDA5aUV2d3EtNndTVDVSX01tQQ?oc=5",
-      "snippet": "AT Think What AI can and can\u2019t do for family office accounting Accounting Today",
-      "published": "2026-11-23T20:56:59+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-24T01:57:54.019768+00:00"
     }
   ]
 }
