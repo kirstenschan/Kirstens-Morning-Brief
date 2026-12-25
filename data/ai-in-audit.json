@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-24T20:24:35.215494+00:00",
+  "updated": "2026-12-25T20:20:56.675326+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -10,32 +10,64 @@
   ],
   "recap": {
     "written_by": "rules",
-    "quick_take": "10 new AI in Audit stories since yesterday.",
+    "quick_take": "4 new AI in Audit stories since yesterday.",
     "standouts": [
       {
-        "id": "69b3c2a9520d",
-        "title": "Your Client\u2019s AI Tool is Now an Audit Question",
-        "publisher": "CPA Practice Advisor",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUllKdmJiaGoxTGluUmtjWnMxVDUtNW1rUko0UlduOHBGdkhzUl9jRnNEUG0xNlFDQVl1al9UZlk4N2FOU19YcXZRZ0I4ZVhCN1BPYzdhRHkyZlRiQnRWWlltMFlEaWt1V1lVWHFRLWhUNFh4WjRMb2t6Qjd6NkcwTGx1V01ZT09nOVZEN1NxOXNJTXNGRkhlNHRwcGxWUU1u?oc=5",
-        "why": "Themes: Firm tools"
+        "id": "26f7f99b3a59",
+        "title": "Amy Pawlicki to keep AICPA AI projects in alignment",
+        "publisher": "Accounting Today",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNnEyWnk1bTJ5eDlDUGprb1FBV0ExYTFmWUJxRkJNemtOXzA1MF9HVE9GXzZsekx6OVd6SUVhSWdvWmVvSXNUd0Z2M0NWYjhZaXV6aGVOb2d5WTZKWTBmRDl3dUUzVWlrTGxRQl95bUdpSU1pTFlWT0d4QW5VcFJ3RTNKRTRZNGtHS3IzLTZuVDlNdw?oc=5",
+        "why": "Themes: Regulation & standards"
       },
       {
-        "id": "d0b6db210bb3",
-        "title": "KPMG Norway picks Oslo's Crunched, a $6.5M YC startup, for AI audit work",
-        "publisher": "Dealroom",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZzlMdVFlVUlYa2UwYjMyZHVhdDFtMUtWUnVzb3J2bVh0R2I1dU5CZ0pIaDNDSnAwbkVfU2RIeXRIZkFVRllYMGIzSE1haktqVjYtRFhsZWZWQ1lsODNsRE41MFZnYWNMUFZDVFdwR2ZGV1NXZEQxMXJsSGIwdnk5T1pQeDRwY2RpWGYwaFd0R00ybGhpUWdULXNWN0Nld204amstLWZn?oc=5",
-        "why": "Themes: Firm tools"
+        "id": "13ae03c2795c",
+        "title": "AI could improve insurance productivity, but cyber and regulatory risks persist: KPMG survey",
+        "publisher": "bfsi.economictimes.indiatimes.com",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYVI4NXg2UGl6VHEwZDlNTHM5T1VlOVlWNndWSzZlakNTd1o4UDNrY3NUaVRUYUF6Q1FxUDFPZ05xNUUzd0d0RFB1dnhwM2VGbFpvRkFiYVBDd3lrREZOak0xLWNaMlVCVTNSb2ZPYnpBYi1DYTRfUVpybVdjb1ZTSUZxX1ltbXRYeFVEMTBzalBCZkZOeVZNVUpfMFNHamNjd2lYaF91T0x3aG16Tml4UXh0bzl5dm04cGNVbFVxYV8tWlpDYmpMc1poZ25IVUFEWkpyb2JVWDYxbHVpN3pjcHFUY0hEUQ?oc=5",
+        "why": "Themes: Firm tools, Regulation & standards, Risk & controls"
       },
       {
-        "id": "7d200bebef44",
-        "title": "South African AI startup takes its accounting tool to Canada",
-        "publisher": "TechCabal",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXRmNEhINkY4eHFlcDRHbGYzQ2NZRWd0b0ZkNE9jTDdDbC1sdGZ6dktwczFyMUJkZW9LZFplRlM4dlg5ZVpmRmZWWFhtNzJDUFVLRFZzR01hYnBMZHdjZ0xvb3BtaF9XeHJUOHFxTlJmWTZsN0JYb3FXMFRGZll5cw?oc=5",
-        "why": "Themes: Firm tools"
+        "id": "fd45681b0e60",
+        "title": "AI governance for financial services firms",
+        "publisher": "kpmg.com",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzdid2lpZG44MHBjdHNqdEhTNldOLXVDZHpyeG5HWldlanduM0dmQWZXUVZsSXBob19iUnhvbmkxY0RFQzhXNDNqM1pPUjZ2NElzZ201YUk1M1FJc0JTYUFqTzJHR1JHd3pNbHROX1dGUjQ4UE9nVFJYYlNsX0EzUm5WZmxLQ1R3Y041dW9pTlJKaW1Id2hpM2wtdGotYjJtWUtnbUdB?oc=5",
+        "why": "Themes: Firm tools, Risk & controls"
       }
     ]
   },
   "stories": [
+    {
+      "id": "26f7f99b3a59",
+      "title": "Amy Pawlicki to keep AICPA AI projects in alignment",
+      "publisher": "Accounting Today",
+      "seen_in": [
+        "AICPA",
+        "Accounting Today",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNnEyWnk1bTJ5eDlDUGprb1FBV0ExYTFmWUJxRkJNemtOXzA1MF9HVE9GXzZsekx6OVd6SUVhSWdvWmVvSXNUd0Z2M0NWYjhZaXV6aGVOb2d5WTZKWTBmRDl3dUUzVWlrTGxRQl95bUdpSU1pTFlWT0d4QW5VcFJ3RTNKRTRZNGtHS3IzLTZuVDlNdw?oc=5",
+      "snippet": "Amy Pawlicki to keep AICPA AI projects in alignment Accounting Today",
+      "published": "2026-12-25T14:00:00+00:00",
+      "themes": [
+        "Regulation & standards"
+      ],
+      "first_seen": "2026-12-25T20:20:56.675326+00:00"
+    },
+    {
+      "id": "15631f95e1ea",
+      "title": "SEC Filing Red Flags: NT 10-K, Restatements, Auditors",
+      "publisher": "MLQ.ai",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44NFhvMjFwN29FSUg0bjByS3FKRUVsUnUta2Q5VjdYcjBGdjVzbUtfRldoSGR3TjRvQU5mazlmanV2bEhEY0FaNk1JM0RVeVk5NUJnT082QVNQUXRSX3R5UEVHWmJPMmcxWm5YYlZjbWoxWW0tZ2Y4?oc=5",
+      "snippet": "SEC Filing Red Flags: NT 10-K, Restatements, Auditors MLQ.ai",
+      "published": "2026-12-25T00:03:59+00:00",
+      "themes": [
+        "Regulation & standards"
+      ],
+      "first_seen": "2026-12-25T20:20:56.675326+00:00"
+    },
     {
       "id": "41001e31ee18",
       "title": "How AI-native CPA firms are rebuilding the modern audit process",
@@ -81,6 +113,23 @@
         "Firm tools"
       ],
       "first_seen": "2026-12-24T20:24:35.215494+00:00"
+    },
+    {
+      "id": "13ae03c2795c",
+      "title": "AI could improve insurance productivity, but cyber and regulatory risks persist: KPMG survey",
+      "publisher": "bfsi.economictimes.indiatimes.com",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYVI4NXg2UGl6VHEwZDlNTHM5T1VlOVlWNndWSzZlakNTd1o4UDNrY3NUaVRUYUF6Q1FxUDFPZ05xNUUzd0d0RFB1dnhwM2VGbFpvRkFiYVBDd3lrREZOak0xLWNaMlVCVTNSb2ZPYnpBYi1DYTRfUVpybVdjb1ZTSUZxX1ltbXRYeFVEMTBzalBCZkZOeVZNVUpfMFNHamNjd2lYaF91T0x3aG16Tml4UXh0bzl5dm04cGNVbFVxYV8tWlpDYmpMc1poZ25IVUFEWkpyb2JVWDYxbHVpN3pjcHFUY0hEUQ?oc=5",
+      "snippet": "AI could improve insurance productivity, but cyber and regulatory risks persist: KPMG survey bfsi.economictimes.indiatimes.com",
+      "published": "2026-12-24T01:50:35+00:00",
+      "themes": [
+        "Firm tools",
+        "Regulation & standards",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-25T20:20:56.675326+00:00"
     },
     {
       "id": "a129c7e43ad9",
@@ -443,6 +492,22 @@
       "first_seen": "2026-12-22T20:38:28.561874+00:00"
     },
     {
+      "id": "fd45681b0e60",
+      "title": "AI governance for financial services firms",
+      "publisher": "kpmg.com",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzdid2lpZG44MHBjdHNqdEhTNldOLXVDZHpyeG5HWldlanduM0dmQWZXUVZsSXBob19iUnhvbmkxY0RFQzhXNDNqM1pPUjZ2NElzZ201YUk1M1FJc0JTYUFqTzJHR1JHd3pNbHROX1dGUjQ4UE9nVFJYYlNsX0EzUm5WZmxLQ1R3Y041dW9pTlJKaW1Id2hpM2wtdGotYjJtWUtnbUdB?oc=5",
+      "snippet": "AI governance for financial services firms kpmg.com",
+      "published": "2026-12-21T19:32:52+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-25T20:20:56.675326+00:00"
+    },
+    {
       "id": "6f604b257843",
       "title": "Is the Cloud Still Hazy for Accounting Firms? A Decade Later, AI Is the New Fog",
       "publisher": "CPA Practice Advisor",
@@ -542,7 +607,8 @@
       "title": "How CFOs Can Free Senior Finance Talent From the 'Human Middleware' Trap and Turn AI Into Measurable ROI",
       "publisher": "CPA Practice Advisor",
       "seen_in": [
-        "CPA Practice Advisor"
+        "CPA Practice Advisor",
+        "General"
       ],
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQS3pMYjdrY1BlempwS19hSjlfTmlGOGhXWmp5WF9qUWpDMER2dWNKOThEVjNzTVJjRENSQTEwTDZnWnhhbHE3WmVHMDl3aHVwUFZmaG5Bc2FwSFlYZFhfVDJWdlpscVVzU1RSWXQzcGZqc1JnaXY1dDRWbUxndHJabGtkM20xWF94cWtKMm1VTWJSQVhhUmZ5bkpfbElKRnF3dHMyUU0tRkQ0c0FTWG9YQ0REZHhZQTZLR3ZOY0VkanhleGdub0s5ZVhycy1uQ3FHalhfcW5wMUhuU0Y0TWJiUk0yVDlFdy1Hck1Hcw?oc=5",
       "snippet": "How CFOs Can Free Senior Finance Talent From the 'Human Middleware' Trap and Turn AI Into Measurable ROI CPA Practice Advisor",
@@ -5943,237 +6009,6 @@
         "Firm tools"
       ],
       "first_seen": "2026-11-26T23:25:08.473299+00:00"
-    },
-    {
-      "id": "2e4a1158e365",
-      "title": "WA government suspends Deloitte over AI error-filled university merger report",
-      "publisher": "Traders Union",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUzNNRWxEaHVZdTZLTXAxXzhqZ2FDR2xqN29BaDNadGZnLVFlMEFoTFRKWjVxN2xQYVgwVkh3cGJiNzlSYUdPMmFhUC1saGlCT0IzdEU0bFozZEhpczd5VE5fQnJzSVZZWGlSN1hFcWIzYUh6ajN2ZG1DX1ZVdHFtRml3WXlWMldramVFY2NGZ2I0cENINDRV?oc=5",
-      "snippet": "WA government suspends Deloitte over AI error-filled university merger report Traders Union",
-      "published": "2026-11-25T20:10:43+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-26T23:25:08.473299+00:00"
-    },
-    {
-      "id": "36f640ac8a9c",
-      "title": "KPMG could earn up to $5.1m finding Character.ai a California tax refund",
-      "publisher": "PPC Land",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX01LWlhXOGNQQXdpMzY3YllZLUxkaUtUY1k2RmVqb3lacms3NHAwRVJQcHRGQjRKWVZudmpfQ0dBaWxWcDVqSXJOajNZTnhUWjROaGpKZE9hR05YVEQ5Y1dXc1Rqb0VHZHpkU2tjRFVULU8tN2NRSnFrU25oTXphekFnMGtQaFBVMVBJcHZRT09FMVE?oc=5",
-      "snippet": "KPMG could earn up to $5.1m finding Character.ai a California tax refund PPC Land",
-      "published": "2026-11-25T19:55:45+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "68547c61f047",
-      "title": "MYCPE ONE buys AssureOne to pair accounting AI with its staffing services",
-      "publisher": "Superpower Daily",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORHdfY1JfMnNYUHo5Y1ZDOHJOR25IaU5YUzZLdnQwbnVxVWg5S0hyRnNsUld5MERvVVVNcC0xRElnOVJRY0Q0X3FldTNjQ25pbkxSckhhUy10TDZmWExoV3g5OS1FckJDUlpFUF9LSkZleTNKRkJrakY3QVcxMXpvRmJ6cy1qaVFScWgxWXdHRlN4R1cxWGdodGJKODJLYXBMSEFSdHh5Z3dBLWc?oc=5",
-      "snippet": "MYCPE ONE buys AssureOne to pair accounting AI with its staffing services Superpower Daily",
-      "published": "2026-11-25T17:23:34+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "417c5a63b426",
-      "title": "Cutting through the noise: Where AI tax transformation finds its human frequency",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3VkFacG5JQnRzcmpUX0s5ZHpjbkhrdGpWZjVJMGdnRmFNX25RLUd3UjhSdU5teGJjM2ZXOE1wVjZFX3ZIb3ZHakNsY0s4WkU5VWJ1cGFNUTNsdw?oc=5",
-      "snippet": "Cutting through the noise: Where AI tax transformation finds its human frequency EY",
-      "published": "2026-11-25T16:00:53+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "14b8d8ec2b78",
-      "title": "AI can buy things for you, but most aren\u2019t ready to let it",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today",
-        "Deloitte",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPajNuazdueW1HamxNZFR5RXRtVzVfVVpjT3ZMMTBBWFV3Q1JELXd3RXlEN3FpUThDYi1sVFduRWZFdmhTTFF2NUlGbzhDa1cxR2cxN0ZHTW52VXktT0dFM0tkOWQ4NGh5S0hvazJIM0ZWeDJmTi1BZkczSHVYRjNJSjN4aURBRHE1dGhwLUlGQVNBdkpjVk9weTZ3?oc=5",
-      "snippet": "AI can buy things for you, but most aren\u2019t ready to let it Accounting Today",
-      "published": "2026-11-25T15:53:57+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "6dae5ba46577",
-      "title": "KPMG recognized as winner of 2026 Microsoft Low Code Agentic Apps Partner of the Year Award",
-      "publisher": "kpmg.com",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQktaQWl3b0JqNGxKbmJNMmY2aVRBVkNTWjktdDZmS0x4bXhnN3dvRm5qRldERXA0cEJHVUxpNDVRT3I5ZU8tODI1ZUs4UTJ0b2lnbHlIUkw3QV9OVDBGOTVXRUdZMkc3SlBSTjRBOFlqWlZ0YjduRS1YaEpxbjBHbC1KZXNWX2NmYW82VlNRcnBCVG9JZmRkUGtQZXhnc25lM1lvMmlOeUV3X0dGLVlqT1BpcU9ZRjNwMWZiaElQRms?oc=5",
-      "snippet": "KPMG recognized as winner of 2026 Microsoft Low Code Agentic Apps Partner of the Year Award kpmg.com",
-      "published": "2026-11-25T13:52:37+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-27T23:06:12.147667+00:00"
-    },
-    {
-      "id": "b488efad94d2",
-      "title": "MYCPE ONE Acquires AssureOne to Expand AI-Powered Technology Solutions for Accounting Firms",
-      "publisher": "citybiz",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ1pfOTBGSWZXM1NKeG9XTm1LNHNWX2xtbGVkRU9ZQm52TU1heHN3WTNYZjVyenV3OFJCVk1wcUpCYlhuSDN5Q01jVFVPMC15bTUyb0h1Vy1JNmhUQnVwSHlJTV8wVzNZemhFc2czX0ZuQUJrTWx6QkRtdy1wU0dsX2ROZ25yOTdEQ0EwMzE1NTdKbGhicUZrRUg3NUJMajY3VzJiS0czUG1VMS1scE9tamowVXFBcTJJbjA5aW5rdXk4X2xfU1VpMEVR?oc=5",
-      "snippet": "MYCPE ONE Acquires AssureOne to Expand AI-Powered Technology Solutions for Accounting Firms citybiz",
-      "published": "2026-11-25T13:20:20+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "d53b2fafb73c",
-      "title": "WA government suspends Deloitte over AI-riddled report on uni merger plan",
-      "publisher": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-      "seen_in": [
-        "Deloitte",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQWpfVHFVck1MbVIwS213WkJnWGR6cGdIOGNnVXhJSGZ5N01jQ2lhN3FjN1B1YUMzRTV2ZkYwVFZtbUpkQ1c1RGk2QWJKN2xyd3hUQlZ2MVhVaXFWOWU2b19uazREdm00M3dxcmdhTUpHTjNISUNoYS1NUmRXTFk4ekxONVl1UlVib0dhWW9ZUkNtN2hkYnQ3enB1cUd6cElXa1pET3AxNHU2cXJhb1NkVg?oc=5",
-      "snippet": "WA government suspends Deloitte over AI-riddled report on uni merger plan ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-      "published": "2026-11-25T10:11:51+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "198434e42dcf",
-      "title": "Deloitte Suspended From WA Government Work Over AI Errors",
-      "publisher": "Wisevoter",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVnhQZHRmdm9qOHd4Q3Nvc0Z0Q2tEQ2N4TU5RQ01EMmZYd3NJSU1RWDRuZ1ZnLTUxejNGNEIzTW5qTW5aVEsyeG11dVhUQWhramJ2LW5CTTROYWNoeFgzTDhEeGpVUmpEZnU0X0wzOVFRZ0FkY1FwTi1oRXNDZkNENnlkZnNnRkVxMkI2OC03dGo?oc=5",
-      "snippet": "Deloitte Suspended From WA Government Work Over AI Errors Wisevoter",
-      "published": "2026-11-25T09:37:54+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "06240402e6ae",
-      "title": "Deloitte banned from WA government work over AI-tarnished report",
-      "publisher": "AFR",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVFVldGs1R183LU10QkZaZ2ZkSGtjRm4tU290UkxZN2RGZEsyazlTNk9uY2xTczNXMDJPbmZ6NmstX0ZkeXRNYWpRbFNFcVFSb0lrd2FRSTUxckt5N2YyYVNrSTlTbmZsR1R1RGNmNHpLZVljNW10TXh6eW45blZqUmpYTGc4ZEc0eVVxckcwSnU4YnUxcHR3N3U5WFlYWHMzNlFtanE0ZXlfeDRSNEVjcHZ3YnFQZDVzYUJINE5ERjVGQ1lRblZF?oc=5",
-      "snippet": "Deloitte banned from WA government work over AI-tarnished report AFR",
-      "published": "2026-11-25T09:31:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "cf3e33feff98",
-      "title": "WA government bans Deloitte for three months over AI uni report",
-      "publisher": "SMH.com.au",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWFhNFROR2M5Ym1KdUR5a3hiYnBKTGVGNGZmWHczeUdGWHh0MGcxMnBXQ1BULWp3VS0yYldINHV1R0swSkJGeGdndzJwcDB1bmNJbFZOVTY4cXFHQ1lIWmRYaU9Lalh5c25qdUk4UExxR1FYc3lFeDFBVHhnVHU0QVRqcnA2MHhfTTZxdGNZOUd2V2JrZ1R5NmtXOElJc0NYQzB6TE54T2tlZUYxQXR2YzIzV2tUQldZLVFLSU1IU21Uc0JFQnMwdGgyY0s5cnc?oc=5",
-      "snippet": "WA government bans Deloitte for three months over AI uni report SMH.com.au",
-      "published": "2026-11-25T07:44:30+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "27578c04496e",
-      "title": "Top accounting firms ration AI tokens, bill clients to curb costs",
-      "publisher": "AFR",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNUhFcE5JUGhmTjlRZ181RV9kSkFqMnlJTHA0MjBGS2dXWnRzMG1lMmNucGJfVFRFV1RkcVh6OS1MRHVFYXJMajRkTzBYQ2Jrd2RlajduNVFLb2FDSGxEdVJLMXZFVVU1S1B0ck1rY1ZBRHg5STVQUUFiNXFTMnlSNm5mNTJyOWVDa3hFRWRCQjgyNE1oVGY5TlVNMU5iT0I3TE9BUXhMbUF2WFFJZEtkSHVBRHY2cEJfa1J1SFFEWGhRRzVBcVVJcEswQXE?oc=5",
-      "snippet": "Top accounting firms ration AI tokens, bill clients to curb costs AFR",
-      "published": "2026-11-25T06:34:00+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-25T23:25:49.380817+00:00"
-    },
-    {
-      "id": "6c8e03b558c9",
-      "title": "AI Visibility Audit Names Five AI Search Visibility Gaps to Check First",
-      "publisher": "mykxlg.com",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOcDk3ellFTkF2NTZWM0d0Vm5rLUxRdkRwZlhWUHEyR0RMc3l3ZDR4SVR4WVA0V2tMRXItMWRaZDJVdm4tVXYzdGtKWTBFNEFHcHBhM2xpZWM5c29rcndNaFRKVEVnTXVDTGRBRGEtT3VfR3FaSURETllkYlNGQnV6NjJUc1cxX2Jad0hkdUdVNkpJenNWLUhzd3pfX3JJWFlkd0dZRTVNUm1pQWhaeVlCSUJZYl9oZGs2VXpzZzBubkxzYVZmS2Q2Z2RtVHZFQ1hxUkEzUFJnczMzSkhwZGp4dFdKZ0FpM3l5OFZyMGVHNHZ3X0ViVXZtaU55MzNfd1ZtaV9obmVR?oc=5",
-      "snippet": "AI Visibility Audit Names Five AI Search Visibility Gaps to Check First mykxlg.com",
-      "published": "2026-11-25T02:35:03+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-29T21:58:44.365290+00:00"
-    },
-    {
-      "id": "113c7bcb6ffc",
-      "title": "What SOC 2 plus AIUC-1 adds to AI assurance, and what\u2019s next",
-      "publisher": "Journal of Accountancy",
-      "seen_in": [
-        "Journal of Accountancy"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV1lpNG0zZk5XbklWbTJzaUVBYUhrbFp5cUE1RjlxQ0dnbjNrMEw1NjZBQUdpeXZENllxeUxZSi0zMjAwYW5EOEJCQVk5NEhoTWdGTTNmVmlLUVpHbGlPMGkzTzZncUJPMFlhTmdzUnVQMkdZeUd4dnpseTdvcFp3VVdZclctSzZKN2JaeGtacVRPZGZaaFVQTTFhMm9SRXdNU1VuQkxvQWxYSkFOcHUzYjVLWQ?oc=5",
-      "snippet": "What SOC 2 plus AIUC-1 adds to AI assurance, and what\u2019s next Journal of Accountancy",
-      "published": "2026-11-24T20:42:59+00:00",
-      "themes": [
-        "Risk & controls"
-      ],
-      "first_seen": "2026-11-24T23:42:27.526195+00:00"
-    },
-    {
-      "id": "d7a6d9945b5b",
-      "title": "Proposed SOC 2 changes lower disclosure threshold, add AI disclosures",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "AICPA",
-        "Accounting Today",
-        "General",
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGxMckZrLVJQSUhBN2V1cmEtWlpCazFVWkM5Y3MyYk1QZDdaQkhHb2Vnc3FlMWlVaENhT1BGZWNCSGhBa0JwRTE5M3MtMk95MUFkbDAxME1nZHVVMXZWbHluSG1LejRNWVYyQ3FHLTZYSVhGQ2k2YkJFTXlhcHA4d3dheWdQMEtvcVFPREFGdFczVk41djBxYlhGZkZ3TEw4NG12UE9PVzk?oc=5",
-      "snippet": "Proposed SOC 2 changes lower disclosure threshold, add AI disclosures Accounting Today",
-      "published": "2026-11-24T20:30:56+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-24T23:42:27.526195+00:00"
     }
   ]
 }
