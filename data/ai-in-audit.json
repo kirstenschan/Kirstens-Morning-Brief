@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-25T20:20:56.675326+00:00",
+  "updated": "2026-12-26T19:14:16.000630+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -10,32 +10,49 @@
   ],
   "recap": {
     "written_by": "rules",
-    "quick_take": "4 new AI in Audit stories since yesterday.",
+    "quick_take": "3 new AI in Audit stories since yesterday.",
     "standouts": [
       {
-        "id": "26f7f99b3a59",
-        "title": "Amy Pawlicki to keep AICPA AI projects in alignment",
-        "publisher": "Accounting Today",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNnEyWnk1bTJ5eDlDUGprb1FBV0ExYTFmWUJxRkJNemtOXzA1MF9HVE9GXzZsekx6OVd6SUVhSWdvWmVvSXNUd0Z2M0NWYjhZaXV6aGVOb2d5WTZKWTBmRDl3dUUzVWlrTGxRQl95bUdpSU1pTFlWT0d4QW5VcFJ3RTNKRTRZNGtHS3IzLTZuVDlNdw?oc=5",
-        "why": "Themes: Regulation & standards"
+        "id": "15d7440530ea",
+        "title": "KPMG Clara intelligence (KCi): AI Audit Rollout 2027",
+        "publisher": "shattered.io",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRTRwb0t2WjJXUUlTVUx0bGVSZlZBUWxITjlUeWVieks5RU51ZnN2RUFIUVBUckEwX0E2T0w3VFh0ek1EYXBFMEo0MHlpMlpNNWlfT1N6VHdvWE9BckFWWVo4ci1CdzlqeElsd2xCeUZCZWFzczRGaDdEWWNXTW5femR0Z1RDVHpzZTBvbWV2UE9zS29FRjdhOXI2V1Bsd09Rakd3bEFNc0p1TFVoRkE?oc=5",
+        "why": "Themes: Firm tools"
       },
       {
-        "id": "13ae03c2795c",
-        "title": "AI could improve insurance productivity, but cyber and regulatory risks persist: KPMG survey",
-        "publisher": "bfsi.economictimes.indiatimes.com",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYVI4NXg2UGl6VHEwZDlNTHM5T1VlOVlWNndWSzZlakNTd1o4UDNrY3NUaVRUYUF6Q1FxUDFPZ05xNUUzd0d0RFB1dnhwM2VGbFpvRkFiYVBDd3lrREZOak0xLWNaMlVCVTNSb2ZPYnpBYi1DYTRfUVpybVdjb1ZTSUZxX1ltbXRYeFVEMTBzalBCZkZOeVZNVUpfMFNHamNjd2lYaF91T0x3aG16Tml4UXh0bzl5dm04cGNVbFVxYV8tWlpDYmpMc1poZ25IVUFEWkpyb2JVWDYxbHVpN3pjcHFUY0hEUQ?oc=5",
-        "why": "Themes: Firm tools, Regulation & standards, Risk & controls"
+        "id": "32fbacd53ede",
+        "title": "How AI Is Changing KPMG\u2019s Audit Process",
+        "publisher": "WEEX",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaEIyOHZ2ajZEdHc3WE4zZlVUMlVhOXpjNTZ4WC01eUpXSmdUMXdIRUIwZkNzVTAzSHhCak8wT2ZnNmNJQlhYLUx4R0dHSExBdGI1ZW9TSmJma0pEZU5mMWI0YXFwVmVFZ2hPOHR0TTdIU3VBMHBieGdSV3hCVjhVYUxmbzFPenl1a1FHOFJyaWEzY3paYTJEY3B3UDc?oc=5",
+        "why": "Themes: Firm tools"
       },
       {
-        "id": "fd45681b0e60",
-        "title": "AI governance for financial services firms",
-        "publisher": "kpmg.com",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzdid2lpZG44MHBjdHNqdEhTNldOLXVDZHpyeG5HWldlanduM0dmQWZXUVZsSXBob19iUnhvbmkxY0RFQzhXNDNqM1pPUjZ2NElzZ201YUk1M1FJc0JTYUFqTzJHR1JHd3pNbHROX1dGUjQ4UE9nVFJYYlNsX0EzUm5WZmxLQ1R3Y041dW9pTlJKaW1Id2hpM2wtdGotYjJtWUtnbUdB?oc=5",
-        "why": "Themes: Firm tools, Risk & controls"
+        "id": "76a825ff51b9",
+        "title": "KPMG Artificial Intelligence Audits: 2027 Rollout",
+        "publisher": "Bitcoin Foundation",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZl9NSmdfcklYNnM3clVVbmY3VkVqV0c3aURlX1dESlJtanlMd2pjMkxXWEl4YkNRVGhRUDhnbUo5VEVLZ2otVWtSVmdyN3dxTlNramVtdGN0Tk13X19aLUxWLWt2U01uR0lxRGZpanNtMDdiWnJWVHlXR2hydEFfOC16SDlCdDdpd18yM1dsSmk5NlVaRHdlZQ?oc=5",
+        "why": "Themes: Firm tools"
       }
     ]
   },
   "stories": [
+    {
+      "id": "15d7440530ea",
+      "title": "KPMG Clara intelligence (KCi): AI Audit Rollout 2027",
+      "publisher": "shattered.io",
+      "seen_in": [
+        "Deloitte",
+        "KPMG",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRTRwb0t2WjJXUUlTVUx0bGVSZlZBUWxITjlUeWVieks5RU51ZnN2RUFIUVBUckEwX0E2T0w3VFh0ek1EYXBFMEo0MHlpMlpNNWlfT1N6VHdvWE9BckFWWVo4ci1CdzlqeElsd2xCeUZCZWFzczRGaDdEWWNXTW5femR0Z1RDVHpzZTBvbWV2UE9zS29FRjdhOXI2V1Bsd09Rakd3bEFNc0p1TFVoRkE?oc=5",
+      "snippet": "KPMG Clara intelligence (KCi): AI Audit Rollout 2027 shattered.io",
+      "published": "2026-12-26T11:01:45+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-26T19:14:16.000630+00:00"
+    },
     {
       "id": "26f7f99b3a59",
       "title": "Amy Pawlicki to keep AICPA AI projects in alignment",
@@ -210,6 +227,21 @@
       "first_seen": "2026-12-23T20:21:20.941314+00:00"
     },
     {
+      "id": "32fbacd53ede",
+      "title": "How AI Is Changing KPMG\u2019s Audit Process",
+      "publisher": "WEEX",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaEIyOHZ2ajZEdHc3WE4zZlVUMlVhOXpjNTZ4WC01eUpXSmdUMXdIRUIwZkNzVTAzSHhCak8wT2ZnNmNJQlhYLUx4R0dHSExBdGI1ZW9TSmJma0pEZU5mMWI0YXFwVmVFZ2hPOHR0TTdIU3VBMHBieGdSV3hCVjhVYUxmbzFPenl1a1FHOFJyaWEzY3paYTJEY3B3UDc?oc=5",
+      "snippet": "How AI Is Changing KPMG\u2019s Audit Process WEEX",
+      "published": "2026-12-23T18:36:59+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-26T19:14:16.000630+00:00"
+    },
+    {
       "id": "0852ae8bff8b",
       "title": "Title : Your firm adopted AI. Can you prove it's paying off?",
       "publisher": "Accounting Today",
@@ -352,6 +384,21 @@
         "Firm tools"
       ],
       "first_seen": "2026-12-23T20:21:20.941314+00:00"
+    },
+    {
+      "id": "76a825ff51b9",
+      "title": "KPMG Artificial Intelligence Audits: 2027 Rollout",
+      "publisher": "Bitcoin Foundation",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZl9NSmdfcklYNnM3clVVbmY3VkVqV0c3aURlX1dESlJtanlMd2pjMkxXWEl4YkNRVGhRUDhnbUo5VEVLZ2otVWtSVmdyN3dxTlNramVtdGN0Tk13X19aLUxWLWt2U01uR0lxRGZpanNtMDdiWnJWVHlXR2hydEFfOC16SDlCdDdpd18yM1dsSmk5NlVaRHdlZQ?oc=5",
+      "snippet": "KPMG Artificial Intelligence Audits: 2027 Rollout Bitcoin Foundation",
+      "published": "2026-12-23T08:00:00+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-26T19:14:16.000630+00:00"
     },
     {
       "id": "7618e0b42f1f",
@@ -5858,157 +5905,6 @@
         "Other"
       ],
       "first_seen": "2026-11-28T21:58:03.609877+00:00"
-    },
-    {
-      "id": "a8f2a6337702",
-      "title": "AI New Models, Tokens, and Orchestration \u2013 Technology Lab Podcast \u2013 Nov. 2026",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRjRSYmFRa1EyTXZsZkZqYkFmalFkRTA0czdRSmhUdWJMdk4waDVmRTlrM0tNajR3ODJJZVlTOUJQYjBvMkx6NXo3YWQ5TkZjS0lqQnpkLWlVOHpVSzdnQmkyZkZ4NFE2UVU5MzBpVHU4U0pMRUhRZ2RZNHFINERUOWthZUNkekRBYkJ3VkFOV1dERDRybG1kQjMybmI4VTI3am5nSTJNZXdZOERjRUE0RHJndEZmQQ?oc=5",
-      "snippet": "AI New Models, Tokens, and Orchestration \u2013 Technology Lab Podcast \u2013 Nov. 2026 CPA Practice Advisor",
-      "published": "2026-11-26T17:26:14+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-26T23:25:08.473299+00:00"
-    },
-    {
-      "id": "4b767b2c3bd0",
-      "title": "Deloitte Suspended From Western Australian Government Contracts Over AI Report Errors",
-      "publisher": "https://www.big4news.com/",
-      "seen_in": [
-        "Deloitte",
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeW9nSEhWT1dQdXZJMi14ZEpNTGZTV01jSFNBY1VuaERhSkFoYUNjSF9YUU1wV1hxejNNNjNIS3I5MWVKWTktTWpHX3dLX01INVF6MUpNQnRYRXp5cWQzZEF0bGV1NnFkbXFqeWRKR3UxSS1Tc0g4MVBpUmVNRDAzNHRMc0c?oc=5",
-      "snippet": "Deloitte Suspended From Western Australian Government Contracts Over AI Report Errors https://www.big4news.com/",
-      "published": "2026-11-26T15:05:18+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-26T23:25:08.473299+00:00"
-    },
-    {
-      "id": "eac0ca579f2b",
-      "title": "State of AI in the Enterprise in 2026",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdUc4aTdMcjJ1bXMyWkVNRWlleWdpS1FwNzNjQnptSmZ0SVk5ZkE2WVJfYTVNMjBaYV9Udk1EYXFYTVJMRjRKMmZiV1ZmSlFxWFNvQ1gtX21tYVNFS01jcVRQVUdzTGNBSjBkLWRrdFFfZlJQUkZtUXFmRkxVMjZ3aVVoejNTRlhRdVVQeXN4dThRYmI3VWx4QWJnTU1YN2IzNnBzb3paRHRGQQ?oc=5",
-      "snippet": "State of AI in the Enterprise in 2026 Deloitte",
-      "published": "2026-11-26T14:30:18+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-28T21:58:03.609877+00:00"
-    },
-    {
-      "id": "58957dfe5af2",
-      "title": "AI is a Tool for Your Best People and a Mentor for Your Newest Ones",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNank1QzVfVTFhVHA2YjNRc0otZk1XMTl5azVuSVRhRnJvWVAyV2xEZGdPZnMzTDRlcGlTRWpfamF3YlBsbUVHNEJSai1GRDFKd0xEeWtKVllaZXI4azZTVk82eXFtUTViWW5QYkdlUXhoWkl4YTU4N1B0QU9DRmYwRU9PNnNZcjBINnY3c2plTWRmZ1JDaDRRRVRJNFJrZWtIYmRoU2szUzhIWXFOeUFXQWkwTHJjZklfSERsTkNn?oc=5",
-      "snippet": "AI is a Tool for Your Best People and a Mentor for Your Newest Ones CPA Practice Advisor",
-      "published": "2026-11-26T14:28:07+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-26T23:25:08.473299+00:00"
-    },
-    {
-      "id": "9a36545a25c6",
-      "title": "Deloitte Digital launches agentic marketing-workflow tools",
-      "publisher": "MarkHub24",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUjBHUVlVSVM0OG5KUVlfNmtNMVpzcl8wNGVwVFNya1AzeGNha1hZTEtkV3pJMFBvc1NOQmF1Vm5TTGF6djJPM0dDZEl3cDZsb0IxdUxWUmtiTWFFVXFENVBaUGdOODdMcldaNUpZdlhDVjFTVlRnWlNtLUZveEVlakRuZHB5c2s1Y19ETlgxcExtTXc?oc=5",
-      "snippet": "Deloitte Digital launches agentic marketing-workflow tools MarkHub24",
-      "published": "2026-11-26T13:06:14+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-26T23:25:08.473299+00:00"
-    },
-    {
-      "id": "7ba7f9c129de",
-      "title": "The next phase of AI: from productivity to transformation",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbzZDbmVJdUMxRGVSSlVtakxNTFBaZHJPNU5oZlpwMUxEUHAzbnNlcjFrU2VWV0RxbDBwMTc2OU4xWDJSSTNMVjRrYjlRVFFVOTlVcVZaVE5vNGFpdkIzWk1uN1c5eEpZOHJXaVFlcXI5WFZ6N0lwNXdFSldzUXoxb2pDVlZDaUlMWlVOU2pFMjk4M2M5cGt1OQ?oc=5",
-      "snippet": "The next phase of AI: from productivity to transformation EY",
-      "published": "2026-11-26T08:00:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-27T23:06:12.147667+00:00"
-    },
-    {
-      "id": "c0de53c85efd",
-      "title": "WA Suspends Deloitte Over AI-Flawed Merger Report",
-      "publisher": "CASRAI",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT1RlUU9WSlFzWGk2dndJSU9yWlBFZURocUVSMDFZcFBTNDVzYzEzYXloS1l6QW9DNVk1T0VqVlBlcEVWNHZoNFQ2SjgtTll4RUh3ZTNOX2U4VjBxTjRhdm1JM3VfZmFDQVlyNW0xSW1wTXhzZnIzMUpFcEdpTjBRQnlmaHd5MnhBNUxVMg?oc=5",
-      "snippet": "WA Suspends Deloitte Over AI-Flawed Merger Report CASRAI",
-      "published": "2026-11-26T03:02:47+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-26T23:25:08.473299+00:00"
-    },
-    {
-      "id": "6fecb70dc5e3",
-      "title": "Better real estate decisions need more than AI",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS05KZDBXaGVwbmNEN1dZUE81RTlVVFBOUTI1NlRiV3BxUU8zQ2tXaEhETjlqWmdRWkJtSlJBXzVYUW10RG1fR1NyT1dFZy1WX2ZxN3pfZkpQMXN0c0d3RktvNnh1aTEya1Y5T1JCNUN1X0VBaU5JektVVW9CVE51azQ5NzNDTHF3NGc1dVJjRVY1YmpGS1JqMVdVczdyZw?oc=5",
-      "snippet": "Better real estate decisions need more than AI Deloitte",
-      "published": "2026-11-26T02:28:41+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-26T23:25:08.473299+00:00"
-    },
-    {
-      "id": "c9ccdc29faa1",
-      "title": "The AI-ready clinical operating model",
-      "publisher": "kpmg.com",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTTFFOVVBWGE2cks2OFF4aUdVOTlRWDFnSTRlaXJqX19HcGhhZlFZemhCX1E0UWpZS1RZVnZuTEFHbGVMOXAyckc2ZWdXNGRpRHlYd2pKVG5VWGlnQUJmRnpGbi02Rkh5UWRoVHYxWnFCMWF6V3pjWDc5SUlzeDd5bQ?oc=5",
-      "snippet": "The AI-ready clinical operating model kpmg.com",
-      "published": "2026-11-25T23:42:38+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-27T23:06:12.147667+00:00"
-    },
-    {
-      "id": "ac77a870a7d4",
-      "title": "Unlocking AI value in insurance",
-      "publisher": "kpmg.com",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVi1DRnFiLXFTUklMWGtTYW1YdVNIUmJaajlKS3doUnprUUZhYU1abUNUcWRPMEljTEhhN3hjSnRWY0c3eFFoVHJrUmtGYWxaS0dTekFoRXUyeFhZUUFoQzhDTHM5NUo1R2F4LVVaR1ItYy1HRVRodWxlZnI0ODQ4ZWgwQVJKdzc1UFNSZHRMcw?oc=5",
-      "snippet": "Unlocking AI value in insurance kpmg.com",
-      "published": "2026-11-25T20:54:35+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-26T23:25:08.473299+00:00"
     }
   ]
 }
