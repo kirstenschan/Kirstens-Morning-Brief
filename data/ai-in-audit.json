@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-26T19:14:16.000630+00:00",
+  "updated": "2026-12-27T19:20:18.494625+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -10,32 +10,84 @@
   ],
   "recap": {
     "written_by": "rules",
-    "quick_take": "3 new AI in Audit stories since yesterday.",
+    "quick_take": "4 new AI in Audit stories since yesterday.",
     "standouts": [
       {
-        "id": "15d7440530ea",
-        "title": "KPMG Clara intelligence (KCi): AI Audit Rollout 2027",
+        "id": "5ac870b6c230",
+        "title": "Big Four ride India's growth wave as AI disruption, global integration and audit rotation set up a pivotal",
+        "publisher": "The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOLXdvV0xraU9feGRlWXZpRzRVUVhHd1BmaWRndmlqemhxTWkyOVBaNWh1RU5mVnVvQUZaSzFZcU14Y2VrdjRpUjVhT3pOZVF0YkgzRG8tV1lINWQwZkZuZjZnZ2lqY1g4alFQRzQzWHBNSy03a0djYVRzSm9hNFltSnBGZkxxRk9rOVdfRGdzMmtXYkJuWnpMVTluSU9iNGREN0R4TENrSGVNcTVERm9HOWJSMHMwWk9WNFNGVkNaa0ZoZHdNckdLMFNfQVZuaGtBdkp1N29uSkt5SlNtZ1lVVi1hN0dqQzNMbDNmVWNidnQ5eEc0b2FlSkx3TEphaEMxSC1nbzJ2ZVkwR0UzM1BKYUNtTk5jSHpwbGotd1FaSWhPcDl4T3hpYtIBrgJBVV95cUxOeVFvZGVQa0trSnk1eWhkUmhYU0t1NXg0LTFvbzluWlRGT2k3elplNkxsWXhueHViSHplOFMtUmZWbWxoR3VKZXViUWFHYnpoODFZX21Rb0M1cGhvdUxNR1ZJMjVucWl2Y0pxT2I0UHc3MVRwWThqcW1vSFNiU0oySUlocWUtaE1IWktMR0UzQkpvVzF4dk9ETmxMeDBybFgyTDVJbnVsRXRRUnVqLUJUZUQ1TDVHMGVqeFlkVF9MUVc3QnR2VXpWd2tmZTB4ZTVRTTRBVmhhVlpWS3dZVzJjQUMtRGo0S2ZsM01IN3NSNVZiS0JHSnRMXzJJcmIzWW91RVpWWEtuckExaXBfcEN5TVpPM2pyX1FjQXJxNm5BWTlhaGRmdFhEMUR5TU1nZw?oc=5",
+        "why": "Themes: Firm tools"
+      },
+      {
+        "id": "89dff8563e5f",
+        "title": "KPMG Clara AI: Audit Rollout Hits 2027 Timeline",
         "publisher": "shattered.io",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRTRwb0t2WjJXUUlTVUx0bGVSZlZBUWxITjlUeWVieks5RU51ZnN2RUFIUVBUckEwX0E2T0w3VFh0ek1EYXBFMEo0MHlpMlpNNWlfT1N6VHdvWE9BckFWWVo4ci1CdzlqeElsd2xCeUZCZWFzczRGaDdEWWNXTW5femR0Z1RDVHpzZTBvbWV2UE9zS29FRjdhOXI2V1Bsd09Rakd3bEFNc0p1TFVoRkE?oc=5",
         "why": "Themes: Firm tools"
       },
       {
-        "id": "32fbacd53ede",
-        "title": "How AI Is Changing KPMG\u2019s Audit Process",
-        "publisher": "WEEX",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaEIyOHZ2ajZEdHc3WE4zZlVUMlVhOXpjNTZ4WC01eUpXSmdUMXdIRUIwZkNzVTAzSHhCak8wT2ZnNmNJQlhYLUx4R0dHSExBdGI1ZW9TSmJma0pEZU5mMWI0YXFwVmVFZ2hPOHR0TTdIU3VBMHBieGdSV3hCVjhVYUxmbzFPenl1a1FHOFJyaWEzY3paYTJEY3B3UDc?oc=5",
-        "why": "Themes: Firm tools"
-      },
-      {
-        "id": "76a825ff51b9",
-        "title": "KPMG Artificial Intelligence Audits: 2027 Rollout",
-        "publisher": "Bitcoin Foundation",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZl9NSmdfcklYNnM3clVVbmY3VkVqV0c3aURlX1dESlJtanlMd2pjMkxXWEl4YkNRVGhRUDhnbUo5VEVLZ2otVWtSVmdyN3dxTlNramVtdGN0Tk13X19aLUxWLWt2U01uR0lxRGZpanNtMDdiWnJWVHlXR2hydEFfOC16SDlCdDdpd18yM1dsSmk5NlVaRHdlZQ?oc=5",
+        "id": "3353db40b99a",
+        "title": "Five ways banks turn GCCs into AI value engines",
+        "publisher": "EY",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2xONi1ldlptcjFxdmRZVFdSczVKVjVqeU9mWkxTSHJTZ3pWNk5lUmpOU2NxeFFMdXVfNEpTcHJGdjF0eXdXLWMzVTVsZFR5dHR3eEpFSkhiYXlTaHMxY2dpTlpPaUJJc0g4enJqYjdlTXBERlZQVERpbnpHT0JuNWFzRkx3TDBINkFlQTJvM1RCNUxYeXl3ZXh1WDFjejhFY0Rva2Q5LW4tbjlrTlhZSEtpcHRIRm14Z0ZUUFpUUQ?oc=5",
         "why": "Themes: Firm tools"
       }
     ]
   },
   "stories": [
+    {
+      "id": "5ac870b6c230",
+      "title": "Big Four ride India's growth wave as AI disruption, global integration and audit rotation set up a pivotal",
+      "publisher": "The Economic Times",
+      "seen_in": [
+        "Deloitte",
+        "PwC",
+        "EY",
+        "KPMG",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOLXdvV0xraU9feGRlWXZpRzRVUVhHd1BmaWRndmlqemhxTWkyOVBaNWh1RU5mVnVvQUZaSzFZcU14Y2VrdjRpUjVhT3pOZVF0YkgzRG8tV1lINWQwZkZuZjZnZ2lqY1g4alFQRzQzWHBNSy03a0djYVRzSm9hNFltSnBGZkxxRk9rOVdfRGdzMmtXYkJuWnpMVTluSU9iNGREN0R4TENrSGVNcTVERm9HOWJSMHMwWk9WNFNGVkNaa0ZoZHdNckdLMFNfQVZuaGtBdkp1N29uSkt5SlNtZ1lVVi1hN0dqQzNMbDNmVWNidnQ5eEc0b2FlSkx3TEphaEMxSC1nbzJ2ZVkwR0UzM1BKYUNtTk5jSHpwbGotd1FaSWhPcDl4T3hpYtIBrgJBVV95cUxOeVFvZGVQa0trSnk1eWhkUmhYU0t1NXg0LTFvbzluWlRGT2k3elplNkxsWXhueHViSHplOFMtUmZWbWxoR3VKZXViUWFHYnpoODFZX21Rb0M1cGhvdUxNR1ZJMjVucWl2Y0pxT2I0UHc3MVRwWThqcW1vSFNiU0oySUlocWUtaE1IWktMR0UzQkpvVzF4dk9ETmxMeDBybFgyTDVJbnVsRXRRUnVqLUJUZUQ1TDVHMGVqeFlkVF9MUVc3QnR2VXpWd2tmZTB4ZTVRTTRBVmhhVlpWS3dZVzJjQUMtRGo0S2ZsM01IN3NSNVZiS0JHSnRMXzJJcmIzWW91RVpWWEtuckExaXBfcEN5TVpPM2pyX1FjQXJxNm5BWTlhaGRmdFhEMUR5TU1nZw?oc=5",
+      "snippet": "Big Four ride India's growth wave as AI disruption, global integration and audit rotation set up a pivotal The Economic Times",
+      "published": "2026-12-27T18:08:01+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-27T19:20:18.494625+00:00"
+    },
+    {
+      "id": "1048f5b49aec",
+      "title": "AT Think AI beat accountants on two recent tests, but your ledger is a different ballgame",
+      "publisher": "Accounting Today",
+      "seen_in": [
+        "Accounting Today",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVzZJYWkzN0V3LXFORUt1RV9DOE1FNEhVekZ3QWlCUmRsTllhZlJSLW5odnh2czNoaHBZeW9XVU1ZaDM3dnp6d3lSZWNJMWFzRlVEVWlfQjAySFJERGlVa2ZheV96VzdweWVCbUh0RUZ5VG93dFl0Slc2d2gzMWY2NnV2bkZjUE9vNy05LV9Jc2NGV01ITEJKTXlrYlotSVdHOUI3RlhrZTZPekwxTmRBckhDMlJ4cUtOMjhN?oc=5",
+      "snippet": "AT Think AI beat accountants on two recent tests, but your ledger is a different ballgame Accounting Today",
+      "published": "2026-12-27T02:00:00+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-27T19:20:18.494625+00:00"
+    },
+    {
+      "id": "89dff8563e5f",
+      "title": "KPMG Clara AI: Audit Rollout Hits 2027 Timeline",
+      "publisher": "shattered.io",
+      "seen_in": [
+        "Deloitte",
+        "KPMG",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRTRwb0t2WjJXUUlTVUx0bGVSZlZBUWxITjlUeWVieks5RU51ZnN2RUFIUVBUckEwX0E2T0w3VFh0ek1EYXBFMEo0MHlpMlpNNWlfT1N6VHdvWE9BckFWWVo4ci1CdzlqeElsd2xCeUZCZWFzczRGaDdEWWNXTW5femR0Z1RDVHpzZTBvbWV2UE9zS29FRjdhOXI2V1Bsd09Rakd3bEFNc0p1TFVoRkE?oc=5",
+      "snippet": "KPMG Clara AI: Audit Rollout Hits 2027 Timeline shattered.io",
+      "published": "2026-12-26T11:18:42+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-27T19:20:18.494625+00:00"
+    },
     {
       "id": "15d7440530ea",
       "title": "KPMG Clara intelligence (KCi): AI Audit Rollout 2027",
@@ -522,6 +574,21 @@
         "Other"
       ],
       "first_seen": "2026-12-22T20:38:28.561874+00:00"
+    },
+    {
+      "id": "3353db40b99a",
+      "title": "Five ways banks turn GCCs into AI value engines",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2xONi1ldlptcjFxdmRZVFdSczVKVjVqeU9mWkxTSHJTZ3pWNk5lUmpOU2NxeFFMdXVfNEpTcHJGdjF0eXdXLWMzVTVsZFR5dHR3eEpFSkhiYXlTaHMxY2dpTlpPaUJJc0g4enJqYjdlTXBERlZQVERpbnpHT0JuNWFzRkx3TDBINkFlQTJvM1RCNUxYeXl3ZXh1WDFjejhFY0Rva2Q5LW4tbjlrTlhZSEtpcHRIRm14Z0ZUUFpUUQ?oc=5",
+      "snippet": "Five ways banks turn GCCs into AI value engines EY",
+      "published": "2026-12-22T04:53:27+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-27T19:20:18.494625+00:00"
     },
     {
       "id": "735ef3214764",
@@ -5792,115 +5859,6 @@
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUlJEUXQzaTY2UlpxeUp2VUt4eU9VZl9mYVVWcXY1SmtCdGdOTDFGeWxzRW9aUG9OQWdwQldrNzJ2T2Yzakhtd0JhV3FWYldueEJqUDdVc1VtbWhLNGd2ZUQ3ay1DS2pKdWxxZ2I4STBweDRHUDFHWXA2MndJZzNKNno2VDI5dzRIRUZYMlI0TzdaNjBJVUN6ejRMRl93RzVDbm9RMmNyZk1WTWNxdHVQc0Nidi11UDRLdmVWRGVPamlpVHJCcWpfMS1hMHRKNDYtVVM3dkJtRmFsa0k?oc=5",
       "snippet": "Friday Footnotes: 'Tech-Forward' Doesn't Describe Most Accounting Firms; Brother Can You Spare Some AI Tokens? | 11.27.26 Going Concern",
       "published": "2026-11-27T22:00:00+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-28T21:58:03.609877+00:00"
-    },
-    {
-      "id": "9fad98bbe55c",
-      "title": "KPMG rolls out three new AI cybersecurity offerings",
-      "publisher": "Consulting.us",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzhJdW9URDVnWU9KczRTN1BIRUdLb3FUZFdBOFhJRklZV2ZNMlRhek1RZmxrUzVfZWZIeDJqUktLZm9lU2g2SFVDX1B0dFNYQWU5blFFVkl3UmJCeWZ0QzNLdkYtUjVIQTZRdV9xRUFMRzNHVmRSaUFRWkRaUXJBRGN5YWtIOHFXTlVJUEV6c2stZ9IBlwFBVV95cUxOcG1kTmczSmh3SFZ0RzJLNjVxNU8ycG1jRGhnd0EtMnF6dmhETWwtUTEtd1dnUkwzQWNTNkotY2F2ZlJSb0VTYnluRk1zMHBZdzNZX1R6VzQwRktaSVIwR3VybVI1Um5uNExzNWl4UUdTWWdvQi05bU8teDR4NGQ5U1JGVDN0Z2NHVGtjaEdlY0o3clpJNXZZ?oc=5",
-      "snippet": "KPMG rolls out three new AI cybersecurity offerings Consulting.us",
-      "published": "2026-11-27T15:21:10+00:00",
-      "themes": [
-        "Firm tools",
-        "Risk & controls"
-      ],
-      "first_seen": "2026-11-27T23:06:12.147667+00:00"
-    },
-    {
-      "id": "4f9d9a0841c9",
-      "title": "EY Launches AI Academy for Clients in the Middle East and North Africa",
-      "publisher": "https://www.big4news.com/",
-      "seen_in": [
-        "PwC",
-        "EY",
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Xc3FsYUswUEFnSDF3bC1lb3hlNkwxYmRVU3hyZ1RDMmRJcFAxQTVUNTFuNnhyODMxV2F6S0RUekdQdkl4bWVRZFBHQWNuTC1aY0dzUXo2dDBSMjc4SWxHTm1WMDlxcGZDdkhxYkRKNDRzWGs?oc=5",
-      "snippet": "EY Launches AI Academy for Clients in the Middle East and North Africa https://www.big4news.com/",
-      "published": "2026-11-27T13:06:02+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-27T23:06:12.147667+00:00"
-    },
-    {
-      "id": "8642b2a8e487",
-      "title": "Op-Ed: Is AI replacing auditors?",
-      "publisher": "ITWeb Africa",
-      "seen_in": [
-        "KPMG",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYmh5ekI3QjJUT3VOUU16cGZPZFNLXzgyNWFycW1sWkNNSWs5cGlXUVB6MXpmV1NCNDVGTm5lYkcxa3pUb3ZKTnRYSjVPMHhjemk3elNfbVF3eXpqeE84NEN2ZTNPVFZBY1FPV3JpRkw0Zk0taTBqdVI1QXZHYi1TRUdB?oc=5",
-      "snippet": "Op-Ed: Is AI replacing auditors? ITWeb Africa",
-      "published": "2026-11-27T10:09:33+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-27T23:06:12.147667+00:00"
-    },
-    {
-      "id": "bc7f3d76947e",
-      "title": "AI makes human judgement more valuable, but harder to learn",
-      "publisher": "PwC",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTGtYOWpSY3pSN2RhRHl4NDdNSjR1T2pfRk9HRkQzeVFobGJ0aTNXWEZtQm5oX2RGbEZvUG9mOUhPX1BteV9EM0pqU2VNbEJQcmdOY3pWc0JsSUxFaU9jLTBTTHVodUhCX3dvaEtDUXFCbkQ2V3h4NzVIdWcxRU5oVU0tWC1qWTFM?oc=5",
-      "snippet": "AI makes human judgement more valuable, but harder to learn PwC",
-      "published": "2026-11-27T07:30:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-27T23:06:12.147667+00:00"
-    },
-    {
-      "id": "dd45ddaa63fb",
-      "title": "Miles Masterclass Launches the World's First AI Labs for Accountants at the World Congress of Accountants in Seoul",
-      "publisher": "Yahoo Finance",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODNFUnFwUlpHZnNwZDRzR2xIOWxSZW5VOTFxc29TZjVQbWx6REM2eVdmZG5iS3lzT01lTkFnZjNiQ2E3OXFsT005Y3VqTXdNbFhWd2ZCeTM4QXR4ejJlT0lyQ29mc0J1WGo1cWVkb0o3WlFjb1Rmai1kelVSRUJiZVl3QkxMU1hlV2Rsb3FVYTRKUzVaR1YtRkVOWkNFM0FPME0tUDVR?oc=5",
-      "snippet": "Miles Masterclass Launches the World's First AI Labs for Accountants at the World Congress of Accountants in Seoul Yahoo Finance",
-      "published": "2026-11-27T06:34:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-29T21:58:44.365290+00:00"
-    },
-    {
-      "id": "21b56631f8e8",
-      "title": "Deloitte Apologises for AI-Caused Errors in Merger Report",
-      "publisher": "Wisevoter",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWMxRVE0dmpaeFlHVTlsZ3JvdDlMMk1GaFhJTm04dzhRTVFVaklwNWRBUDJlMVN2cFFuRE0xb1R2YVRZVWRSbTRhWUg4Y25wTzB5dGZOSE53cHNneGhBYkIxYWF3MmFQQ0NSWndoUnBhTlExdFBGbC1yTFF5VW91R2FQaHFHYTJma1RDbXJJWE16WmJwam5zMWJweFJlNWNUSDVpNQ?oc=5",
-      "snippet": "Deloitte Apologises for AI-Caused Errors in Merger Report Wisevoter",
-      "published": "2026-11-27T06:03:28+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-27T23:06:12.147667+00:00"
-    },
-    {
-      "id": "1df5d64f4c0f",
-      "title": "Major accounting firm apologises over AI mistakes",
-      "publisher": "The Nightly",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNXpBN3RLZ2Q5MUFOM2NtN1dfTTVkZlhRdi1WakpUcmM0dzBndl82Y1h0ZUJIMVNtWXozWXY4cmh4RTU5TlRCZTRrc3NKM05fM2Jxc1c0ZWtTMnBYVGF2M2V5ZTlDX051UnRYWnkzeVlzblZsRlJrV2lKMVNZdWo2ejJSdnpBNlZKOHp4TkFCZXJOc0RJMHlJbmdNRkprblpPblBwYmpLTFdiUXhVaHUyNTNaR0pkMGdQd0RtQ2xUV1RBUmJJMTdUYUhTSmR1VjFvcTl2RWRhUHRWV2RMNGtUYXln?oc=5",
-      "snippet": "Major accounting firm apologises over AI mistakes The Nightly",
-      "published": "2026-11-27T05:55:42+00:00",
       "themes": [
         "Other"
       ],
