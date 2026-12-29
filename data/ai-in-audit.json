@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-29T00:00:31.817186+00:00",
+  "updated": "2026-12-29T21:40:18.708967+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -10,32 +10,79 @@
   ],
   "recap": {
     "written_by": "rules",
-    "quick_take": "6 new AI in Audit stories since yesterday.",
+    "quick_take": "4 new AI in Audit stories since yesterday.",
     "standouts": [
       {
-        "id": "46cc07e70709",
-        "title": "Redesigning Work: The Evolving Role of HR in an AI-Driven Enterprise",
-        "publisher": "kpmg.com",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUE0zazBBc0Z4UV9WZmFMMDgydnZPQ0hLV1IydEpGX2pNODdKM0o5VTZMOEpKdTVNY1pmN1BXMHBKb0FhV1pyNk9sVjc5eHMzOFU0NWNUb1FheUxtamVpY0RpSzFkcXNuei1tVENybFpkZGtLV0JUTjFfaVZKZmRhTGxWdmMyTjgwbk40T1lWRFZzdXZON1ZFc0FaeFN3R05QYVhPUUhyZnJjamtTSE9Yc3VR?oc=5",
-        "why": "Themes: Firm tools"
-      },
-      {
-        "id": "992657ff2c32",
-        "title": "From pilots to performance: How can forward deployed engineering (FDE) turn AI investment into enterprise value?",
-        "publisher": "EY",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQemF4b1BaTFRxdzlrM3VuLXF4RHN2T052dFpsVDNxd01lUFhjNmtQdHJLYTJVVXZxWTkzV0NDX014eGRpLUpvLTdDQ1B5VjZ1c2ZLS19VcXU0QUx3a01qSGs2RHBIOHpBaTV2bWFOelktWHBvdjRRWjl6M21QM25JRGd3UzAtZm1DNUlNVER5QU52YXBxWWlWSHNEb2thRFZYQlRzTFRQV2x4UTYxb1AzeFBndU9sa3ltRklzcW5ZY1AyTEZJeEo1YXJSNUtpcndZWmZkRUdTaW9aSjA?oc=5",
-        "why": "Themes: Firm tools"
-      },
-      {
-        "id": "5c840585edc5",
-        "title": "Orgs plan to fund AI by reallocating from other parts of budget",
+        "id": "2b078ca15c17",
+        "title": "AT Think Beyond the billable hour in the age of AI",
         "publisher": "Accounting Today",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWstTzhNdGZwcS1qeWJUUGRzbG1VT0QtUHJOeEZjcW9VVWZBYjdWTlN1aTRrQVBsWWNVZ3h3U0pBQnNaWXBmeXRqVElPQzU2SU9ZczJPTnFTMm9lWklIUzdaQmtpWVg5RWFzWHlpNVFzZjFNRnQxYTVTQWI4NHdONkc1dFZCZjhZVy1fekFaaDBPYmVSQy03S3U3UE5YQzRlR3c?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWTJYb08xeW9jMTdkSloyejg3OU9uc1RoYWZJRlFJVWFGZGN5azhlblVZajVTclVJcmtVMEx3cVFJY1BSV2xzQThEajlreFZUNl95cXZ3RTlISDNxZ1RQMkl0Y3RCVTlyRjNTd1IzaFRDNE80c01uV2ZaQXJuRFd1RXRlMmdsLV93?oc=5",
         "why": "Themes: Other"
+      },
+      {
+        "id": "5a0172526aaa",
+        "title": "AI Trust and Governance in the age of Super Intelligence",
+        "publisher": "EY",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wMmNacmgyd2c1WmtqVjc0ZDZyaXdvS1RKRjF4ZWZUNDBxM3VNNHowdG5pbTI4eGVnNkZzMTlzVVBBYnFwb2hqcEZzSVZtYzZidDdZVV9zRm44djE5VG1tWjN2NVJUYzlfYXdXaGJvV2JVdw?oc=5",
+        "why": "Themes: Firm tools, Risk & controls"
+      },
+      {
+        "id": "d0ee1ab200dd",
+        "title": "QoEAgent Revolutionizes M&A Due Diligence with CPA-Reviewed AI Quality of Earnings",
+        "publisher": "FF News",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNXNnZE9oTE5SSVppVnJZajNfa3IwQmdRdTloSHk0YV9Qd3dXNHMzRGkwZW9XcGVnN1hubDZHeFFUTTEwTGl4TVI5eEY2RENfemY1SDgtOE9VakdORDRtVExoUkZMTXB3MGZuWlRBYXFBUEtvSWEtV1NtdThZOGNNNm1tZnpSWmd6dGROWERlbmViSUE2OU0waFpIRHJGNlFjYk1Zclh6UTlfS0JueWpJRA?oc=5",
+        "why": "Themes: Firm tools"
       }
     ]
   },
   "stories": [
+    {
+      "id": "2b078ca15c17",
+      "title": "AT Think Beyond the billable hour in the age of AI",
+      "publisher": "Accounting Today",
+      "seen_in": [
+        "AICPA",
+        "Accounting Today",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWTJYb08xeW9jMTdkSloyejg3OU9uc1RoYWZJRlFJVWFGZGN5azhlblVZajVTclVJcmtVMEx3cVFJY1BSV2xzQThEajlreFZUNl95cXZ3RTlISDNxZ1RQMkl0Y3RCVTlyRjNTd1IzaFRDNE80c01uV2ZaQXJuRFd1RXRlMmdsLV93?oc=5",
+      "snippet": "AT Think Beyond the billable hour in the age of AI Accounting Today",
+      "published": "2026-12-29T15:20:22+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-29T21:40:18.708967+00:00"
+    },
+    {
+      "id": "d0ee1ab200dd",
+      "title": "QoEAgent Revolutionizes M&A Due Diligence with CPA-Reviewed AI Quality of Earnings",
+      "publisher": "FF News",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNXNnZE9oTE5SSVppVnJZajNfa3IwQmdRdTloSHk0YV9Qd3dXNHMzRGkwZW9XcGVnN1hubDZHeFFUTTEwTGl4TVI5eEY2RENfemY1SDgtOE9VakdORDRtVExoUkZMTXB3MGZuWlRBYXFBUEtvSWEtV1NtdThZOGNNNm1tZnpSWmd6dGROWERlbmViSUE2OU0waFpIRHJGNlFjYk1Zclh6UTlfS0JueWpJRA?oc=5",
+      "snippet": "QoEAgent Revolutionizes M&A Due Diligence with CPA-Reviewed AI Quality of Earnings FF News",
+      "published": "2026-12-29T14:08:43+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-29T21:40:18.708967+00:00"
+    },
+    {
+      "id": "2b32a991b6e3",
+      "title": "Accounting Education Cannot Sleep Through The AI Revolution",
+      "publisher": "ETV Bharat",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbUFTVk85cXdMeHlIeWJuYXJ0UTlFcDJlZC1XT01YM2lVTFJ4dFV1c2U1alJPWmxEd1NTWEMtejlDdld1QTNlWjdlTlNSbzFadXJRUVNoTjBpajJzMXBtaVNxS1ctQUdMRnZwcGxfZFZ0RGgxb1BkM2sybThkX29QMnlrOHF0Q0lXMFBkSFFNa2pRSnp2OW1rSDBPaFJIN096QW5abEhFTGplcGZIN2o1N9IBtgFBVV95cUxOMVR2cENmQmJqb1U1VmNKRGFWc2lkeXVpVDBuaHBLbnF0dno2Wmk1SGVjYTFXLTF4MTJaTGlZTklRTW4weXdHd3FsMFE4elI5ZlVBNEp3TDRqNGdJNlNZeGx0RjV3XzBOVi1aUUc0QzJLS0MyREZOcGxXdDNUMGlaNmZDblR6Z3dMT3JFaHJ5RE5YbV9YdTJwQm42c0oxRzFwMEl3ZnFDbzI4N29QUFFIT211ckJmdw?oc=5",
+      "snippet": "Accounting Education Cannot Sleep Through The AI Revolution ETV Bharat",
+      "published": "2026-12-29T10:28:17+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-29T21:40:18.708967+00:00"
+    },
     {
       "id": "c7980220b934",
       "title": "AI Token Costs and the R&D Tax Credit: An Emerging Opportunity for Technology Companies",
@@ -50,6 +97,22 @@
         "Other"
       ],
       "first_seen": "2026-12-29T00:00:31.817186+00:00"
+    },
+    {
+      "id": "5a0172526aaa",
+      "title": "AI Trust and Governance in the age of Super Intelligence",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wMmNacmgyd2c1WmtqVjc0ZDZyaXdvS1RKRjF4ZWZUNDBxM3VNNHowdG5pbTI4eGVnNkZzMTlzVVBBYnFwb2hqcEZzSVZtYzZidDdZVV9zRm44djE5VG1tWjN2NVJUYzlfYXdXaGJvV2JVdw?oc=5",
+      "snippet": "AI Trust and Governance in the age of Super Intelligence EY",
+      "published": "2026-12-28T18:56:30+00:00",
+      "themes": [
+        "Firm tools",
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-29T21:40:18.708967+00:00"
     },
     {
       "id": "5c840585edc5",
@@ -5849,21 +5912,6 @@
         "Skills & careers"
       ],
       "first_seen": "2026-12-01T05:21:08.713945+00:00"
-    },
-    {
-      "id": "7ad100487d4d",
-      "title": "Cortea's Valentin Neumann: AI is the price of entry in audit, experience is how you win",
-      "publisher": "Dealroom",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdnBIdk9sWkNQX1drU1FNYmFsWDNxRTVpZHZubDluZlNvdnFaWVVOcG5UQWpsVWJhUGZBOS1wOU5OaEczN2xLZ1ctdXR3d3Fnb1UzdWpveVBXTUM2bjEyWmJXRVdubjdZYTdOVFR6dWRsU2JHclUycUg2UnY2cHhHd2MtX3A1MDQ0VjlvdXNmMi0zdlg0Y2NNMG5saU1kdWphQm40ZzZlclFQMWtVdUFkTjRPVXhJV0pod3Zr?oc=5",
-      "snippet": "Cortea's Valentin Neumann: AI is the price of entry in audit, experience is how you win Dealroom",
-      "published": "2026-11-29T15:15:19+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-29T21:58:44.365290+00:00"
     }
   ]
 }
