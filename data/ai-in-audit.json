@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-27T19:20:18.494625+00:00",
+  "updated": "2026-12-29T00:00:31.817186+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -10,32 +10,93 @@
   ],
   "recap": {
     "written_by": "rules",
-    "quick_take": "4 new AI in Audit stories since yesterday.",
+    "quick_take": "6 new AI in Audit stories since yesterday.",
     "standouts": [
       {
-        "id": "5ac870b6c230",
-        "title": "Big Four ride India's growth wave as AI disruption, global integration and audit rotation set up a pivotal",
-        "publisher": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOLXdvV0xraU9feGRlWXZpRzRVUVhHd1BmaWRndmlqemhxTWkyOVBaNWh1RU5mVnVvQUZaSzFZcU14Y2VrdjRpUjVhT3pOZVF0YkgzRG8tV1lINWQwZkZuZjZnZ2lqY1g4alFQRzQzWHBNSy03a0djYVRzSm9hNFltSnBGZkxxRk9rOVdfRGdzMmtXYkJuWnpMVTluSU9iNGREN0R4TENrSGVNcTVERm9HOWJSMHMwWk9WNFNGVkNaa0ZoZHdNckdLMFNfQVZuaGtBdkp1N29uSkt5SlNtZ1lVVi1hN0dqQzNMbDNmVWNidnQ5eEc0b2FlSkx3TEphaEMxSC1nbzJ2ZVkwR0UzM1BKYUNtTk5jSHpwbGotd1FaSWhPcDl4T3hpYtIBrgJBVV95cUxOeVFvZGVQa0trSnk1eWhkUmhYU0t1NXg0LTFvbzluWlRGT2k3elplNkxsWXhueHViSHplOFMtUmZWbWxoR3VKZXViUWFHYnpoODFZX21Rb0M1cGhvdUxNR1ZJMjVucWl2Y0pxT2I0UHc3MVRwWThqcW1vSFNiU0oySUlocWUtaE1IWktMR0UzQkpvVzF4dk9ETmxMeDBybFgyTDVJbnVsRXRRUnVqLUJUZUQ1TDVHMGVqeFlkVF9MUVc3QnR2VXpWd2tmZTB4ZTVRTTRBVmhhVlpWS3dZVzJjQUMtRGo0S2ZsM01IN3NSNVZiS0JHSnRMXzJJcmIzWW91RVpWWEtuckExaXBfcEN5TVpPM2pyX1FjQXJxNm5BWTlhaGRmdFhEMUR5TU1nZw?oc=5",
+        "id": "46cc07e70709",
+        "title": "Redesigning Work: The Evolving Role of HR in an AI-Driven Enterprise",
+        "publisher": "kpmg.com",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUE0zazBBc0Z4UV9WZmFMMDgydnZPQ0hLV1IydEpGX2pNODdKM0o5VTZMOEpKdTVNY1pmN1BXMHBKb0FhV1pyNk9sVjc5eHMzOFU0NWNUb1FheUxtamVpY0RpSzFkcXNuei1tVENybFpkZGtLV0JUTjFfaVZKZmRhTGxWdmMyTjgwbk40T1lWRFZzdXZON1ZFc0FaeFN3R05QYVhPUUhyZnJjamtTSE9Yc3VR?oc=5",
         "why": "Themes: Firm tools"
       },
       {
-        "id": "89dff8563e5f",
-        "title": "KPMG Clara AI: Audit Rollout Hits 2027 Timeline",
-        "publisher": "shattered.io",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRTRwb0t2WjJXUUlTVUx0bGVSZlZBUWxITjlUeWVieks5RU51ZnN2RUFIUVBUckEwX0E2T0w3VFh0ek1EYXBFMEo0MHlpMlpNNWlfT1N6VHdvWE9BckFWWVo4ci1CdzlqeElsd2xCeUZCZWFzczRGaDdEWWNXTW5femR0Z1RDVHpzZTBvbWV2UE9zS29FRjdhOXI2V1Bsd09Rakd3bEFNc0p1TFVoRkE?oc=5",
-        "why": "Themes: Firm tools"
-      },
-      {
-        "id": "3353db40b99a",
-        "title": "Five ways banks turn GCCs into AI value engines",
+        "id": "992657ff2c32",
+        "title": "From pilots to performance: How can forward deployed engineering (FDE) turn AI investment into enterprise value?",
         "publisher": "EY",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc2xONi1ldlptcjFxdmRZVFdSczVKVjVqeU9mWkxTSHJTZ3pWNk5lUmpOU2NxeFFMdXVfNEpTcHJGdjF0eXdXLWMzVTVsZFR5dHR3eEpFSkhiYXlTaHMxY2dpTlpPaUJJc0g4enJqYjdlTXBERlZQVERpbnpHT0JuNWFzRkx3TDBINkFlQTJvM1RCNUxYeXl3ZXh1WDFjejhFY0Rva2Q5LW4tbjlrTlhZSEtpcHRIRm14Z0ZUUFpUUQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQemF4b1BaTFRxdzlrM3VuLXF4RHN2T052dFpsVDNxd01lUFhjNmtQdHJLYTJVVXZxWTkzV0NDX014eGRpLUpvLTdDQ1B5VjZ1c2ZLS19VcXU0QUx3a01qSGs2RHBIOHpBaTV2bWFOelktWHBvdjRRWjl6M21QM25JRGd3UzAtZm1DNUlNVER5QU52YXBxWWlWSHNEb2thRFZYQlRzTFRQV2x4UTYxb1AzeFBndU9sa3ltRklzcW5ZY1AyTEZJeEo1YXJSNUtpcndZWmZkRUdTaW9aSjA?oc=5",
         "why": "Themes: Firm tools"
+      },
+      {
+        "id": "5c840585edc5",
+        "title": "Orgs plan to fund AI by reallocating from other parts of budget",
+        "publisher": "Accounting Today",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWstTzhNdGZwcS1qeWJUUGRzbG1VT0QtUHJOeEZjcW9VVWZBYjdWTlN1aTRrQVBsWWNVZ3h3U0pBQnNaWXBmeXRqVElPQzU2SU9ZczJPTnFTMm9lWklIUzdaQmtpWVg5RWFzWHlpNVFzZjFNRnQxYTVTQWI4NHdONkc1dFZCZjhZVy1fekFaaDBPYmVSQy03S3U3UE5YQzRlR3c?oc=5",
+        "why": "Themes: Other"
       }
     ]
   },
   "stories": [
+    {
+      "id": "c7980220b934",
+      "title": "AI Token Costs and the R&D Tax Credit: An Emerging Opportunity for Technology Companies",
+      "publisher": "CPA Practice Advisor",
+      "seen_in": [
+        "CPA Practice Advisor"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYVllaXBjbjR6VEt1TlZhTVBkZ1dlc195NkgyMk4yeTB1aGZGWDdwRTAtNUk1VncycVk4UDBXNUwycmo3QU5lbEVWQmNNdVFRclBPOG1rVUhJS3cteElXN3JEVHZrcHJMbldqS1d5WE81RmxueE9IRWk2ZjJSbTNqM3ZkQm16Q0piRzlpRjh0cW5xNWtxY081Z0tnYkJMcFNXRlZ4cjdCYkhqYm1XUGRwRjYwQ2FyX2NOZU1WdVZhcmRJdzhRVklySHJwQnV3cUVnQXhZMUZB?oc=5",
+      "snippet": "AI Token Costs and the R&D Tax Credit: An Emerging Opportunity for Technology Companies CPA Practice Advisor",
+      "published": "2026-12-28T21:07:16+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-29T00:00:31.817186+00:00"
+    },
+    {
+      "id": "5c840585edc5",
+      "title": "Orgs plan to fund AI by reallocating from other parts of budget",
+      "publisher": "Accounting Today",
+      "seen_in": [
+        "Accounting Today",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeWstTzhNdGZwcS1qeWJUUGRzbG1VT0QtUHJOeEZjcW9VVWZBYjdWTlN1aTRrQVBsWWNVZ3h3U0pBQnNaWXBmeXRqVElPQzU2SU9ZczJPTnFTMm9lWklIUzdaQmtpWVg5RWFzWHlpNVFzZjFNRnQxYTVTQWI4NHdONkc1dFZCZjhZVy1fekFaaDBPYmVSQy03S3U3UE5YQzRlR3c?oc=5",
+      "snippet": "Orgs plan to fund AI by reallocating from other parts of budget Accounting Today",
+      "published": "2026-12-28T17:59:53+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-29T00:00:31.817186+00:00"
+    },
+    {
+      "id": "46cc07e70709",
+      "title": "Redesigning Work: The Evolving Role of HR in an AI-Driven Enterprise",
+      "publisher": "kpmg.com",
+      "seen_in": [
+        "KPMG"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUE0zazBBc0Z4UV9WZmFMMDgydnZPQ0hLV1IydEpGX2pNODdKM0o5VTZMOEpKdTVNY1pmN1BXMHBKb0FhV1pyNk9sVjc5eHMzOFU0NWNUb1FheUxtamVpY0RpSzFkcXNuei1tVENybFpkZGtLV0JUTjFfaVZKZmRhTGxWdmMyTjgwbk40T1lWRFZzdXZON1ZFc0FaeFN3R05QYVhPUUhyZnJjamtTSE9Yc3VR?oc=5",
+      "snippet": "Redesigning Work: The Evolving Role of HR in an AI-Driven Enterprise kpmg.com",
+      "published": "2026-12-28T04:37:49+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-29T00:00:31.817186+00:00"
+    },
+    {
+      "id": "9b17ef606f41",
+      "title": "Korean Accountants' Business Sentiment Turns Negative on Trade, AI Risks",
+      "publisher": "Seoul Economic Daily",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQczhPLUpHdFBIMU5tZUJkdWxPdVZVWnJPOGhVM0gtTlNrM1pWUzdiNkluN0paRHNXYW9aWDNlMWQ1Q2lCSVhHSWdUcGdZeWI5VEZhakNuZE85bGFwTHlXaEdlTlZlaDdxNXNNb1dTR0JfS0dITE1JMFhIci0zS0xjeUZQX0lBN0tzZTkwWi1yU1lleFVUajlYWUgtT1U?oc=5",
+      "snippet": "Korean Accountants' Business Sentiment Turns Negative on Trade, AI Risks Seoul Economic Daily",
+      "published": "2026-12-28T01:54:41+00:00",
+      "themes": [
+        "Risk & controls"
+      ],
+      "first_seen": "2026-12-29T00:00:31.817186+00:00"
+    },
     {
       "id": "5ac870b6c230",
       "title": "Big Four ride India's growth wave as AI disruption, global integration and audit rotation set up a pivotal",
@@ -61,7 +122,8 @@
       "publisher": "Accounting Today",
       "seen_in": [
         "Accounting Today",
-        "General"
+        "General",
+        "AICPA"
       ],
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVzZJYWkzN0V3LXFORUt1RV9DOE1FNEhVekZ3QWlCUmRsTllhZlJSLW5odnh2czNoaHBZeW9XVU1ZaDM3dnp6d3lSZWNJMWFzRlVEVWlfQjAySFJERGlVa2ZheV96VzdweWVCbUh0RUZ5VG93dFl0Slc2d2gzMWY2NnV2bkZjUE9vNy05LV9Jc2NGV01ITEJKTXlrYlotSVdHOUI3RlhrZTZPekwxTmRBckhDMlJ4cUtOMjhN?oc=5",
       "snippet": "AT Think AI beat accountants on two recent tests, but your ledger is a different ballgame Accounting Today",
@@ -151,6 +213,21 @@
         "Other"
       ],
       "first_seen": "2026-12-24T20:24:35.215494+00:00"
+    },
+    {
+      "id": "ef94d28e573b",
+      "title": "How AI-native CPA firms are rebuilding the modern audit process - San Francisco Business Times",
+      "publisher": "The Business Journals",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY01KR2Z2aldBZC1yMDczbUFXcEJiNVQ0Sk1PYl9tcmlzejRmOUlOaWRBektTcGpFX1paM3BXZVY1M21lRHBZQk12a0doMGRtUnZnOGMtTkdNa3hjZUN6bW9zcW1BVW9lbjFWXzZEOUhPOEhkOVRNTGVWM0ZKY0pMcnVLNDQ3QjBmbkFqOWtfRTBoaUFQakxIN0JyYlNzWmk4SmpyWQ?oc=5",
+      "snippet": "How AI-native CPA firms are rebuilding the modern audit process - San Francisco Business Times The Business Journals",
+      "published": "2026-12-24T14:51:00+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-29T00:00:31.817186+00:00"
     },
     {
       "id": "7d200bebef44",
@@ -574,6 +651,21 @@
         "Other"
       ],
       "first_seen": "2026-12-22T20:38:28.561874+00:00"
+    },
+    {
+      "id": "992657ff2c32",
+      "title": "From pilots to performance: How can forward deployed engineering (FDE) turn AI investment into enterprise value?",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQemF4b1BaTFRxdzlrM3VuLXF4RHN2T052dFpsVDNxd01lUFhjNmtQdHJLYTJVVXZxWTkzV0NDX014eGRpLUpvLTdDQ1B5VjZ1c2ZLS19VcXU0QUx3a01qSGs2RHBIOHpBaTV2bWFOelktWHBvdjRRWjl6M21QM25JRGd3UzAtZm1DNUlNVER5QU52YXBxWWlWSHNEb2thRFZYQlRzTFRQV2x4UTYxb1AzeFBndU9sa3ltRklzcW5ZY1AyTEZJeEo1YXJSNUtpcndZWmZkRUdTaW9aSjA?oc=5",
+      "snippet": "From pilots to performance: How can forward deployed engineering (FDE) turn AI investment into enterprise value? EY",
+      "published": "2026-12-22T08:00:00+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-29T00:00:31.817186+00:00"
     },
     {
       "id": "3353db40b99a",
@@ -5772,97 +5864,6 @@
         "Other"
       ],
       "first_seen": "2026-11-29T21:58:44.365290+00:00"
-    },
-    {
-      "id": "98fc84238069",
-      "title": "Managing the AI impact on organizational resilience",
-      "publisher": "kpmg.com",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTHp6ZDB3NFJXNmV6V0ZmdFRCcjM4ektPMEVRRWpMd0xYLUZ6ZnZoVVk3WlhkVWhLUEx4b2xQcEtvSmJhbEctVVVYb1R1MDR4ZmNBSVh3VlFpenlkcTkzZy1LR2QyQ3ZKclptQWRRLUF1Z1A2aTVXd2dranVRUm5ERkhCd1Z3N0YwSk1zYVpBMzltLXEzN2tnRVVjdHk?oc=5",
-      "snippet": "Managing the AI impact on organizational resilience kpmg.com",
-      "published": "2026-11-28T23:53:05+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-29T21:58:44.365290+00:00"
-    },
-    {
-      "id": "e43d41a65148",
-      "title": "The Human Limitation of Artificial Intelligence",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRUZHX1B3UXJDeWxaVXNjQnE3T1ZUbl9aOG9YWXVvdzg4M1J3aGw4bUxiTzkzRkhOUUwybGphM0NKRGE0czdBcWFxZ24wMURnaldkQWdRZTVwQnNsajVLN3hYZGc4TGdrN21WX3dURVFxVzNzTDBMcm52S1RKWkZMUVhnejh3em01bjVaYXdaTmktUlVzZU05V1VUZGNmRHl5N3Mw?oc=5",
-      "snippet": "The Human Limitation of Artificial Intelligence CPA Practice Advisor",
-      "published": "2026-11-28T20:48:45+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-28T21:58:03.609877+00:00"
-    },
-    {
-      "id": "19a859f1d50b",
-      "title": "Rethinking the AI Revolution in Accounting Part 1 - AI Is Revolutionary: The Fundamentals of Business Are Not.",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOR25URXlsMWplTWxwSE9fVEJQVUJka3BvT1Z6SEt0LThRSXQxSnZtWlJiUVBGRVpfQTNLLWdhVkJkVXl1YXJVSXh1MUd2LVY3cEpaRHVyak1tdndTX0o1MXhfejhmOW9qeGRRdllITmJPbDdmQktDTE54MHZQUDJWWkh1ZUxRZVpyRnI1WUNkLTcwUXluTFdUOUxEVUVDWDJmMkJWZ3NhcFk2OE9PNWVrck02enk3ZFlJQWJaZ2lObTFjT0IySU5SeDFONzE5WUJUUE9wOVV1Q3BlUkR4b0g2bEhZWUlSZmMtdWo4NFlxZjZsZw?oc=5",
-      "snippet": "Rethinking the AI Revolution in Accounting Part 1 - AI Is Revolutionary: The Fundamentals of Business Are Not. CPA Practice Advisor",
-      "published": "2026-11-28T20:22:43+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-28T21:58:03.609877+00:00"
-    },
-    {
-      "id": "3334c85ea2e6",
-      "title": "AI-led analytics, risk-based screening to shape future of employee verification: KPMG",
-      "publisher": "ANI News",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaDlaMXVnNXpfRHVpOEdfUDBrRTNGZUUyVkk0UGRpQzJGMURKWS1rYnFDUUtlSG1zc3lWcTF3cEZmV3J3bExYa2tSQndfSEl4NDdWcWlWNVpCZF8tQzlXMTJPWi03cFhrazV4eTZYOXhfTHFoUDJReDFQSTRTYnNqV3VpQkszekVNN2hueVZVYUFLWHo2bUw3VlQtYWY4VDZpeFFmbG9IZjZYeElzcnp5em1TYl8tdHN2UXFLblN3NzdKaDZNVGtwdjQzVHJ6N1U?oc=5",
-      "snippet": "AI-led analytics, risk-based screening to shape future of employee verification: KPMG ANI News",
-      "published": "2026-11-28T06:37:00+00:00",
-      "themes": [
-        "Firm tools",
-        "Risk & controls"
-      ],
-      "first_seen": "2026-11-29T21:58:44.365290+00:00"
-    },
-    {
-      "id": "6198e2b26e94",
-      "title": "Banke jo\u0161 tra\u017ee ko \u0107e biti odgovoran za AI",
-      "publisher": "kpmg.com",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY1dxMmRIMVYyY0hLVjBzMTVxbmI0cDlWSzZGMFVqWkUxcHZOLU1vOWI1a3BOVDNiUTZKNXFRck1IcHVtSW5fcVRSX3VQaEFfV2dKSmxCVkpfOHVxOGRvVGxmOWNvaWxrQjVOeTN2czRudGxvWTJIYW9GbFV1WGV1MHlJd2ZDX21aLXNXQkpMZzAxTUZ0YS1nNGpaYUNzTFByaWtJRF9tSWEwOGlK?oc=5",
-      "snippet": "Banke jo\u0161 tra\u017ee ko \u0107e biti odgovoran za AI kpmg.com",
-      "published": "2026-11-28T00:50:52+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-11-28T21:58:03.609877+00:00"
-    },
-    {
-      "id": "29dd29947906",
-      "title": "Friday Footnotes: 'Tech-Forward' Doesn't Describe Most Accounting Firms; Brother Can You Spare Some AI Tokens? | 11.27.26",
-      "publisher": "Going Concern",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUlJEUXQzaTY2UlpxeUp2VUt4eU9VZl9mYVVWcXY1SmtCdGdOTDFGeWxzRW9aUG9OQWdwQldrNzJ2T2Yzakhtd0JhV3FWYldueEJqUDdVc1VtbWhLNGd2ZUQ3ay1DS2pKdWxxZ2I4STBweDRHUDFHWXA2MndJZzNKNno2VDI5dzRIRUZYMlI0TzdaNjBJVUN6ejRMRl93RzVDbm9RMmNyZk1WTWNxdHVQc0Nidi11UDRLdmVWRGVPamlpVHJCcWpfMS1hMHRKNDYtVVM3dkJtRmFsa0k?oc=5",
-      "snippet": "Friday Footnotes: 'Tech-Forward' Doesn't Describe Most Accounting Firms; Brother Can You Spare Some AI Tokens? | 11.27.26 Going Concern",
-      "published": "2026-11-27T22:00:00+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-11-28T21:58:03.609877+00:00"
     }
   ]
 }
