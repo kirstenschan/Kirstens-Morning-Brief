@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-29T21:40:18.708967+00:00",
+  "updated": "2026-12-30T23:21:51.097676+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -10,32 +10,114 @@
   ],
   "recap": {
     "written_by": "rules",
-    "quick_take": "4 new AI in Audit stories since yesterday.",
+    "quick_take": "5 new AI in Audit stories since yesterday.",
     "standouts": [
       {
-        "id": "2b078ca15c17",
-        "title": "AT Think Beyond the billable hour in the age of AI",
+        "id": "550ec59bc730",
+        "title": "The year ahead: AI driving change",
         "publisher": "Accounting Today",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWTJYb08xeW9jMTdkSloyejg3OU9uc1RoYWZJRlFJVWFGZGN5azhlblVZajVTclVJcmtVMEx3cVFJY1BSV2xzQThEajlreFZUNl95cXZ3RTlISDNxZ1RQMkl0Y3RCVTlyRjNTd1IzaFRDNE80c01uV2ZaQXJuRFd1RXRlMmdsLV93?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqZWhVRUtWSGZiazRlbjVOWFBwMlFnMTlGZ0hNVFhtMW94T2JmWUtDOFE5Z0REendQSnU5am9rNjNkQVJxUWFJd0gzWWN1VWg0cVNLNVRaeEV3ZkZkUTBxMWd4ZnlJbnRXRFpFTnVHT05TSHZMSm1XMA?oc=5",
         "why": "Themes: Other"
       },
       {
-        "id": "5a0172526aaa",
-        "title": "AI Trust and Governance in the age of Super Intelligence",
-        "publisher": "EY",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wMmNacmgyd2c1WmtqVjc0ZDZyaXdvS1RKRjF4ZWZUNDBxM3VNNHowdG5pbTI4eGVnNkZzMTlzVVBBYnFwb2hqcEZzSVZtYzZidDdZVV9zRm44djE5VG1tWjN2NVJUYzlfYXdXaGJvV2JVdw?oc=5",
-        "why": "Themes: Firm tools, Risk & controls"
+        "id": "738b6b664870",
+        "title": "AT Think AI isn\u2019t for everyone",
+        "publisher": "Accounting Today",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xSzVrRmVRMF9jZ0wtdHNJeEhkNmxGaERlTTBSU2dJcnFobGJCbktmQUttUHdYM3Nia0x2NjNqWE1QTmF3bkRBYXFpaFNoelFoc1daMkViM0doa1kyMTFzQWNHbnlPVW9zRVhvdjFn?oc=5",
+        "why": "Themes: Other"
       },
       {
-        "id": "d0ee1ab200dd",
-        "title": "QoEAgent Revolutionizes M&A Due Diligence with CPA-Reviewed AI Quality of Earnings",
-        "publisher": "FF News",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNXNnZE9oTE5SSVppVnJZajNfa3IwQmdRdTloSHk0YV9Qd3dXNHMzRGkwZW9XcGVnN1hubDZHeFFUTTEwTGl4TVI5eEY2RENfemY1SDgtOE9VakdORDRtVExoUkZMTXB3MGZuWlRBYXFBUEtvSWEtV1NtdThZOGNNNm1tZnpSWmd6dGROWERlbmViSUE2OU0waFpIRHJGNlFjYk1Zclh6UTlfS0JueWpJRA?oc=5",
-        "why": "Themes: Firm tools"
+        "id": "e5404e92874a",
+        "title": "Maintain the auditor's independent judgment in the face of AI.",
+        "publisher": "Vietnam.vn",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbzJ4SUFfSjFhQUE1SnVtVFlzTjRmSzVqR3NEdFU1WlVzaEdmemI5d0RzQkE4Z2xOMG1PTE5Xa0QyMW5qa2dMY2JPc3pJQVVJc3d6ejJKQXF2b1hRMnJ0SS1EOTVHZkpyYnZFS3NEM3Bnb0RZMUNTQ0laU0VHdTJQYQ?oc=5",
+        "why": "Themes: Other"
       }
     ]
   },
   "stories": [
+    {
+      "id": "550ec59bc730",
+      "title": "The year ahead: AI driving change",
+      "publisher": "Accounting Today",
+      "seen_in": [
+        "AICPA",
+        "Accounting Today",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqZWhVRUtWSGZiazRlbjVOWFBwMlFnMTlGZ0hNVFhtMW94T2JmWUtDOFE5Z0REendQSnU5am9rNjNkQVJxUWFJd0gzWWN1VWg0cVNLNVRaeEV3ZkZkUTBxMWd4ZnlJbnRXRFpFTnVHT05TSHZMSm1XMA?oc=5",
+      "snippet": "The year ahead: AI driving change Accounting Today",
+      "published": "2026-12-30T16:33:30+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-30T23:21:51.097676+00:00"
+    },
+    {
+      "id": "738b6b664870",
+      "title": "AT Think AI isn\u2019t for everyone",
+      "publisher": "Accounting Today",
+      "seen_in": [
+        "AICPA",
+        "Accounting Today",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xSzVrRmVRMF9jZ0wtdHNJeEhkNmxGaERlTTBSU2dJcnFobGJCbktmQUttUHdYM3Nia0x2NjNqWE1QTmF3bkRBYXFpaFNoelFoc1daMkViM0doa1kyMTFzQWNHbnlPVW9zRVhvdjFn?oc=5",
+      "snippet": "AT Think AI isn\u2019t for everyone Accounting Today",
+      "published": "2026-12-30T14:30:00+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-30T23:21:51.097676+00:00"
+    },
+    {
+      "id": "81b110874ad3",
+      "title": "Understanding the Proposed EU AI Act",
+      "publisher": "Deloitte",
+      "seen_in": [
+        "Deloitte"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSEtCT1Y3ODQ2ZC1BMmNJdmd6Q1BrRjNrWXVPOEsxdlVtTkl4Ung5eFVpYktsdEM0aVJYc3oxT2VqUFYwVkJMMU04YWFSR1RZRDFSN191QW5Ic1dFUjBBYTdVSnZWdnQ2Y3BrRlJLSDc4NE1nVzBxQXF3cTlGYlplZnFyS0U1NjdFOUxUc2YteDFaczY2MDJzMF9ibw?oc=5",
+      "snippet": "Understanding the Proposed EU AI Act Deloitte",
+      "published": "2026-12-30T08:48:18+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-30T23:21:51.097676+00:00"
+    },
+    {
+      "id": "e5404e92874a",
+      "title": "Maintain the auditor's independent judgment in the face of AI.",
+      "publisher": "Vietnam.vn",
+      "seen_in": [
+        "AICPA",
+        "Deloitte",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbzJ4SUFfSjFhQUE1SnVtVFlzTjRmSzVqR3NEdFU1WlVzaEdmemI5d0RzQkE4Z2xOMG1PTE5Xa0QyMW5qa2dMY2JPc3pJQVVJc3d6ejJKQXF2b1hRMnJ0SS1EOTVHZkpyYnZFS3NEM3Bnb0RZMUNTQ0laU0VHdTJQYQ?oc=5",
+      "snippet": "Maintain the auditor's independent judgment in the face of AI. Vietnam.vn",
+      "published": "2026-12-30T07:10:46+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2026-12-30T23:21:51.097676+00:00"
+    },
+    {
+      "id": "bfe9370a145c",
+      "title": "Symbotic replaces auditor Grant Thornton with Deloitte for fiscal 2027",
+      "publisher": "MLQ.ai",
+      "seen_in": [
+        "Deloitte",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQmQ4d0tSZXM1aTFkcVNCMU5rbzBzRTdTUGwxSDVvVVRLSkp0ZDYzQ3RPVUlMZGlpelRfMzlOYnpTY2lpclZqMFd0R25iNDRjaEFKSm9qZUo4VjRMT1ZrN3JHUk9UaDNUc29iS1RqQmRUU3Iwa1BOeGJfam0wTUw3VWpLY3RBaWxUQ0tHelE0VGcyV2V2N1E?oc=5",
+      "snippet": "Symbotic replaces auditor Grant Thornton with Deloitte for fiscal 2027 MLQ.ai",
+      "published": "2026-12-29T22:50:47+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2026-12-30T23:21:51.097676+00:00"
+    },
     {
       "id": "2b078ca15c17",
       "title": "AT Think Beyond the billable hour in the age of AI",
@@ -5677,238 +5759,6 @@
       "themes": [
         "Firm tools",
         "Risk & controls",
-        "Skills & careers"
-      ],
-      "first_seen": "2026-12-01T05:21:08.713945+00:00"
-    },
-    {
-      "id": "838c61ff33de",
-      "title": "Western Australia suspends Deloitte Australia over AI errors",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Deloitte",
-        "Accounting Today",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdkpEVzV1Y0MzLTJVWkkxUDZKLUxaNTVUZUtOS1huY3ZBVGwtS1FfNUI5U2UyMnJfX2VNOWxFd3I5a3JROHYyX3FZcDctS0RWN3A0SUJjR2xhUVd5X2huVEwySXpGSFpTT2FkVjVzT0xQNk15eHIwRXpDd0YxeXQycmFzd3p6MUZDTVBmeWFyT3ZGVHZUeGwwVFg2Vm5IZw?oc=5",
-      "snippet": "Western Australia suspends Deloitte Australia over AI errors Accounting Today",
-      "published": "2026-11-30T22:00:42+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-01T05:21:08.713945+00:00"
-    },
-    {
-      "id": "8f2bb54bc203",
-      "title": "What Should Accounting Firms Do with the Time AI Gives Back?",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLUVGT2dsX2ltVmY3NzlvRXJib1ZRbWtUcXNtaW9kTDFYMlh6UW9vcDZfY0t1SnVpZzk2cmFDSWt3WHhLQ21jNUZkdlBHRFpBUktEcEZsZkQ0MnpIVktKSmRTejhOOFl3Z3FhSXhzazRDSEh0b2dlQkplSTgzdnhwNjY1cThSeEV4WEVSZ3hhTUNFYjBxcnVsU3NHZ2Rvb09KTFJSdHJqV0VDanZ5YnkxdkxLVQ?oc=5",
-      "snippet": "What Should Accounting Firms Do with the Time AI Gives Back? CPA Practice Advisor",
-      "published": "2026-11-30T20:26:17+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-12-01T05:21:08.713945+00:00"
-    },
-    {
-      "id": "9db88488ca53",
-      "title": "Deloitte Expands AWS Collaboration for Enterprise AI",
-      "publisher": "Inside Public Accounting",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0RtTGhGQ0h3VmFFMEZTYTFZaWM5cDRaNnBEWlJjd3Z4M2ZxZF9PQ2x2OVVfdWhlSDBtaG8zMGd5bTBUZ3NubzVzMmRqSFctejFPWjYyYlhjZGNmRVVrcjUxQVpmSG13SVhUYVN1ZUxfSjNwbkhSbDQ0cV8tWi1mYnRMQkpleXBmRFJNQzE3NHMwckpJUXNiUVk5U2FCbVJpcWlNT3FfN2xMVjY1SDNpUmUyYlVTZw?oc=5",
-      "snippet": "Deloitte Expands AWS Collaboration for Enterprise AI Inside Public Accounting",
-      "published": "2026-11-30T19:10:19+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-05T22:06:21.979552+00:00"
-    },
-    {
-      "id": "ee54a5b2c3dd",
-      "title": "When Software Drafts the Tax Position: Where the Reviewer Sits as AI Moves Into Tax and Compliance Work",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNX084UFh4YXZHX0lEeGVDMWh1N2hCMmVoU1VNTXVFb0gtYUpLQVNwU1ByNU0wSldENEM3TDdZNnVoM0dkdUQya3l4eEhFdGlZS0dDRFhObWxRMDVvcjdBLWJwaGE4eE8xWFprc3A3c1JqblZuXzN6MW9jNzM4Rm5vZkFFMzRPX0lBdWUyWTkxS015eG0teFM2cS1HWlZsd0pVN0ZCaXhfR214eTd1c0dscEFGT2d2RWlpNzI3RDdncHhTY2JvdkFCWWhnbkJ5XzUzUWx4YzlkSjNsc1lrLWI4QWVnRU90QUVVU0hqbA?oc=5",
-      "snippet": "When Software Drafts the Tax Position: Where the Reviewer Sits as AI Moves Into Tax and Compliance Work CPA Practice Advisor",
-      "published": "2026-11-30T18:02:39+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-12-01T05:21:08.713945+00:00"
-    },
-    {
-      "id": "baa60175d4e4",
-      "title": "PwC forms AI and cloud business group under three-year AWS agreement",
-      "publisher": "Superpower Daily",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmhNUC1hZzVidzFCNWNFRVlpOHRBQzNzVDU3WjlqTDVPMFBVYjhydmZRTER3clo2c05KcmJFVk5YTGtlQnVUNkRvSS00V0VwekJqdGFTcnBrUXJFUFpsNDkteXpyNUlHTV94b3VqbnlROXAwNVhudWhySkI3VzB2eUVnU3F0SE83cnpfR1YyUnQ2NlFIR2NNd1VhT2ZhVkR2QXpwMg?oc=5",
-      "snippet": "PwC forms AI and cloud business group under three-year AWS agreement Superpower Daily",
-      "published": "2026-11-30T16:31:02+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-01T05:21:08.713945+00:00"
-    },
-    {
-      "id": "a012e2352340",
-      "title": "Monday Morning Accounting News Brief: Young Professionals Are Awfully Optimistic About AI; Deloitte Tops Auditor Ranking | 11.30.26",
-      "publisher": "Going Concern",
-      "seen_in": [
-        "Deloitte",
-        "PwC",
-        "EY",
-        "KPMG",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZ2M4RUpDUlkyS213OC1Pakk5Z0JGdGJudERYd1ZRdkdfcTJDREw1NjhBdFJBT1FVMmNvUGU5NTR3S1FYR2JEa3B0Vl9ianRWRDlJWlhNMzFqaTVZTFhyRlA2VEZtTm5zXzFpNHA3bzJvOVBFT21Ed3lGbEQ0WTRoUzFCNnRQVEM5YTR3ZVZSUjFvSGZaMGVQWVFsQzlDSXpaTzVHLWJBODlGdFYwbUY1SGZIUkp6NmRVenAwR0V6VjAzZl9GYWR2TmdyWU54ZS10Z2dMNTVUdzRxdnl4Tmp0Q2JOa3hxWi1pbU1vekhB?oc=5",
-      "snippet": "Monday Morning Accounting News Brief: Young Professionals Are Awfully Optimistic About AI; Deloitte Tops Auditor Ranking | 11.30.26 Going Concern",
-      "published": "2026-11-30T16:30:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-01T05:21:08.713945+00:00"
-    },
-    {
-      "id": "2e0e524406f1",
-      "title": "Ataccama and Deloitte Central Europe launch accelerators running on AWS to help enterprises make data AI-ready from day one",
-      "publisher": "The Manila Times",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdDdYN2QyRE1ITHVNZzlBU1hfcGFjdU1pTHhNYjBmZWJoUjRYVElsZy1kNVNkOVNJQWFpRFl4ODFwRkVJWnZ1dEFXaVpCQnY2dnRfREsyWTh0cG5kTVh6UjgxWTJadGtiaktST2c2Q0FkNjlPNUdkbnVVYll0QUYzRzZqM1ZBQmtETXFFVkljX0tnR2NtYTduN1JDc2FMMTd3Z0NpVXBld2lXaTFUbThOZHd2RlJIMHNqREF1N0NSX1NYT09jWmlGbi0tb0NzNGpIYjREdG9MOElUTWQwZTE4NzBWcGZWNXJYMnNhNDVCVjA3ZG9heVVxMDNpSmJZSURYUnRrdVoyS3otQlFQOXgxZWduQkZHTDdaWTNyQ1FYR1dzYTJWcVNYZdIBqAJBVV95cUxQdDdYN2QyRE1ITHVNZzlBU1hfcGFjdU1pTHhNYjBmZWJoUjRYVElsZy1kNVNkOVNJQWFpRFl4ODFwRkVJWnZ1dEFXaVpCQnY2dnRfREsyWTh0cG5kTVh6UjgxWTJadGtiaktST2c2Q0FkNjlPNUdkbnVVYll0QUYzRzZqM1ZBQmtETXFFVkljX0tnR2NtYTduN1JDc2FMMTd3Z0NpVXBld2lXaTFUbThOZHd2RlJIMHNqREF1N0NSX1NYT09jWmlGbi0tb0NzNGpIYjREdG9MOElUTWQwZTE4NzBWcGZWNXJYMnNhNDVCVjA3ZG9heVVxMDNpSmJZSURYUnRrdVoyS3otQlFQOXgxZWduQkZHTDdaWTNyQ1FYR1dzYTJWcVNYZQ?oc=5",
-      "snippet": "Ataccama and Deloitte Central Europe launch accelerators running on AWS to help enterprises make data AI-ready from day one The Manila Times",
-      "published": "2026-11-30T14:07:05+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-01T05:21:08.713945+00:00"
-    },
-    {
-      "id": "e7d2187d7d50",
-      "title": "Deloitte Expands AWS Collaboration to Help Enterprises Rebuild Their Core Systems for AI",
-      "publisher": "PR Newswire",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSURlUDJOMXFNcG13X0VNR2xwOGtCdmNfZ1NvUl9NY0dXdGFEeWpDZ2E0UzZZblptZzl0R1g0YTY0WmNOZ3owMWozZDlZLTZWTUUxNldOTGp6dGRiUFU0NXRZZURtUkF6QTY0QXpsMVBKeHhhTDFKNTZqN3R3MXRKY2FVeG9YNVhwbTBraDVGY0tmRV82M0VoczUxWWRvdVdBa0s2WkpHNUpDTEJQUXhMX0x3QWM5N0o5ZTdrQnU5UnZMMnpwY0dTUTg2aTVWZXV3SmJjZTROenlFb3cw?oc=5",
-      "snippet": "Deloitte Expands AWS Collaboration to Help Enterprises Rebuild Their Core Systems for AI PR Newswire",
-      "published": "2026-11-30T12:55:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-01T05:21:08.713945+00:00"
-    },
-    {
-      "id": "286ce32308f3",
-      "title": "Unlocking measurable value from AI",
-      "publisher": "kpmg.com",
-      "seen_in": [
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52XzBkSGN2djZjUEVNYXBtdXgyOXoxREZYb1BRZ1Y3dkVmZGhXVVMxdjRHRWZVMTdacC1SUlAxRDVMY2RSeXdhNENSaDhpYS1wSlhUeGlSYTBnMlE3bmNIMVVCYkNCdjEzWVdaOEZJanVRSVZlSHpuMkQtdDdXbEE?oc=5",
-      "snippet": "Unlocking measurable value from AI kpmg.com",
-      "published": "2026-11-30T11:44:41+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-01T05:21:08.713945+00:00"
-    },
-    {
-      "id": "c3fd7a8018bb",
-      "title": "Agentic AI Blueprint for Telcos",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZldOWFFHSThIZHc3ZDN6RDFTX2Q2YjQ1Tm9jdW9pZ19pSi1qNElhU1o5cnl2eXZCY3FGZ19XdXVhbFdfV1JzYlBIQ19zTE1qSWd5czRXNWRhOVQ5amJHaEhUT3hSa3lPY3N3Qi1kVFlYNHB5N3VqMFFKNjg5bXFxb3FNOVhUZXlpRVRPSFVJcTRhaFBGaFRCbUlqNF9SX2tNUV92UWdR?oc=5",
-      "snippet": "Agentic AI Blueprint for Telcos Deloitte",
-      "published": "2026-11-30T08:19:04+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-01T05:21:08.713945+00:00"
-    },
-    {
-      "id": "8ecb74911f18",
-      "title": "AI is advancing. But is it delivering?",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMEQxNEtfX2JwdXNoRmpuaWxFU2tXaHNtZzZxOFB5NTZ2cTdPSmRVcDgyNXpMa0k3Z2tWMkxBcmxWNTR3c1JLYmswVW5ZNlNodGN3LVNnUVh3ZlRmV2tTclQ5NHJiSU04UGd1aEFkckVrZzhCeW1KTXVPNjA0V2VQemFiSGJtTkFmdXBlY0ViNEVTV1Ru?oc=5",
-      "snippet": "AI is advancing. But is it delivering? Deloitte",
-      "published": "2026-11-30T08:00:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-02T12:48:18.462628+00:00"
-    },
-    {
-      "id": "5a6643cf3b73",
-      "title": "Organizational transformation and leadership evolution in the AI era",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWTBsa0FaSGJuQWdiNG01VmJ0Ul9LaHhPZjVVQmhmT2I2RmYwZ0lWcTlZZ1hBMlh0bkZERW0zemFtd2FZckhBbE9YREluZnBUc3NSdVVyVEx4VE82VjU0TE54eUdob3JJRXJmSm1uajVQZjV4eFFYcmx0czdHSlE4Z20tTTYxY2hKQ1lNeE51QVE1NjU0eE9NU2FQUldYR2pLRzRyVnUwam9zeFFXdElacjV5SzFVU3kzZ1VMTVV3UQ?oc=5",
-      "snippet": "Organizational transformation and leadership evolution in the AI era EY",
-      "published": "2026-11-30T08:00:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-02T12:48:18.462628+00:00"
-    },
-    {
-      "id": "577446d803e0",
-      "title": "AI & The Future of Work in Financial Services",
-      "publisher": "Deloitte",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa0tJTVhNdTItUkVGTDItclh1ZnVqMC11NEs4VjR6eUlHMWxRLXRRTnVlZHh5Uk13RmV4c3Q2QmRDMHVmazdPdGVlSTBnWlNDY1ZabWRkU19jcGdkLUFPdWVmU2U5YVJUQU9iOGdZR1UzTnFrVWRZTERBamhVSlFHaDFyLW1EcUN0WlB5LURSSHFqREo3ZnIzWDh2WEhZSTh1?oc=5",
-      "snippet": "AI & The Future of Work in Financial Services Deloitte",
-      "published": "2026-11-30T08:00:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-03T16:58:17.679421+00:00"
-    },
-    {
-      "id": "556af9053096",
-      "title": "94pc of Irish organisations are increasing AI budgets, according to PwC",
-      "publisher": "Irish Independent",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSXJXWVE5VXRBcDJKVUQ2ZnRBTFFqVGJhd0I2aW9GQkJxT2ZFT1lRWHozS0hUQVROeHlicmNpRUZWZ2c1UlZkN0ExWUEwZm96ZzFrUGx1bGhRWmVCT3hZYnREQV81cnFOR2pTWkVIaExycUpQNmlhVWtsVlFOUXBTeFpTb3JRaXlOcjhoRGltNnJRT0laTkZzdzlwUWpicmVIdWd4dVFtZXFISnBmUzMtVVVXWjBOTHZfaDh0cUR4Z2REbW5uY2VvNVBrdnl4bmZGWEwyUg?oc=5",
-      "snippet": "94pc of Irish organisations are increasing AI budgets, according to PwC Irish Independent",
-      "published": "2026-11-30T05:30:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-03T16:58:17.679421+00:00"
-    },
-    {
-      "id": "55cd668c5214",
-      "title": "Deloitte eyes artificial intelligence hiring push in Big Four race",
-      "publisher": "Financial News London",
-      "seen_in": [
-        "Deloitte"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXZiWksyTW5tNW5LZWJqSElwNlpFQ1ZvUE8zOWo5TTJmbGFzRzFQdmRHN2dkclV5b3NDSVprX3FyTHBxcXNQVG1MNW90dnBwTkFaLWpQYlFhZFI0MmVvei11czZUVGJMSHN3Y1c2eHFwbHNTQ1MzVTk2cFNBMmQwUG9UMUJRUHZOX0RabElheklkZlgzNE5IbnFPV1MyNVluZnB4ZFI4aWUtSVpjZEE?oc=5",
-      "snippet": "Deloitte eyes artificial intelligence hiring push in Big Four race Financial News London",
-      "published": "2026-11-30T00:53:52+00:00",
-      "themes": [
-        "Firm tools",
         "Skills & careers"
       ],
       "first_seen": "2026-12-01T05:21:08.713945+00:00"
