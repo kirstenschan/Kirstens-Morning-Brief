@@ -1,6 +1,6 @@
 {
   "name": "AI in Audit",
-  "updated": "2026-12-31T21:08:53.390988+00:00",
+  "updated": "2027-01-01T21:31:25.835465+00:00",
   "themes": [
     "Firm tools",
     "Regulation & standards",
@@ -10,32 +10,80 @@
   ],
   "recap": {
     "written_by": "rules",
-    "quick_take": "10 new AI in Audit stories since yesterday.",
+    "quick_take": "4 new AI in Audit stories since yesterday.",
     "standouts": [
       {
-        "id": "f2c0481b4f00",
-        "title": "How AI powered Daikin\u2019s business transformation",
-        "publisher": "EY",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUctOUVvY1AzUTFIRTg1MUo1NVVxZzN5R3liTnNtSjhSQ3M5dDJ6WThGdENFV0JXQnRRaVk4QTktMjA1MnRBMHpRQ1FISllIbl9DX0VtMTdERzJNcDZ5dElhVkJhbzB5TjV0dFlaQXJUdUdDM3FlVkZVNVRfWHF0Y1FFYWNkeE50OUowRg?oc=5",
+        "id": "924b3c2a3ef9",
+        "title": "Big Four Consulting Firms in 2026: Revenue, AI Growth and Industry Outlook",
+        "publisher": "Tekedia",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUl9mNk9tU0NvdlJtcWlsbGl1b3dIdU1sRF9yT0J1Y3daTDdYTWNvSHN6aTJZNHVseUVwczI1NkJNWG93eGRQcDI0YTJDMVpZWElQekxzVlA1MlE3OG14UHhGR1BTQW9ZRHVGYXpxMjNtanhmeEdOa2dFUnhuUjduclhSdjFOQjhFMzVmZWh2Q3lya25VWjhqelU0eHhWQQ?oc=5",
         "why": "Themes: Firm tools"
       },
       {
-        "id": "e2d53d316579",
-        "title": "How to redesign a company for humans and AI agents",
-        "publisher": "EY",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM0ZqSHdienlxRkpvTW1UNmxYWVZwOEdxdjhmV0tPUUljY0lLeW5rZHZpMU50LW5BOUxpRUJHOUdHWVNPOWU5X0Q2SjB6OHVnMWl0bUtvYWdGT0o4cU5VVDJLcXg4X2tnSzVmdjJVSGNMU19lSGNwazRLM2lHTllMSDIzLUdJLVhTT2UxWkxLQmxOUHB5NzBGTXZscU9CMHlzS09Qd0JB?oc=5",
+        "id": "0a86708e7c9b",
+        "title": "EY beats out 2 to win DOJ U.S. Marshals Service USMS A-123 Financial Statement Audit Support task",
+        "publisher": "OrangeSlices AI",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeW40azJuUDNlSmw5YzVKLTVGLUgyamRVcEVrR0wzb2RXSTVLempfNlNObWRGenFPWXN4dXY2MjFhRHl3ckRZbzhIN09KVFhFemF1UENrRTA2bFppaktBN18tdDZ3WlJDMXhDM3RyNkNGaWYyVUFJaGNYLU8zYl9uZ2pSVUFYdUtrNU5aM251dVRkMUZGanFPQkhnVFBYemU0eGdMR0lra3hyeEpjWUoyQTc5ejJmSzIxMkNMTDFR?oc=5",
         "why": "Themes: Firm tools"
       },
       {
-        "id": "94ebf87aee1a",
-        "title": "TMT Predictions 2026: The AI gap narrows but persists",
-        "publisher": "Deloitte",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWjNoTGdkMS1POXJkdGI4aFFWcnhYbzlhRlY1Qnh4WVVKb2NNVHBjZU40RjFjaE5CckJydm55OFE0djYxMk80Mm01bm1Xc0dkcVREazY3bV9KOGVtY2JNc2VkUjl0OXU3aHp1dU8tcXFoSndCek42MDdEa2JZbUZFQUdjZnpYeWQxSFRVNXdGWmE3ZWZIbDNVdg?oc=5",
+        "id": "15328dad1851",
+        "title": "How retailers can prepare now for an agentic future",
+        "publisher": "EY",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHR5V2F0MFNTMnRBTzF4ZXRrWm9ILTBwNTRxVy1HbjRXSE5Ba1A2cHF1Z1B1WExmRExMSFkycnBOMUUtcUp3OURIUEFtUVpBOVZOTmtvSXBBcTVrQXRpM3ctbXJtWUtTLVhRRDdTMk10dDZCSlpjYWkxaUdVdEQ4bm9sOGV5M0w0TlNMWWdGdmtSZVpUWlBPNEhweUFrdXNLSUVINktRcUY?oc=5",
         "why": "Themes: Firm tools"
       }
     ]
   },
   "stories": [
+    {
+      "id": "924b3c2a3ef9",
+      "title": "Big Four Consulting Firms in 2026: Revenue, AI Growth and Industry Outlook",
+      "publisher": "Tekedia",
+      "seen_in": [
+        "Deloitte",
+        "PwC",
+        "EY",
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUl9mNk9tU0NvdlJtcWlsbGl1b3dIdU1sRF9yT0J1Y3daTDdYTWNvSHN6aTJZNHVseUVwczI1NkJNWG93eGRQcDI0YTJDMVpZWElQekxzVlA1MlE3OG14UHhGR1BTQW9ZRHVGYXpxMjNtanhmeEdOa2dFUnhuUjduclhSdjFOQjhFMzVmZWh2Q3lya25VWjhqelU0eHhWQQ?oc=5",
+      "snippet": "Big Four Consulting Firms in 2026: Revenue, AI Growth and Industry Outlook Tekedia",
+      "published": "2027-01-01T07:47:13+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2027-01-01T21:31:25.835465+00:00"
+    },
+    {
+      "id": "0a86708e7c9b",
+      "title": "EY beats out 2 to win DOJ U.S. Marshals Service USMS A-123 Financial Statement Audit Support task",
+      "publisher": "OrangeSlices AI",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeW40azJuUDNlSmw5YzVKLTVGLUgyamRVcEVrR0wzb2RXSTVLempfNlNObWRGenFPWXN4dXY2MjFhRHl3ckRZbzhIN09KVFhFemF1UENrRTA2bFppaktBN18tdDZ3WlJDMXhDM3RyNkNGaWYyVUFJaGNYLU8zYl9uZ2pSVUFYdUtrNU5aM251dVRkMUZGanFPQkhnVFBYemU0eGdMR0lra3hyeEpjWUoyQTc5ejJmSzIxMkNMTDFR?oc=5",
+      "snippet": "EY beats out 2 to win DOJ U.S. Marshals Service USMS A-123 Financial Statement Audit Support task OrangeSlices AI",
+      "published": "2027-01-01T03:19:36+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2027-01-01T21:31:25.835465+00:00"
+    },
+    {
+      "id": "c414e9604257",
+      "title": "Chartered Accountants Look Ahead to 2027: ICAI Reforms, AI Auditing and New Opportunities",
+      "publisher": "CAclubindia",
+      "seen_in": [
+        "General"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd1d4aWc2dWdBdjdxZXdYUlhadjRPbVFONzRSZHN0RjdaY18zWEpRalF5VXVMMm5IVFRHZjdYajdmX0JQR2prX0RSa0U3RW1DWmRMaVJzMEdvUDA4TUduTFBKb0dhRkVOMmdzanh1ZktLOUkydHVhck9XcC0zSWdzbDhfYVc3cEt1UTlfQU0tYnFqRlFjVEtCWGktUE5UeW9FdnctZTU2ZnA5d2xwbnRUZlZER1psV3N5bUJielUteGpzVXU5M1I5WGl3?oc=5",
+      "snippet": "Chartered Accountants Look Ahead to 2027: ICAI Reforms, AI Auditing and New Opportunities CAclubindia",
+      "published": "2027-01-01T02:07:00+00:00",
+      "themes": [
+        "Other"
+      ],
+      "first_seen": "2027-01-01T21:31:25.835465+00:00"
+    },
     {
       "id": "519e66ad55ae",
       "title": "AI search visibility audit services: what to buy",
@@ -182,7 +230,8 @@
       "seen_in": [
         "AICPA",
         "Deloitte",
-        "General"
+        "General",
+        "PwC"
       ],
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbzJ4SUFfSjFhQUE1SnVtVFlzTjRmSzVqR3NEdFU1WlVzaEdmemI5d0RzQkE4Z2xOMG1PTE5Xa0QyMW5qa2dMY2JPc3pJQVVJc3d6ejJKQXF2b1hRMnJ0SS1EOTVHZkpyYnZFS3NEM3Bnb0RZMUNTQ0laU0VHdTJQYQ?oc=5",
       "snippet": "Maintain the auditor's independent judgment in the face of AI. Vietnam.vn",
@@ -299,6 +348,21 @@
         "Other"
       ],
       "first_seen": "2026-12-29T21:40:18.708967+00:00"
+    },
+    {
+      "id": "15328dad1851",
+      "title": "How retailers can prepare now for an agentic future",
+      "publisher": "EY",
+      "seen_in": [
+        "EY"
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHR5V2F0MFNTMnRBTzF4ZXRrWm9ILTBwNTRxVy1HbjRXSE5Ba1A2cHF1Z1B1WExmRExMSFkycnBOMUUtcUp3OURIUEFtUVpBOVZOTmtvSXBBcTVrQXRpM3ctbXJtWUtTLVhRRDdTMk10dDZCSlpjYWkxaUdVdEQ4bm9sOGV5M0w0TlNMWWdGdmtSZVpUWlBPNEhweUFrdXNLSUVINktRcUY?oc=5",
+      "snippet": "How retailers can prepare now for an agentic future EY",
+      "published": "2026-12-29T01:27:22+00:00",
+      "themes": [
+        "Firm tools"
+      ],
+      "first_seen": "2027-01-01T21:31:25.835465+00:00"
     },
     {
       "id": "c7980220b934",
@@ -5146,333 +5210,6 @@
         "Firm tools"
       ],
       "first_seen": "2026-12-04T22:16:18.763453+00:00"
-    },
-    {
-      "id": "929aa6bad909",
-      "title": "Payment Times Reporting: Managing the compliance burden with AI",
-      "publisher": "Accounting Times",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOXJmaE5CX2RWSnRHclBLbmhMdG1nUV9yQmphZThodVR3bTY2dk4wNUMtd19nTkFJemdBazc0aHBmeWhnXzRwV2s2c2duTHdZa3FXOGEzZFlrWXdINjlDX0VabjRIZXczNFlJTG1hSy1LTWJhcnl4QTQyXzFWdGVCcEM4T2lsdWMtYTM3bTJLSzZnd1VOTVMtT1I1QVdiSnZCSmhhN0k1Q19CTS1S?oc=5",
-      "snippet": "Payment Times Reporting: Managing the compliance burden with AI Accounting Times",
-      "published": "2026-12-02T20:21:04+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-12-05T22:06:21.979552+00:00"
-    },
-    {
-      "id": "52bd5f314ec6",
-      "title": "Surprise AI bills becoming common as few fully track spend",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTUZ4ak5BWlgxX3lVVUJ6UEUtaWtjdHFnakRmRVdTOHhkVWpkV1BsQU1GaXBVc05CQkJsYnNYaGU2Qm5ZV1luck1vWFNPamhwS1Y4TVltSXphcUFzd2JrUDkySTBvaC1idkg2bF9RajZTa204RFlJeWNkWGkzT21nVmtNV0U1b2E3RlotN0tXeFY4a3c3MHBtTWktVQ?oc=5",
-      "snippet": "Surprise AI bills becoming common as few fully track spend Accounting Today",
-      "published": "2026-12-02T19:42:21+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-12-03T16:58:17.679421+00:00"
-    },
-    {
-      "id": "f1d093bfc53e",
-      "title": "Petual Secures $25M Series A to Transform Internal Audit with AI-Driven Control Testing",
-      "publisher": "FF News",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY3V1T3NycFFNOU1KdnhZemVMMTFlaE1vY3RIa2pmcTJoNWxyMGFsSXkyS3ZsRHhvWlROeXhPYWxnTVhfNV9QTHRUWGNoOEVGYlI2dEs5eWlpQXNWb0ZJMVcyRl9feUZsV1kxWGk5VzNZanFXb0lhcWo3S0FKd0xyZWJFQTFOLXl4ZExzcV9aZ2ZvcG1tUjlxZUhwVkNwRklhQlBsVFFPRWN3STktUXdBR05Zcw?oc=5",
-      "snippet": "Petual Secures $25M Series A to Transform Internal Audit with AI-Driven Control Testing FF News",
-      "published": "2026-12-02T19:34:43+00:00",
-      "themes": [
-        "Risk & controls"
-      ],
-      "first_seen": "2026-12-03T16:58:17.679421+00:00"
-    },
-    {
-      "id": "8ee2112b88c4",
-      "title": "Case study: How Xylem scaled enterprise AI",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSWpaSHpkSUlSM05pVEd5M0lVNzducWZldFRaYTlHRzBJeVowSWRnNm9hUjFlbWQ0UGc0MVRnTHVBcmhvdWFQQ1hfaVg0SHo0WjRmSUdONkZSLTZVUHBSYWp2Y0lXdHE1X3IxNnN0bE1adEQwTjZyYUx1dTBQaEF0ZUdBR0NVQjdsd1dlTW1ITkoxaTlXSnVrckZ3YWZfX2hvY1FPeGQxVHhoR0xq?oc=5",
-      "snippet": "Case study: How Xylem scaled enterprise AI EY",
-      "published": "2026-12-02T18:40:34+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-03T16:58:17.679421+00:00"
-    },
-    {
-      "id": "79b2f68671f7",
-      "title": "AICPA and CIMA Advance Trust in AI with Appointment of Amy Pawlicki to Lead AI Alignment and Coordination",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "AICPA",
-        "CPA Practice Advisor",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTmN6ZUFjX05xOXBVQTIxZXNOZTF2MHFhVWdueWFOd2ZjOS1Id04xaG9ZRTBGNjBGNmhuWWFIOEd5aGpUY0t1UGNKa1JnWnpKWUhwYW12ZDNfXzRURW1CVEVQTVAzWkExUnUxZk9OM2Q5aEN4aFNGWTZYWXpSaDQxVWRvaURkcFBNSGcxRm5ETlBRMThGWU1xWGl1YTd1MEZtMlNqYy1jSWg2dy05T0plLU5ybno3MnhqUUxyUUF2YVk3VlBnbXJwd2Ryd1hKdlBwMXJ0dzVfbHNXMk05NHd0a0pBYlRUaGVqNkFETWFCenQ?oc=5",
-      "snippet": "AICPA and CIMA Advance Trust in AI with Appointment of Amy Pawlicki to Lead AI Alignment and Coordination CPA Practice Advisor",
-      "published": "2026-12-02T17:42:01+00:00",
-      "themes": [
-        "Regulation & standards"
-      ],
-      "first_seen": "2026-12-03T16:58:17.679421+00:00"
-    },
-    {
-      "id": "b02c5b507fe9",
-      "title": "Stop Using AI Just to Do Things Faster",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOazlMbnRqUkZ3dWpUQ3hQNEVvYlcybkVuZThQdmt5ZDVaMzZwbncyUmdRTDVyU2x1eW1lOTdjY1JVd25DQUNkRVBERE5GQ0hQX0dBX0QyUkVGWG1GTEhieC1yMGozQi1ON2NYQ1RzWHV6Z2M0dGpCTnpYem05UFFYTDRXeU02NlNmdmJ6LTY1M3JDQkNzdWNj?oc=5",
-      "snippet": "Stop Using AI Just to Do Things Faster CPA Practice Advisor",
-      "published": "2026-12-02T17:32:38+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-12-03T16:58:17.679421+00:00"
-    },
-    {
-      "id": "7dd3cea542d1",
-      "title": "AI Agents in Audit: Seven Essential Skills Chartered Accountants Need to Stay Relevant",
-      "publisher": "TaxGuru",
-      "seen_in": [
-        "KPMG",
-        "General",
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd01SRGYtekxZS2ljdWdQRHU2dWw3ZFNIZ1UwN3ItaTFsY2pLcXdzWk1xeGNqVWpJTU8yUTdIYTZIdVh6Vks4NndwU0xYa2xxcHpOZ1Brc2JaQzdxLXJsZXY1UDAzaVNtazdTSFM1QzRDZkcxRm9OTjBvTnBFU0VhSkNNRWhkYjh5STJXQ2I3Zk9xSGRVVE9BTlI2Mnp4VkxhSV9wYkJpZFJsQnhxOE50VmVxbw?oc=5",
-      "snippet": "AI Agents in Audit: Seven Essential Skills Chartered Accountants Need to Stay Relevant TaxGuru",
-      "published": "2026-12-02T16:28:44+00:00",
-      "themes": [
-        "Firm tools",
-        "Skills & careers"
-      ],
-      "first_seen": "2026-12-03T16:58:17.679421+00:00"
-    },
-    {
-      "id": "a9ad523694e7",
-      "title": "Cross-border Tax Talks: Grid expectations: Data centers, AI value creation, and tax strategy",
-      "publisher": "PwC",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRVFxdFZzajRFTURQQlZUNWNUemRXOTF5d2NOUkY4YU00NXpSdHNoZHpGS285U1ZnZ0lnLVhidUY1bEdDUXBZRTliZDBRRlc2VkxmWFU0ajE3N05wNHMwYkd1NkZGaV9wVzF0Mlp1OXhUUFJFZHY0aWVzazNNNHJSa0VCQ1FyTENCS0NHaDVvZnRQUjgtdnQyUzlOc0I4U3I4X0JnemNoaGc0OVBxcEszbDBfV1d2QldPbGphaVNiWFhZLUdh?oc=5",
-      "snippet": "Cross-border Tax Talks: Grid expectations: Data centers, AI value creation, and tax strategy PwC",
-      "published": "2026-12-02T15:41:18+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-05T22:06:21.979552+00:00"
-    },
-    {
-      "id": "9c913da45bb5",
-      "title": "Are We Using AI to Solve the Wrong Problems in Accounting?",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUHlDZTFtYk52MjlQWTdfRGFXNW1RUU5sU21UeUQ3MS1tNzBnZ1JKWkk3ZVhqVk1VbXJCY1Q3TmZLSzFGVzVHQS1CQnB1Z2RDVzhjTXRXbjVjb0FPcVR0VVRmVW00Yy14S3JhWVpiY3I5SlliOHpnY3NheDI5d016amVFajNpODFSd3lfSUtKeW5kenp5YTRUZjBTY25oVEs3RTFTT0pIWFJRa1BZc3RTZQ?oc=5",
-      "snippet": "Are We Using AI to Solve the Wrong Problems in Accounting? CPA Practice Advisor",
-      "published": "2026-12-02T14:41:19+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-12-03T16:58:17.679421+00:00"
-    },
-    {
-      "id": "87e377663a44",
-      "title": "74% of Indian tax leaders to prioritise data, GenAI over 2 yrs; flags readiness gaps: EY study",
-      "publisher": "ETCFO.com",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNV3RTNF9CVm1rWHlha1Z5dGFteHpTeUM0YXJyVXNYcXJQbEVpTkFCd3o0cnd3eGdaRklxb3htV2ctT0NfYm1jMWFIQm9TeU5pdlRXbnZCaXlpN1Fnb0VaNWxlQUZ4d2V1c3lYdVFKTDN0TURlcWt2VGMxcXRCbVF6UXBEVWwzTE42Qll3NjZDcTBJRWgxRVdSRzd0TlZxY3VEdjZyTkRZbjBRZ3VDYndtNVRYOU9aZjZaQmJIU2NOSndmeGNBb3cyRnNzYVpPR3RMVk5jQmJzNXVVS2Q0X3FhbWhwSWpQOVpmTjBYekpibVhnWkxycnFyYTRLWGNqNDQ3Z3dNMjROU3lsTnA1STQ3MUJfLTh6TFFwV2Nid2FkSlphczJRTFNhSDlFdjdPV25Dbkd0WTBIQk5JUkphdTQ2NzFYSdIBgAJBVV95cUxQc2pHVjBTZVV5X0VieElTN2dvekNST3Z2emk5dkp3Q1M0bjY0bC1ndkw3MG54LWxWSmVYLXM0Rm1Va1NiMzVCbF9Dd19MLWRKcXdSZ0xFY1BmcU9EOWszcnYyS0xMRjFkcG1RS1VfMUZWNWlpZHozdUtUdUVvcEY4OTVUeERybEhNWUVQTTNRR3dGRzdUODAyWDI3dGdSMVBSUWhDZFpaMk9sLWpqUFBHQnZEM2VwSWp0ZkF5QzMtdkFxWms5TjhmY0JBdXN1c0RDdTdHRU1RWVYwSzlhcDFrMldQYkxSMHFSS3d6R21Ka19zWDlTSmxua043eGlZREs0?oc=5",
-      "snippet": "74% of Indian tax leaders to prioritise data, GenAI over 2 yrs; flags readiness gaps: EY study ETCFO.com",
-      "published": "2026-12-02T10:57:39+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-02T12:48:18.462628+00:00"
-    },
-    {
-      "id": "072a8ecda917",
-      "title": "Beyond asking Claude: neuro-symbolic AI in regulated financial services",
-      "publisher": "PwC",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPODBMZVJpZjUzSGhJRjFMdVN0SFVsLXc2SEpYNEIyRHpzMXJ4d081REpJVlA5VEUwcWxZMVFuc0VvSTdUekg0QWpsZFo0Q3hMZFhpTmFPQjJQQi03S2RNVVZDanlQTzlQZndxbDVydC1VV1dZczFRZVZ0T2dIb29ILXUzalVRcEJWTlA0NnNLQ1hpdUpjT21YUnVRYXU5WkVDT0dzc09KZUF0eERHWWoydHhqVERXWEpBNTM3eFUwZjY3WEU?oc=5",
-      "snippet": "Beyond asking Claude: neuro-symbolic AI in regulated financial services PwC",
-      "published": "2026-12-02T10:45:03+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-02T12:48:18.462628+00:00"
-    },
-    {
-      "id": "0db7cf5c7534",
-      "title": "82% of board members consider the information on AI results and risks insufficient, according to PwC",
-      "publisher": "Dem\u00f3crata",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZEhJT1RiYUhMalpVTlV0WUdpcVFDMWxNLWRJNmYtOVY3eUw4bDBiUml4VWZDUTNzS2YzcC1aZWFIb3c2aHVpZDRQeXZxUU5QMnVFNm5zbjJVYl9UWVBBeU5RR091andJclNGWnJ4TVdEZndkZy1BdXNtNGtUbVROSzMtaEtLWmoxWFFvcEt5WDdVdWF6dVEwQmV3aTlEM0pXTzhUaVhmR09NNERESWRIdDI5Z3NzQTM3VTFWRGhRUW1kMlhBTC1CeVl2T0Nhcjg0LWZDM05n0gHWAUFVX3lxTE1kSElPVGJhSExqWlVOVXRZR2lxUUMxbE0tZEk2Zi05Vjd5TDhsMGJSaXhVZkNRM3NLZjNwLVplYUhvdzZodWlkNFB5dnFRTlAydUU2bnNuMlViX1RZUEF5TlFHT3Vqd0lyU0ZacnhNV0Rmd2RnLUF1c200a1RtVE5LMy1oS0taajFYUW9wS3lYN1V1YXp1UTBCZXdpOUQzSldPOFRpWGZHT000RERJZEh0Mjlnc3NBMzdVMVZEaFFRbWQyWEFMLUJ5WXZPQ2FyODQtZkMzTmc?oc=5",
-      "snippet": "82% of board members consider the information on AI results and risks insufficient, according to PwC Dem\u00f3crata",
-      "published": "2026-12-02T09:54:31+00:00",
-      "themes": [
-        "Firm tools",
-        "Regulation & standards",
-        "Risk & controls"
-      ],
-      "first_seen": "2026-12-02T12:48:18.462628+00:00"
-    },
-    {
-      "id": "c732435ccf64",
-      "title": "PwC Partners With Armadin on AI Offensive Security",
-      "publisher": "Wisevoter",
-      "seen_in": [
-        "PwC"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdGtmRnpzSF80ZEpLWjVjSUN6bGV6M1dqcnN1N3U5TTFFVlhpSEtIVXZRN3pJRDRYTWFtSDdyYlg0MXlPV180YmRzbWlIUnU5VEFWWXB1NGlIRUE5RFNTTURfSV9iUWdyMUhnbFFicUp5Wmg1R1czWXdCUXh4NlBDQk5GVG9EUU41WW5jMjdGd1Y?oc=5",
-      "snippet": "PwC Partners With Armadin on AI Offensive Security Wisevoter",
-      "published": "2026-12-02T08:59:31+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-02T12:48:18.462628+00:00"
-    },
-    {
-      "id": "eec2d2a69da0",
-      "title": "Sidetrade Secures EU AI Act Compliance with Independent EY Review of Agentic Systems",
-      "publisher": "FF News",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaklJTzlJd3hzSnF0cGRZVktBcVJJRG5oRFhqRnMwRVVyb20tN3UzLW1GV0xPRmxLOUdXMVhzTUgyNFdZcWJ5UmtZdm9rdEZ2X1Z6Z2xLWUZrbTRmMTIwN0cwQm9BbjBrLWVzdlRISDk2R29PUWhLMjFiY1dXMG1JZ19xLXl2aDZTdVN6Y3czTThHRHh4OEFFM2hrSVNfenZJNEI0OTA4U25jeGx0OVZvQktIVQ?oc=5",
-      "snippet": "Sidetrade Secures EU AI Act Compliance with Independent EY Review of Agentic Systems FF News",
-      "published": "2026-12-02T08:54:38+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-02T12:48:18.462628+00:00"
-    },
-    {
-      "id": "ed64e4976ce6",
-      "title": "AI monitoring for agentic AI",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKU3NEODZ6c0tfSWFPeXgyYzVBbEZHODNDY2VjS2ZSNmFTNjRHNXdTN3FyVUlSU2NfN0N6M2xpMk9tQ2I5Q3R6dXk2ckI5dENVSE9yNEFsc0s3VU1HMXNOamQ2Nkh3UQ?oc=5",
-      "snippet": "AI monitoring for agentic AI EY",
-      "published": "2026-12-02T08:00:00+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-09T01:05:39.218886+00:00"
-    },
-    {
-      "id": "d0c4ea16aa4e",
-      "title": "AI for Accountants: Transforming Your Practice and Unlocking New Opportunities for Clients",
-      "publisher": "Superpower Daily",
-      "seen_in": [
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNb0c1WXJsNDY4RDZXRXY1R3hFNzBrX3NUazdldF9PM2Y3ZjNiLU9OUWx0c0FTNDMwakVTNi11eGRQWi1udUliTUFPUmVUWlBBdXJoU2hTbmVHeUY1SS1hQ2NEcjY2SEh2Zk5yTXJNQlh3bi1FYlNYdnd4c2FOdlhjVkEwaENDWWJrYlFRVHZUVlhmc3ZmaDNHNHkxYWM5M1ZwVW5pNFhaZHphb08xdUVVU0dDQVgza0xuZTYtOGFjUFFwNkFrN1dSSHBWZXNwTEd4bzlvU3pES2JjYmUyTTJJM3BuQVFvZVloMFlPVWZwMWRFejA?oc=5",
-      "snippet": "AI for Accountants: Transforming Your Practice and Unlocking New Opportunities for Clients Superpower Daily",
-      "published": "2026-12-02T05:26:42+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-12-05T22:06:21.979552+00:00"
-    },
-    {
-      "id": "2cca02a7f9d8",
-      "title": "More Internal Audit Teams Are Embracing AI",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2VibktlSlQ5YW5UMmRhajR0RFdhTTdKZ0FZcVJlY2M1YThQbGFuMGozR1dDS0FTM1VaekljRHhMN2VuWkVERU5tTVpoc0ZtZkpvLV8wSGY0dDR5Q0pwYzNVbHc3S0xvWW12T1M3eDNrUV82TGhTZ2ZORUQ2blBfcjdRVk1pSWE4RHI3NTFueEFhLUdHVWY5dXRZMHg?oc=5",
-      "snippet": "More Internal Audit Teams Are Embracing AI CPA Practice Advisor",
-      "published": "2026-12-02T04:46:41+00:00",
-      "themes": [
-        "Risk & controls"
-      ],
-      "first_seen": "2026-12-02T12:48:18.462628+00:00"
-    },
-    {
-      "id": "5bc710c5e66c",
-      "title": "EY US to Embed AI Engineers in Audit Teams",
-      "publisher": "https://www.big4news.com/",
-      "seen_in": [
-        "Deloitte",
-        "PwC",
-        "EY",
-        "KPMG"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50U2xMeTZNV3ZWNVlidUJVNzA0Zld2VXpNSEtHY00td1BMM2xaX0NxQnVMal8yOFFBSzM2NDBHaTQyQng1NjRnTWROZDNGZHU4ZE1GdjIxZnhSZ3Z1dHVDSjdSU3F4NFVY?oc=5",
-      "snippet": "EY US to Embed AI Engineers in Audit Teams https://www.big4news.com/",
-      "published": "2026-12-02T01:05:25+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-02T12:48:18.462628+00:00"
-    },
-    {
-      "id": "81691ccc08e1",
-      "title": "How can Nordic tax functions prepare for AI?",
-      "publisher": "EY",
-      "seen_in": [
-        "EY"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDh1TC10bVcwQjBza29sX240RUhJeDNNdm1mODBWZFVJSHcwNjRkWXlTUGZadERNNFhNRUxxMDRueG1oYXdnZl9PWTY5NzZKSHVVcG01SXM0ODNXY0tnVTh1UllqQjJBaVhvVzNWVE96aHRXZnNJcEdOUTRBcGYwTkdhMU9RbmNH?oc=5",
-      "snippet": "How can Nordic tax functions prepare for AI? EY",
-      "published": "2026-12-01T23:32:36+00:00",
-      "themes": [
-        "Firm tools"
-      ],
-      "first_seen": "2026-12-02T12:48:18.462628+00:00"
-    },
-    {
-      "id": "b984f84d907d",
-      "title": "$559 Billion Earnings Gap Exposes AI Valuation Risks, New Constructs Finds",
-      "publisher": "CPA Practice Advisor",
-      "seen_in": [
-        "CPA Practice Advisor"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbVBiVUQxRlBNcUVhLUl4UXNEVTBtemRZaWpuOXNYNXhQbE9KUWZ2RG9yUnMwZnc0aDhWS3k3clBPV2lfT1FtMVczRlhzcFM1NDQ5QjhJa1RGTW9sN2NLU2U0dXp2OGZnQzJQSTBNX2xLT2EwS3g2TkFvWWZlYURUcDlPX1RzWlpVd1N6MHpZbUtyQmwtRG1wV1VjVU5pS1FtWXpPQzRGU1FIck9fRHNkaTN0NFRraF9PbnFrdlFaQ0lHdkQ2?oc=5",
-      "snippet": "$559 Billion Earnings Gap Exposes AI Valuation Risks, New Constructs Finds CPA Practice Advisor",
-      "published": "2026-12-01T22:16:29+00:00",
-      "themes": [
-        "Risk & controls"
-      ],
-      "first_seen": "2026-12-02T12:48:18.462628+00:00"
-    },
-    {
-      "id": "62d4481f92d1",
-      "title": "Generalist AI goes from C+ to B- in accounting",
-      "publisher": "Accounting Today",
-      "seen_in": [
-        "Accounting Today",
-        "General"
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZFFRdFhncWt5MVVBZ3czZ3NaNDRzYVJmY1NFLUZRVlZHZU1NbXpEX0M5MmxNSjVrWnV3WFdGcl9GT0s0RVZEdUItR2lobUFXamF2VUdNbjhNOUtzdTlmZW1VaS1fR2V5WnhWLXIwYzVIQVo3LWRoelBQVkV4Y2dJdlNOZXY4RlBq?oc=5",
-      "snippet": "Generalist AI goes from C+ to B- in accounting Accounting Today",
-      "published": "2026-12-01T21:37:32+00:00",
-      "themes": [
-        "Other"
-      ],
-      "first_seen": "2026-12-02T12:48:18.462628+00:00"
     }
   ]
 }
